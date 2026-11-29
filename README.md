@@ -1,2 +1,16 @@
 # GameIntel
-游戏情报资源中心
+
+游戏情报资源中心。研究微信/抖音小游戏、休闲手游和 Steam 独立/中小体量游戏；积累可追溯的历史市场数据，服务品类研究和自媒体图表。
+
+当前阶段：G0.2 云端采集底座。详见 [G0 合同](docs/G0.md)。
+
+```sh
+python -m gameintel init
+python -m unittest discover -s tests -v
+```
+
+Python 3.11+，仅标准库。无 AI/API 密钥依赖。首版开放三个公开 RSS 的链接索引，其他待核验来源保持禁用；没有第三方正文转载。GitHub Actions 可执行测试；合入 main 后支持每 6 小时运行及手动触发，只有已验证且允许公开发布的来源才会采集并写入 data/history。无需常开本地电脑。
+
+[云端工作流说明](docs/G0.md#G02-云端执行)
+
+网页 MVP 位于 `site/`，构建命令 `python -m gameintel.site_build --output .local/site`。GitHub Pages 选择 GitHub Actions 发布方式。
