@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "rows": [
+    {
+      "id": "1038d826051e8c4ea45f7d95c700c1498772441cc0172e4c7a12205f3fe5ac09",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "99f5349ef057ed0607693e3a6c4de405e84e4edc390961826a05ac5fb859cacc",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/new-game-digest-digimon-alysion-monster-hunter-rise-field-day-cruise-chefs-more/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "8cb608b33fd2b6c20388c1ad5a68b18159deb709237935ab8d1ea0cdac94f16a",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/supercell-shooter-boat-game-is-back-in-limited-testing/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "32a65337404e7926f917cb5fbb9106e3ac8bfa78a3b10da3b7b7a89243fa29eb",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "4215e665edabe652d7019d1d3123ec86002f2b2eeb0c89d01c9721bac3e1d3ad",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/european-studios-are-moving-focus-from-oversaturated-mobile-market-to-pc-says-egdf/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "7191838f058c48497a404f64dc96a616335ba0746af0530ea5ed568907f8c027",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/data-digest-monopoly-go-hits-8bn-block-blast-and-vita-mahjong-lead-ad-charts-korea-stats-more/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "d7bd7447745100912e0c619033eea2b4f664245858a094abc8ecb81a1756fac7",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/googles-338m-uk-developer-settlement-opens-for-claims/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "844a90cd54585a8435d96a6443ed51d3b5c6abb48bda195cf1423e79dcd94a2c",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/monopoly-go-gets-an-avengers-doomsday-season-in-scopelys-third-marvel-crossover/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "5809a8b8f00f680f4c12935d4782707203f4066b098e9aefcb6784352a24a662",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/rockstars-mobile-downloads-more-than-quadrupled-thanks-to-gta-vi/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "bddfaa385ee181883cbfa2ec97d7a32e4e3c076d0c049ca59ebfecadfd1621a5",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "collected_at": "2026-11-29T02:13:34Z"
+    },
+    {
+      "id": "7347aa3a41913072ee4829bcc45595bb1ebf6cf11bb0b01f199b94cf75b277e8",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/the-true-value-of-the-mobile-games-market-gta-6s-wider-industry-impact-and-moontons-european-ambitions-week-in-views/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "66b8c2222e0b8b087b62ac849b68529d6d154c7d0a06561f24d6d6014ee63950",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/new-release-roundup-monster-hunter-rise-netflix-digimon-alysion-field-day-and-more/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "5d1442b7e4f94f3054273f7b6ef27633aff5b0cd7a3b75a2206ec95b0363e22f",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/women-in-games-marks-10-years-of-its-ambassador-programme-with-2800-members/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "c64267658044fc4c85b38eb4066109dfd9a669477901647463cb1a2fae55c780",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/revealed-how-much-direct-to-consumer-revenue-games-publishers-really-made-in-q3-2026/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "7bf30032c0d234292569ed10be6180b3c659536a9ffa7940eff7858489a596a8",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/melon-sandbox-creator-payouts-rise-102-to-137m-in-2026/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "93fb5f7cd22c932b2d1208540d4b2e672d7733f92056c56a7cea231baa318cb5",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/bardic-mystery-rpg-heart-and-harmony-wins-the-big-indie-pitch-at-pgc-montreal-2026/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "2072b51bf3de40b6ace756634b3e6dfe13cdabb3eb5e18fa0bc63ee82b1abc45",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/what-195-industry-leaders-think-about-player-retention-and-engagement-challenges/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "7b351e139a368a3c0bcd8ded6a4fc3cb18f4841802087d7b26b55857f2288aab",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/how-world-war-heroes-merged-100m-player-accounts-and-reshaped-matchmaking/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "1cb9678c0307db3f875116fdfadb61f48241cf589a5c42bb202b64c7a6c70dd3",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/roblox-signs-music-licensing-agreement-with-prs-for-music/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "54909be378f7bc1e149cea772b6de1bb22a2bb61dd1721b8b8d2de8e37957fc0",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/ludoai-launches-ai-powered-tileset-generator-for-2d-game-development/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "b5428db75cd549282b577221484a638a4f7f65cb22358bb2aec0f438ac451321",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/fitnots-abdallah-elshabrawy-culture-gets-a-game-noticed-quality-keeps-players/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "f8c99349ea9fa50eca3a36080dd604b7f34943fb34abbcc921bd959f00188995",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/sir-ian-livingstone-to-speak-at-pgc-london/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "e9157c78cb8b5e887a47316665146ced263e53f5decc8afca1d420f35c9ea6a4",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/new-event-co-dev-summit-joins-pg-connects-london/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "1b5430fa599b1e119c32cc579d55cbb18f565f3d565aaaa23ecfa3395adad740",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/colossal-order-mariina-hallikainen-data-gut-feeling-game-for-everyone/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "5fc1316f1a65b14dcc4b3477f8e5a01acabaf19b52460f4ce91a02e9c26a5ebe",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/softgames-ceo-relying-on-one-platform-or-one-model-is-risky/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "15b48351ee9d372ae21bff5fead271f3c301fce47998fb28bdf4cf4fb0202917",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/bbc-studios-marina-mello-joins-pgc-london-speaker-lineup/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "19d808ede733e90514ebf8789077ceaabd9066b1160fb988e1114e38a265da5a",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/november-2026-collabs-corner/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "dcc922cd298e68decbc7cf08450b39f76085b44d3f4c133cf6fac58695bf3615",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/gta-6-launch-results-in-4x-downloads-boost-for-series-mobile-games/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "c2208fa54f47f572b3d4c90ca682b01855fa6154526d2258d052573d9cd06dc6",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/noir-comic-adventure-frames-of-mind-wins-the-big-indie-pitchs-paris-debut/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "e4d31e1dacbb03f9f914298a2d26a37471b32bdf244b57beb1883ce3ba2c17bb",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/yes2games-surpasses-25-million-plays-across-its-youtube-playables-portfolio/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "c40851e62a903694c7e9aff9676bb68600641fb77023cda88a251cfec6110ddd",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/playgama-developers-earn-over-1m-in-first-nine-months-of-2026/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "acabd3c83fbe4f16d05ae57778ae5f52c72a31e3b084b6223eb0a2618e682b73",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/save-the-date-where-will-you-catch-pg-connects-in-the-first-half-of-2027/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "7bf84543c11a83779a383ed28df8ea67106e209f466a795a66bcb3e7d322a34a",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/uk-developers-can-now-claim-part-of-260m-google-settlement/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "bffb674f8f7a3f5a88bdd0f018f915731780692497589676a14b44f0090149ef",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/saudi-mobile-studio-njd-games-secures-11m-investment/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "40ea52668df806ed33c977c573ec27557231f72356d864d17fe65157d06d6198",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/unity-ceo-matt-bromberg-and-eric-seufert-to-talk-ai-discovery-and-growth-at-pgc-london/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "43e949eb9b757609593aef576c4624df890a4d59bc2031f8d7d0cd823c15c91d",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/october-2026-mobile-game-charts-top-lords-takes-off-tencent-falls-11-and-ai-listens-in/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "fa1b9b3f163cc3da7af2298a9e2f1df2cfa84e9fe2a9fc60f7529fbebeccb4b0",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/more-choice-less-clarity-why-ua-financing-starts-with-a-blank-sheet-of-paper/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "628cdb99d30e6c71a71f63505c40a8cbc8f976ac92716db3c596ba66c2bb4b9a",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/what-10-years-of-mlbb-taught-moonton-about-europe/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "22c999d950243d417721abe60f4d2d992f671c824d6993139e4dd26c44b15f33",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/plug-in-digital-acquires-twin-sails-interactive/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "e8473a06b9992402cfc383544b25bd7520f537db0670164bf1b811d9887c23cc",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/sensor-tower-introduces-web-store-revenue-estimates/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "e052acbdbfcc2f09aa5159184719a03c1a949defc1b19b0f248c56e26e52e4f9",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/angry-birds-2-promotes-the-angry-birds-movie-3-with-in-game-character-and-aspca-charity-campaign/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "5a4800d6299b5834c2211cacd06295092450e92388e21df50a38d506ae7027d5",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/supercell-offers-clash-royale-players-extra-gold-to-encourage-their-return/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "8939f6a156c6480f396750a66debc19f7e80cd90735a95b396c1fd86ccc86f1b",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/itv-studios-metavision-to-bring-thunderbirds-ip-to-roblox/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "3f6a928d30b194b2247c0fd674dad79e61f84866492444a702a9b7aa3532248f",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/epic-games-to-drop-blueprints-from-unreal-engine-6-as-ai-reshapes-migration-plans/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "d39ae8f25c7e23b333d256421fa02a3e492d6d11c50370b918d4c9c888bf5f23",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/uk-mobile-action-and-strategy-game-spending-falls-245-following-gta-6-launch/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "d67547fe80f1e3652debb7828bc7ffd6811a092bb42320b94e4dfd007cdf7fa6",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/who-will-you-meet-at-pg-connects-london-2027/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "adb77c47819b7c9f4810b0cbb380fd899b424e68a648dddd7c66ae323d7563fa",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/scopely-partners-with-marvel-for-monopoly-go-and-avengers-doomsday-crossover/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "1f90e64d47b3f5facf79ad248acb8d7fc7746dc8db5ff273b11ed7bc847e6bfa",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/21-mena-startups-graduate-from-the-third-exel-by-merak-accelerator-cohort/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "ec568b121be9b516fb1efa9871ba22bbb849fc5eefba8691768c962f5ed606d2",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/monopoly-go-surpasses-8-billion-in-lifetime-player-spending/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "47f3c3612f6d863feaaecfc813b1a96d4a930f5f856414299fe06ed637396563",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/gta-6-goes-gangbusters-week-in-mobile-games-podcast/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "4cd6b955c779ca06d50663cf3a49804ffe1b554388cac93bf2c9e348cae03744",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/nvidia-reinstates-jensen-huang-as-president-and-ceo/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "ef78b2c879fffc0af10416d08469b3c56f9dd39d8906e68dacbffde13d834c1f",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/us-mobile-game-spending-plummets-to-lowest-of-the-year-on-gta-6-launch-day/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "80ddb3816b6f92b5f657656e827ec91f580abb291b078a2cc597ae10ee0ef249",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/nintendos-shigeru-miyamoto-to-receive-inaugural-legend-award-at-dice-awards/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "d8a8650645326a9ec579af41b3eb0e4eea70d7a7332b610ae444fe7695d68030",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/pubg-mobile-partners-with-bentley-to-bring-luxury-vehicles-to-the-game/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "bb1df3789621168e01ea40b947cffb68a19eace00ac917f4bc06edb071a29381",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/hot-five-gta-6s-blockbuster-launch-layoffs-at-jam-city-and-google-plays-best-of-play-2026-winners/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "0ccab2095482eb7cb638e5de7726491345c10d1561f1f22bab55111b27bf6a7f",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/gta-6-generates-379bn-in-day-one-sales-to-become-the-biggest-entertainment-launch-in-history/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "6fc486f1dc7942b6ea1e1c4bd0cc08116a80f28501229339b7a902a32d921e84",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/five-tips-to-make-the-most-of-pocket-gamer-connects-london-2027/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "2b17d08aa5e40dd95d7e41704e11d61b125005cc67c970587326a2e34abb14aa",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/jam-city-lays-off-10-of-staff/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "5774605bb53442751bc9b2ba2feacebb33b64a66e8077da684162e8a138fefbf",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/is-gta-6-a-swan-song-for-big-budget-triple-a/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "45dc21ed34e0dd119ed7e34373846aaa2753a9a5af8e56beef7ef9ee9702366a",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/gta-6s-cultural-moment-pikmin-blooms-music-and-the-importance-of-playtests-week-in-views/",
+      "collected_at": "2026-11-29T02:13:35Z"
+    },
+    {
+      "id": "43ddab1702d687f615c9f57ed991413a351ce8b8a5b8d94dceece5a8ff34159c",
+      "source_id": "itch",
+      "canonical_url": "https://pologamesgd.itch.io/lastduck",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "fe1f3e8815271f48205b1cc7a89e798b36d3860548f60c4f9c0aa01f89690ab1",
+      "source_id": "itch",
+      "canonical_url": "https://thawrom.itch.io/tea-with-a-witch",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "c084967850c6d2f29f5015c4ff49723ec2ae778002f3a78ae823e96700f317a7",
+      "source_id": "itch",
+      "canonical_url": "https://swagboyhjd.itch.io/hello-john-doe",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "540ffdaec0666004c8d2f19b27c63126b066ae41bb576ec554fee7269d44bcbc",
+      "source_id": "itch",
+      "canonical_url": "https://maxwarren929-png.itch.io/die-trying",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "d5d096acb03382366bf09f9fc5aba683bd97e30d6e41f9cce65270f02989da5b",
+      "source_id": "itch",
+      "canonical_url": "https://datoast815.itch.io/five-days-with-carl",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "cda2a942448ce01e610328cf45deccfc7026af41c8934076164b3dce7ff27393",
+      "source_id": "itch",
+      "canonical_url": "https://jaimexzz.itch.io/vhal-a-coroa-de-ferro-frio",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "f2fb1fb6f5a56654a7ceb22990e2e4a8856398484b5fdad9e99c69c0baf83f22",
+      "source_id": "itch",
+      "canonical_url": "https://classically-trained-games.itch.io/castle-kaboom-intellivision-console-sprint",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "196e6a7497dd8b2f0ad1e836ab8bec060cf0d1753f02e15372847759f9c9910a",
+      "source_id": "itch",
+      "canonical_url": "https://motorollo666.itch.io/deep-descent-unchained",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "335764502c413a3efcd647d16e6f875a0b67b0f1ae205588c6ea3672d00a2cf8",
+      "source_id": "itch",
+      "canonical_url": "https://gmsy.itch.io/the-ancient-melody-song-of-aria",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "2a6280ef0a9021ba88be8b253d6f7dfceb6dbdf5a404f2bd69f3ab9017abd728",
+      "source_id": "itch",
+      "canonical_url": "https://aspie01.itch.io/kotowari-seals-of-kirigakure",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "083be92e3107fdf1906e22a683ac85f7a08936c9c490c55ded1c7e59ebb5c39d",
+      "source_id": "itch",
+      "canonical_url": "https://chpno.itch.io/puesto-de-cierta-manera",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "f39feff8ec5e0035818cdcc088ef54aa14e6d613d0dd4f28697ea73a953d051b",
+      "source_id": "itch",
+      "canonical_url": "https://raxzdv.itch.io/the-blackwood-large-house",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "4b798a168d90d3735d3b2dd6d019f16bda16f50867b800228687e7191f808156",
+      "source_id": "itch",
+      "canonical_url": "https://edencompiler.itch.io/loomwork",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "45cb9d9ce0f39453456bd9e396138a5bdb763f61e4f9c312676a25ab36c468fb",
+      "source_id": "itch",
+      "canonical_url": "https://fishesb.itch.io/deck-type",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "8d07d9b29a2d6524387061800ef22afe6a8fafbfccd46dd524041b0582546e4c",
+      "source_id": "itch",
+      "canonical_url": "https://animeinc.itch.io/lantern-meridian",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "470e38edb8d10263dd0c89de0da3a3360246ee0df87230051c80abfc110d9a6b",
+      "source_id": "itch",
+      "canonical_url": "https://mhtcoris.itch.io/uy-long-chin",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "facd7159107cbcfc0febfc22a28895563d0e979d7dc681da698f00fa0d239edf",
+      "source_id": "itch",
+      "canonical_url": "https://little-davids-studio.itch.io/dead-shuffle-demo",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "d6bd5f3a80d525b6b8ca3adb3c268c3ab5dc2f20dafcdaf54995a2b9ac63e1fb",
+      "source_id": "itch",
+      "canonical_url": "https://nlindenstruth.itch.io/scrunch-ball-demo",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "c912093ae6378b7fc619e151ba46b62d4989bb9650b8865bfc03ec07ba11c28e",
+      "source_id": "itch",
+      "canonical_url": "https://shinesosparkly.itch.io/snowscrape-scramble",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "4f4f9f45f9811750084de85d85a79f8a617f769ee4fbbba30187c6a541815c19",
+      "source_id": "itch",
+      "canonical_url": "https://trancension-labs.itch.io/node-chain",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "93f4c69822275db53e0b8d111fcd988e7b465264683ba0e95172d2052a32f2e2",
+      "source_id": "itch",
+      "canonical_url": "https://goatgame21.itch.io/dois-sundaes",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "7abe2ec55297003d3141c9a880375b0464825e73c935aa35723d06e33b8ae693",
+      "source_id": "itch",
+      "canonical_url": "https://tofi77.itch.io/jupiter-2011-incident",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "0eb8a4f17c073853f611a4813db6035b8b0b291e20d326da9d500a77cea3bf6a",
+      "source_id": "itch",
+      "canonical_url": "https://thelastship.itch.io/air-routes",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "111775a1df8c9425a97aa073889493987fa740b33774ddbb254c8e92fe940b4d",
+      "source_id": "itch",
+      "canonical_url": "https://zhangxaio.itch.io/zenkoipond",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "6a12ea4f57fa3b066724bcd4c91a8e26559ce5b41d5999f05907bec6096e9806",
+      "source_id": "itch",
+      "canonical_url": "https://ktdigitalstudio.itch.io/9-to-5-duel-duelo-clt",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "d5464a07413a5fa81a767a946fbf9b49e47fb3304cbf68ed7cfd0f9b065f26a5",
+      "source_id": "itch",
+      "canonical_url": "https://bossdev123.itch.io/coin-rush",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "19bfea6174a4c7168a7ed3c397ad039a302f611c16c67cfcbacce1a37a40ad45",
+      "source_id": "itch",
+      "canonical_url": "https://irfandanial538.itch.io/legend-of-kelantan-chapter-2-wau-bulan",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "2dbf1b8db6ba2cccdfd32e037fd0564b1bdb65e9db73256ace90a027bd03f14a",
+      "source_id": "itch",
+      "canonical_url": "https://zuper-powerz.itch.io/gunz-up-shoot-em-up",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "60acba11d8b8f5da198951c2eceeb11cf1aa00230b1637c52df10bcabf8ac9fd",
+      "source_id": "itch",
+      "canonical_url": "https://rengidev.itch.io/loop-tower",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "e10089701cc0e44d178b19c444d51a78bb55e3859f422c6c47c48f5013b8624e",
+      "source_id": "itch",
+      "canonical_url": "https://eding123.itch.io/galactic-crisis",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "f663d97bc282d2d9c00391d1a93fc329e80f59706f001d4b36e029670233c057",
+      "source_id": "itch",
+      "canonical_url": "https://warnydev.itch.io/kuroi-signal",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "add8cbbb3b5c25f2b508cacefb9466532189e3672ad173b62e9cc7afa79991b7",
+      "source_id": "itch",
+      "canonical_url": "https://broski-wind.itch.io/aftertheswell",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "8ba07901d9603842081de33d06f953d1b95bcaa95fc3c929c09fd053bdc0da45",
+      "source_id": "itch",
+      "canonical_url": "https://cod4real.itch.io/the-hollow-vow",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "243e284b2416fdef6fe18f1da137784dd928300ebf76f7525d95184d6f2dd392",
+      "source_id": "itch",
+      "canonical_url": "https://minty-arcade.itch.io/bearings",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "17668fb93202c616416415a7df77cb1aa8b34783c712a73121e648229aa579e7",
+      "source_id": "itch",
+      "canonical_url": "https://pixelddev.itch.io/pixel-rush",
+      "collected_at": "2026-11-29T02:13:36Z"
+    },
+    {
+      "id": "c11efa19bb5b05dff84bfc523272cd81a686e9efb78cb4a9071e132c0edcb888",
+      "source_id": "itch",
+      "canonical_url": "https://nmnv.itch.io/pop-it-to-the-moon",
+      "collected_at": "2026-11-29T02:13:36Z"
+    }
+  ]
+}
