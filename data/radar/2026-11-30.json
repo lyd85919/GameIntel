@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "observation_date": "2026-11-30",
+  "items": [
+    {
+      "id": "radar-ios-6826332099",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Tetro Marble Sort · 方块消行＋弹珠分类",
+      "summary": "将弹珠方块拖入棋盘，消除整行或整列后，弹珠进入传送带并按颜色装盒；传送带堵塞也会失败。可研究两个空间约束如何形成连锁决策。",
+      "source": "Softlaunch.games",
+      "url": "https://softlaunch.games/6826332099.html",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智",
+        "方块消除",
+        "颜色分类"
+      ],
+      "developer": "Quanite FZE",
+      "platform": "iOS",
+      "stage_note": "来源首次发现11月28日，覆盖美国等多个市场；不是小范围测试的确定证据。",
+      "store_url": "https://apps.apple.com/us/app/tetro-marble-sort/id6826332099",
+      "discovery_url": "https://softlaunch.games/6826332099.html",
+      "date": "2026-11-30",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-ios-6822333339",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Immortal Party: Pixel Quest · 自动攻击＋小队成长",
+      "summary": "角色自动攻击怪群，战后提升属性并招募剑士、弓手等成员，配合剧情任务与首领战推进。可研究自动战斗与简化队伍成长的组合。",
+      "source": "Softlaunch.games",
+      "url": "https://softlaunch.games/6822333339.html",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "自动战斗",
+        "小队",
+        "像素风"
+      ],
+      "developer": "Freeplay LLC",
+      "platform": "iOS",
+      "stage_note": "来源列发行日期11月27日，多个市场可用；不据此认定仍为区域测试。",
+      "store_url": "https://apps.apple.com/us/app/immortal-party-pixel-quest/id6822333339",
+      "discovery_url": "https://softlaunch.games/6822333339.html",
+      "date": "2026-11-30",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-ios-6836779550",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Skyscraper Simulator · 楼层布局＋放置经营",
+      "summary": "竖屏建造楼层，房间相邻产生收益协同，同时管理水电、施工人员与电梯交通，离线也能推进建设。可研究轻量空间规划如何衔接放置收益。",
+      "source": "Softlaunch.games",
+      "url": "https://softlaunch.games/6836779550.html",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "放置",
+        "模拟经营",
+        "空间布局"
+      ],
+      "developer": "SayGames LTD",
+      "platform": "iOS",
+      "stage_note": "来源首次发现11月24日，标注俄罗斯区域测试。",
+      "store_url": "https://apps.apple.com/ru/app/skyscraper-simulator/id6836779550",
+      "discovery_url": "https://softlaunch.games/6836779550.html",
+      "date": "2026-11-30",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-gp-com-parkcarloop-game",
+      "market": "casual_mobile",
+      "type": "榜单发现",
+      "title": "Car Flow: Parking Sort · 点按移车＋颜色分类",
+      "summary": "通过点按移动不同颜色的车辆，选择合理的移车顺序并清空停车场。核心是低操作门槛下的顺序规划，可作为单指益智原型参考。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.parkcarloop.game",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "停车",
+        "颜色分类",
+        "单指"
+      ],
+      "developer": "Game Studio Co.",
+      "platform": "Android",
+      "stage_note": "从 AppBrain 美国休闲新游榜发现，官方商店核对玩法；不转载榜单名次或估算下载量。",
+      "store_url": "https://play.google.com/store/apps/details?id=com.parkcarloop.game",
+      "discovery_url": "https://www.appbrain.com/stats/google-play-rankings/top_new_free/casual/us",
+      "date": "2026-11-30",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-gp-com-sofish-soeasymahjong2-gp",
+      "market": "casual_mobile",
+      "type": "榜单发现",
+      "title": "SoEasy Mahjong 2: Make Ten · 麻将配对＋凑十",
+      "summary": "在传统麻将同图案配对的基础上增加数字凑十规则，两种消除条件共用一套棋盘。适合研究复用相同素材与交互、改变匹配规则的低成本创新。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.sofish.soeasymahjong2.gp",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "麻将",
+        "数字益智",
+        "配对"
+      ],
+      "developer": "SOFISH GAMES",
+      "platform": "Android",
+      "stage_note": "从 AppBrain 美国休闲新游榜发现；商店已有11月上旬评论，非今日首次发行。",
+      "store_url": "https://play.google.com/store/apps/details?id=com.sofish.soeasymahjong2.gp",
+      "discovery_url": "https://www.appbrain.com/stats/google-play-rankings/top_new_free/casual/us",
+      "date": "2026-11-30",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-moon-active-splash-kingdom",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Splash Kingdom: Tower Blast · 物理益智",
+      "summary": "媒体将其描述为物理益智产品，报道在印度及以色列提供安卓和苹果版本。具体关卡操作仍待试玩或视频确认，不由产品名称推断塔防机制。",
+      "source": "MobileGamer.biz",
+      "url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "published_at": "2026-11-23",
+      "tags": [
+        "海外新品雷达",
+        "物理益智",
+        "区域测试"
+      ],
+      "developer": "Moon Active",
+      "platform": "Android / iOS",
+      "stage_note": "11月23日报道援引 AppMagic；当前地区可用性尚未独立核实。",
+      "store_url": null,
+      "discovery_url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "date": "2026-11-30",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-playrix-match-around",
+      "market": "casual_mobile",
+      "type": "测试观察",
+      "title": "Match Around · 三消＋二合",
+      "summary": "报道显示该作将三消与二合玩法组合，已出现印度和印度尼西亚下载记录。值得观察双核心玩法如何分工；关卡与外围循环仍需实际验证。",
+      "source": "MobileGamer.biz",
+      "url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "published_at": "2026-11-23",
+      "tags": [
+        "海外新品雷达",
+        "三消",
+        "合成",
+        "混合休闲"
+      ],
+      "developer": "Playrix",
+      "platform": "Android",
+      "stage_note": "11月23日报道援引 AppMagic；不将其他计划市场视为已确认上线。",
+      "store_url": null,
+      "discovery_url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "date": "2026-11-30",
+      "origin": "radar"
+    }
+  ]
+}

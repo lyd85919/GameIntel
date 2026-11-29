@@ -214,6 +214,30 @@
       "verification": "pending",
       "redistribution": "unverified",
       "evidence": "Public dated ranking page inspected on 2026-11-29; manual factual observations only. Automated access and redistribution not verified."
+    },
+    {
+      "id": "softlaunch_games",
+      "name": "Softlaunch.games",
+      "market": "casual_mobile",
+      "homepage": "https://softlaunch.games/",
+      "kind": "manual_only",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified",
+      "evidence": "Public editorial discovery only; API and automated access rights unverified."
+    },
+    {
+      "id": "appbrain",
+      "name": "AppBrain 新游榜",
+      "market": "casual_mobile",
+      "homepage": "https://www.appbrain.com/stats/google-play-rankings/top_new_free/casual/us",
+      "kind": "manual_only",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified",
+      "evidence": "Manual discovery only. Intelligence terms restrict scraping; no chart extraction or replication. https://www.appbrain.com/docs/intelligence-tos"
     }
   ]
 }

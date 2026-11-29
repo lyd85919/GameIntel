@@ -7,3 +7,5 @@
 - Update skills only from observed failures, reproducible tests or user-approved design decisions; log changes in docs/skill-changelog.md. Daily tasks cannot self-modify skills.
 
 - For image work read .agents/skills/image-acquisition/SKILL.md and docs/G1.8.md. Keep reviewed media separate; no automatic external image publication.
+
+- For overseas casual game discovery read .agents/skills/game-discovery/SKILL.md and docs/G1.9-radar.md; daily task still writes only the current daily issue.

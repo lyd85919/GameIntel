@@ -901,3 +901,5 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .card-detail .detail-summary{font-size:13px;line-height:1.65;margin:0 0 7px;color:var(--fg-light)}
 .card-detail .detail-meta{display:flex;flex-wrap:wrap;gap:4px 12px;font:inherit;font-size:11px;color:var(--fg-dim);word-break:normal;margin:0}
 .card-main .tags-row{margin-top:3px}.card-main .card-foot{margin-top:3px}
+
+.radar-notice{font-size:11px;color:var(--fg-dim);margin:0 0 8px}.card-detail>.detail-link{margin:5px 12px 0 0}

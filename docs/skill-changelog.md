@@ -9,3 +9,6 @@
 
 ## 2026-11-30 — G1.8.1 scan-first cards
 - User feedback: summary paragraphs make collapsed cards too dense. Full summary now belongs in expandable details, with compact secondary metadata. Search still indexes full summary; source and bookmark remain accessible when collapsed.
+
+## 2026-11-30 — G1.9 overseas game discovery
+- Added game-discovery skill, source policy and first curated radar observations. Discovery sources do not imply automated collection rights; official store corroboration preferred. Radar retains collapsed summaries.
