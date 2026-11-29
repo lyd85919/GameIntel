@@ -23,10 +23,11 @@ def bucket(value):
     return stamp(value.replace(hour=value.hour // 6 * 6, minute=0, second=0, microsecond=0))
 
 def approved(source):
-    return (source.get("enabled") is True
-            and source.get("verification") == "verified"
-            and source.get("redistribution") == "approved"
-            and source.get("kind") in {"rss", "official_api"})
+    return source.get("enabled") is True and (
+        (source.get("kind") == "rss" and source.get("redistribution") == "links_only"
+         and source.get("verification") in {"feed_documented", "feed_responded"})
+        or (source.get("verification") == "verified" and source.get("redistribution") == "approved"
+            and source.get("kind") in {"rss", "official_api"}))
 
 def fetch(url):
     if urlsplit(url).scheme != "https":

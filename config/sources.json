@@ -52,9 +52,10 @@
       "homepage": "https://mobilegamer.biz/",
       "kind": "rss",
       "endpoint": "https://mobilegamer.biz/feed/",
-      "enabled": false,
-      "verification": "pending",
-      "redistribution": "unverified"
+      "enabled": true,
+      "verification": "feed_responded",
+      "redistribution": "links_only",
+      "evidence": "Public RSS endpoint returned application/rss+xml in web check; runner parsing untested."
     },
     {
       "id": "pocketgamer",
@@ -63,9 +64,10 @@
       "homepage": "https://www.pocketgamer.biz/",
       "kind": "rss",
       "endpoint": "https://www.pocketgamer.biz/index.rss",
-      "enabled": false,
-      "verification": "pending",
-      "redistribution": "unverified"
+      "enabled": true,
+      "verification": "feed_responded",
+      "redistribution": "links_only",
+      "evidence": "Public RSS endpoint returned application/rss+xml in web check; runner parsing untested."
     },
     {
       "id": "gamerefinery",
@@ -96,9 +98,10 @@
       "homepage": "https://itch.io/",
       "kind": "rss",
       "endpoint": "https://itch.io/feed/new.xml",
-      "enabled": false,
-      "verification": "pending",
-      "redistribution": "unverified"
+      "enabled": true,
+      "verification": "feed_documented",
+      "redistribution": "links_only",
+      "evidence": "https://itch.io/docs/api/overview"
     },
     {
       "id": "alphabetagamer",

@@ -53,3 +53,14 @@ class CloudTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+class PublicLinkTests(unittest.TestCase):
+    def test_documented_feed_only_exports_links(self):
+        xml = b"<rss><channel><item><link>https://example.com/new</link><title>Do not copy</title></item></channel></rss>"
+        source = dict(RSS, verification="feed_documented", redistribution="links_only")
+        with tempfile.TemporaryDirectory() as d:
+            report = run({"sources":[source]},{"steam":[]},d,get=lambda url:xml,
+                         clock=lambda:NOW,pause=lambda n:None)
+            self.assertEqual(report["news"],1)
+            row = json.loads((Path(d)/"news/2026-01.json").read_text())["rows"][0]
+            self.assertEqual(set(row),{"id","source_id","canonical_url","collected_at"})
