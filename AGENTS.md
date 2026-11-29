@@ -1,0 +1,7 @@
+# GameIntel agent guide
+- Goal: Chinese, evidence-based game industry intelligence for mini games, casual mobile and Steam indie/small games. Prioritize practical product research, not a raw link aggregator.
+- Before editing read docs/G1.4.md (daily data contract), docs/G1.6.md (quality gate), docs/G1.7.md (UI/skills migration) and applicable skills under .agents/skills.
+- Daily editorial agents read intel-research, intel-editor and source-audit; only create today's issue, never edit code or prior issues. Explicitly fetch these files when running remotely; automatic skill discovery is not assumed.
+- UI agents read web-design and web-development; use references/GameBrief as baseline, retain static JSON, local-only preferences and existing archival workflows. Never expose unprocessed RSS, invented images/scores or credentials. Separate publication date and issue date.
+- Run relevant tests and actual browser checks at 1366x768 and 390x844; report unverified checks. Preserve existing data, no breaking schema changes without an explicit migration. Prefer atomic commits and verify deployed version separately.
+- Update skills only from observed failures, reproducible tests or user-approved design decisions; log changes in docs/skill-changelog.md. Daily tasks cannot self-modify skills.
