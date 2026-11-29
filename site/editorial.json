@@ -2,6 +2,16 @@
   "schema_version": 1,
   "items": [
     {
+      "id": "20261129-steam",
+      "market": "steam",
+      "type": "新品观察",
+      "date": "2026-11-29",
+      "title": "Steam 独立游戏本周发行观察",
+      "summary": "本周发行列表可用于发现新产品，再按核心机制建立研究样本。当前尚未形成连续的历史采集，不对品类增长作判断。",
+      "source": "SteamDB（人工参考）",
+      "url": "https://steamdb.info/upcoming/?tagid=492&week=2026W48"
+    },
+    {
       "id": "20261129-mini",
       "market": "mini_game",
       "type": "市场观察",
@@ -12,6 +22,36 @@
       "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-11-26&period=day&platform=wx_minigame&rank_type=most_played"
     },
     {
+      "id": "20261126-boat",
+      "market": "casual_mobile",
+      "type": "新游测试",
+      "date": "2026-11-26",
+      "title": "Supercell 重新测试 Boat Game，转向撤离射击",
+      "summary": "据报道，Supercell 在美国、加拿大等五个市场开放新版商店页面，并开展有限测试。新版以搜集资源后成功撤离为核心，与早期测试版本的方向有所不同；正式发行时间尚未公布。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/supercell-shooter-boat-game-is-back-in-limited-testing/"
+    },
+    {
+      "id": "20261125-flow",
+      "market": "casual_mobile",
+      "type": "市场与数据",
+      "date": "2026-11-25",
+      "title": "Flow 益智玩法进入混合休闲收入榜前列",
+      "summary": "Mobilegamer 援引 AppMagic 数据称，2026 年第三季度混合休闲益智游戏内购收入前十中，六款采用 Flow 类玩法。这是第三方统计口径，不能直接视为包含广告收入的总收入排名。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/data-digest-monopoly-go-hits-8bn-block-blast-and-vita-mahjong-lead-ad-charts-korea-stats-more/"
+    },
+    {
+      "id": "20261125-wechat",
+      "market": "mini_game",
+      "type": "市场观察",
+      "date": "2026-11-25",
+      "title": "微信畅玩榜：轻度益智与塔防共同进入头部",
+      "summary": "游戏研究所 Pro 的当日榜单显示，《羊了个羊：星球》居首，《赵云与阿斗》位列第四。前十还包含消除、螺丝和找物类产品。榜单名次仅反映该榜口径，不等同于收入。",
+      "source": "游戏研究所 Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-11-25&period=day&platform=wx_minigame&rank_type=most_played"
+    },
+    {
       "id": "20261129-casual",
       "market": "casual_mobile",
       "type": "新游测试",
@@ -20,16 +60,6 @@
       "summary": "Mobilegamer 报道 Outfit7 的 Roll & Merge: Farm Go 已在部分市场测试。值得跟踪合成玩法与经营题材的组合，以及测试范围是否扩大。",
       "source": "Mobilegamer.biz",
       "url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/"
-    },
-    {
-      "id": "20261129-steam",
-      "market": "steam",
-      "type": "新品观察",
-      "date": "2026-11-29",
-      "title": "Steam 独立游戏本周发行观察",
-      "summary": "本周发行列表可用于发现新产品，再按核心机制建立研究样本。当前尚未形成连续的历史采集，不对品类增长作判断。",
-      "source": "SteamDB（人工参考）",
-      "url": "https://steamdb.info/upcoming/?tagid=492&week=2026W48"
     }
   ]
 }
