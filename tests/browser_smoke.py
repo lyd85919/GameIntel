@@ -28,7 +28,7 @@ def main():
                 errors=[]
                 page.on("pageerror",lambda exc: errors.append(str(exc)))
                 page.goto(url,wait_until="networkidle")
-                expect(page.locator("#status")).to_contain_text("G1.7")
+                expect(page.locator("#status")).to_contain_text("G1.8")
                 expect(page.locator(".cat-chip")).to_have_count(6)
                 page.locator("#date").select_option("all")
                 cards=page.locator("#brief-list .card")
@@ -38,6 +38,17 @@ def main():
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "Horizontal overflow"
                 assert page.locator("#content").evaluate("e => e.scrollWidth <= e.clientWidth + 1"), "Content overflow"
                 page.screenshot(path=str(args.screenshots/f"gameintel-{width}.png"),full_page=True)
+                # Mock the external transport only, exercise actual indexed records and fallback.
+                page.route("https://shared.fastly.steamstatic.com/**",lambda route: route.fulfill(status=200,content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="104" height="76"><rect width="104" height="76" fill="#456"/></svg>'))
+                page.get_by_role("button",name="新游发现",exact=False).click()
+                expect(page.locator(".cover-link")).to_have_count(len(data["media"]))
+                if data["media"]:
+                    cover=page.locator(".cover-link img").first
+                    expect(cover).to_be_visible()
+                    cover.evaluate("e => e.dispatchEvent(new Event('error'))")
+                    expect(page.locator(".cover-link")).to_have_count(len(data["media"])-1)
+                page.get_by_role("button",name="今日要闻",exact=False).click()
+                expect(page.locator(".cover-link")).to_have_count(0)
                 first_id=cards.first.get_attribute("data-id")
                 cards.first.get_by_role("button",name="详情",exact=True).click()
                 expect(page.locator(".card.is-open .card-detail").first).to_be_visible()

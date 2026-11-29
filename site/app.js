@@ -20,6 +20,20 @@ function category(x){for(const s of ["biz","new_games","market","mechanic"])if(i
 function sourceMatch(x){return state.source==="all"||x.source===state.source}
 function queryMatch(x){return [x.title,x.summary,x.source,x.type,...(x.tags||[])].join(" ").toLowerCase().includes(state.query.toLowerCase())}
 function changeSection(s){state.section=s;state.limit=40;if(s==="saved")state.date="all";else if(!sections.some(([k])=>k===s)){}$("content").scrollTop=0;render()}
+function makeCover(x){
+ if(state.section!=="new_games")return null;
+ const m=state.data.media?.[x.id];
+ if(!m||m.display!=="editorial_preview")return null;
+ const a=safeLink(m.source_url,"");
+ if(a.tagName!=="A")return null;
+ let u;try{u=new URL(m.image_url)}catch{return null}
+ if(u.protocol!=="https:"||u.username||u.password)return null;
+ a.className="cover-link";a.title=m.credit;a.setAttribute("aria-label",m.credit+"，打开商店");
+ const img=el("img",undefined,"card-cover");
+ img.alt="";img.loading="lazy";img.decoding="async";img.referrerPolicy="no-referrer";
+ img.addEventListener("error",()=>a.remove(),{once:true});
+ a.append(img);img.src=u.href;return a;
+}
 function makeCard(x){
  const item=el("article",undefined,"card"+(read.has(x.id)?" is-read":"")+(state.opened.has(x.id)?" is-open":""));
  item.dataset.id=x.id;
@@ -39,7 +53,7 @@ function makeCard(x){
  if(saved.has(x.id))saved.delete(x.id);else saved.add(x.id);
  store("gameintel.saved.v1",saved);render();
  });bookmark.setAttribute("aria-label",saved.has(x.id)?"取消收藏":"收藏");bookmark.setAttribute("aria-pressed",String(saved.has(x.id)));
- foot.append(bookmark);main.append(foot);body.append(main);item.append(body);
+ foot.append(bookmark);main.append(foot);const cover=makeCover(x);if(cover)body.append(cover);body.append(main);item.append(body);
  const detail=el("div",undefined,"card-detail");detail.append(el("p","归档日期："+x.date),el("p","来源日期："+(pub||"未知")),el("p","来源："+x.source),safeLink(x.url,"打开原文"));item.append(detail);
  return item;
 }
@@ -88,5 +102,5 @@ $("source").addEventListener("change",e=>{state.source=e.target.value;state.limi
 $("search").addEventListener("input",e=>{state.query=e.target.value.trim();state.limit=40;render()});
 $("market-view").addEventListener("click",()=>changeSection("snapshots"));
 $("sources-view").addEventListener("click",()=>changeSection("sources"));
-async function refresh(){try{$("status").textContent="读取情报中…";const r=await fetch("./data.json",{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(!Array.isArray(d.editorial)||!Array.isArray(d.sources))throw Error("数据结构不匹配");state.data=d;$("status").textContent="G1.7 · "+(latest()?"最新刊期 "+latest():"首期日报未归档")+" · 构建 "+String(d.built_at||"").slice(0,16).replace("T"," ")+" UTC";render()}catch(e){$("status").textContent="读取失败："+e.message;if(!state.data){$("empty").hidden=false;$("empty").textContent="无法读取情报数据，请刷新。"}}}
+async function refresh(){try{$("status").textContent="读取情报中…";const r=await fetch("./data.json",{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(!Array.isArray(d.editorial)||!Array.isArray(d.sources))throw Error("数据结构不匹配");state.data=d;$("status").textContent="G1.8 · "+(latest()?"最新刊期 "+latest():"首期日报未归档")+" · 构建 "+String(d.built_at||"").slice(0,16).replace("T"," ")+" UTC";render()}catch(e){$("status").textContent="读取失败："+e.message;if(!state.data){$("empty").hidden=false;$("empty").textContent="无法读取情报数据，请刷新。"}}}
 $("refresh").addEventListener("click",refresh);refresh();

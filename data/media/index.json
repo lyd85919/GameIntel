@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "brief_id": "attack-of-the-astrals-launch-20261126",
+      "product_id": "steam:3991790",
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3991790/35140118e5977a29e7c052485e55b0a0e09b174b/header.jpg?t=1795842412",
+      "source_url": "https://store.steampowered.com/app/3991790/",
+      "credit": "Steam 商店 · Attack of the Astrals",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-11-29"
+    },
+    {
+      "brief_id": "astral-throne-2-launch-20261126",
+      "product_id": "steam:4084400",
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084400/a3bc0abf17611288d72ccc24c1e022b10396049a/header.jpg?t=1795799631",
+      "source_url": "https://store.steampowered.com/app/4084400/",
+      "credit": "Steam 商店 · Astral Throne II",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-11-29"
+    },
+    {
+      "brief_id": "mirrorbane-early-access-20261126",
+      "product_id": "steam:4679490",
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679490/59464c1b46aa61df65cfd3be996bdff40b2b7548/header.jpg?t=1795770674",
+      "source_url": "https://store.steampowered.com/app/4679490/",
+      "credit": "Steam 商店 · Mirrorbane",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-11-29"
+    }
+  ]
+}

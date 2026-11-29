@@ -891,3 +891,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 #more-wrap{text-align:center;margin-top:10px}
 @media(min-width:1000px){.brief-list{grid-template-columns:repeat(2,minmax(0,1fr))}.content{padding:10px 14px}.card-title{font-size:15px}}
 @media(max-width:600px){.topbar,.filterbar{padding-inline:9px}.catbar{padding-inline:8px}.content{padding:7px 9px 10px}.card{padding:8px 9px}.card-title{font-size:15px}.card-summary{font-size:13px}.filter-controls label{flex:1 1 120px}.filter-controls select{flex:1;max-width:100%}.filter-controls .search-label{flex:1 1 100%}.cat-chip{min-height:32px}.market-chip{min-height:30px}.footer-btn{white-space:nowrap}}
+
+/* G1.8: official landscape cover, no distortion or empty placeholder */
+.cover-link{flex:0 0 104px;display:block;width:104px;text-decoration:none}
+.cover-link .card-cover{display:block;width:104px;height:76px;object-fit:contain;object-position:center;background:var(--bg-dark);border-radius:5px}
+@media(max-width:600px){.cover-link{flex-basis:88px;width:88px}.cover-link .card-cover{width:88px;height:68px}}

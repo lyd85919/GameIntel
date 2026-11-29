@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "steam",
+      "mode": "manual_editorial_preview",
+      "hosts": [
+        "shared.fastly.steamstatic.com",
+        "shared.akamai.steamstatic.com",
+        "cdn.cloudflare.steamstatic.com",
+        "cdn.akamai.steamstatic.com"
+      ],
+      "public_display": "curated_only"
+    },
+    {
+      "id": "itch",
+      "mode": "rss_candidate",
+      "hosts": [
+        "img.itch.zone"
+      ],
+      "public_display": "pending_review"
+    },
+    {
+      "id": "pocketgamer",
+      "mode": "rss_candidate",
+      "hosts": [
+        "media.pocketgamer.biz"
+      ],
+      "public_display": "pending_review"
+    },
+    {
+      "id": "mobilegamer",
+      "mode": "disabled",
+      "hosts": [],
+      "public_display": "disabled"
+    },
+    {
+      "id": "rps",
+      "mode": "disabled",
+      "hosts": [],
+      "public_display": "disabled"
+    }
+  ]
+}
