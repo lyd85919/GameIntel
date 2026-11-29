@@ -47,7 +47,7 @@ def build(out):
     for name in ("app.js","style.css"):
         digest = hashlib.sha256((out/name).read_bytes()).hexdigest()[:12]
         html = html.replace("./"+name, "./"+name+"?v="+digest)
-    html = html.replace("PUBLIC BETA", "G1.5")
+    html = html.replace("PUBLIC BETA", "G1.7")
     html = html.replace("原创编辑摘要与公开链接索引 · 数据不代表全市场 · 无 AI 运行依赖", "中文行业简讯 · 数据不代表全市场")
     (out/"index.html").write_text(html,encoding="utf-8")
     (out/".nojekyll").touch()

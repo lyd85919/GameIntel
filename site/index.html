@@ -1,8 +1,36 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#10151c"><title>GameIntel · 游戏行业情报</title><link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script></head>
-<body><header><a class="brand" href="./">GAME<span>INTEL</span></a><div class="sub">游戏行业情报终端 <small>PUBLIC BETA</small></div><span id="status" role="status">读取数据中</span></header>
-<div class="layout"><aside><nav aria-label="栏目"><button data-view="overview" class="active">行业首页</button><button data-view="news">行业资讯</button><button data-view="discover">新游发现</button><button data-view="market">市场行情</button><button data-view="sources">数据来源</button></nav><p class="aside-note">研究范围<br>小程序游戏 / 休闲手游 / Steam 独立游戏</p></aside>
-<main><div class="heading"><div><p class="eyebrow">MARKET INTELLIGENCE</p><h1 id="page-title">行业首页</h1><p id="page-desc">跟踪产品、玩法与市场变化</p></div><label class="search">搜索 <input id="search" type="search" placeholder="关键词 / 来源"></label></div>
-<div id="markets" class="tabs"><button data-market="all" class="active">全部市场</button><button data-market="mini_game">小程序游戏</button><button data-market="casual_mobile">休闲手游</button><button data-market="steam">Steam 游戏</button></div>
-<div id="stats" class="stats"></div><section id="content" aria-live="polite"></section></main></div>
-<footer>GameIntel · 原创编辑摘要与公开链接索引 · 数据不代表全市场 · 无 AI 运行依赖</footer></body></html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#13141c">
+<title>GameIntel · 游戏行业情报</title>
+<link rel="stylesheet" href="./style.css"><script defer src="./app.js"></script>
+</head>
+<body>
+<div class="app">
+<header class="topbar">
+ <div class="topbar-row">
+  <div class="brand"><span class="brand-mark">GI</span><div class="brand-text"><h1 class="brand-title">Game Intel <small>G1.7</small></h1><span class="brand-sub">游戏情报中心</span></div></div>
+  <div class="top-actions"><button class="icon-btn" id="refresh" aria-label="刷新" title="刷新">↻</button></div>
+ </div>
+ <div class="topbar-meta" id="status" role="status">读取情报中…</div>
+</header>
+<nav id="catbar" class="catbar" aria-label="情报栏目"></nav>
+<div class="filterbar" id="filterbar">
+ <div id="markets" class="marketbar" aria-label="市场"></div>
+ <div class="filter-controls">
+  <label>刊期 <select id="date"></select></label>
+  <label>来源 <select id="source"></select></label>
+  <label class="search-label"><span class="sr-only">搜索</span><input id="search" type="search" placeholder="搜索游戏 / 玩法 / 来源"></label>
+ </div>
+</div>
+<main class="content" id="content">
+ <div id="heading" class="section-head"></div>
+ <div id="coverage"></div>
+ <div id="brief-list" class="brief-list"></div>
+ <div id="empty" class="empty" hidden></div>
+ <div id="more-wrap"></div>
+</main>
+<footer class="bottombar"><div id="footer-status" class="statusline">正在读取</div><button id="market-view" class="footer-btn">市场行情</button><button id="sources-view" class="footer-btn">数据来源</button></footer>
+</div>
+</body></html>
