@@ -190,6 +190,30 @@
       "enabled": false,
       "verification": "pending",
       "redistribution": "unverified"
+    },
+    {
+      "id": "gamelook",
+      "name": "GameLook 游戏大观",
+      "market": "mixed",
+      "homepage": "https://www.gamelook.com.cn/",
+      "kind": "rss",
+      "endpoint": "https://www.gamelook.com.cn/feed",
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified",
+      "evidence": "Third-party RSS directory identifies feed; HTTPS endpoint could not be verified on 2026-11-29. No automatic collection enabled."
+    },
+    {
+      "id": "game_research_pro",
+      "name": "游戏研究所 Pro",
+      "market": "mini_game",
+      "homepage": "https://ai.xianjianwendao.com/kb/rank",
+      "kind": "ranking",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified",
+      "evidence": "Public dated ranking page inspected on 2026-11-29; manual factual observations only. Automated access and redistribution not verified."
     }
   ]
 }
