@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-11-29",
+  "coverage": {
+    "mini_game": "核实11月28日抖音热门榜与微信畅玩榜；微信头部格局与既有简讯重复，未另发。未核实到新的平台政策。",
+    "casual_mobile": "覆盖11月27日新品发行、跨平台移植、直销及创作者分成报道。",
+    "steam": "核实11月26日三款战术构筑新品的Steam商店信息；商店页面发布日期未知，发行日期写入正文。"
+  },
+  "items": [
+    {
+      "id": "douyin-hot-ranking-20261128",
+      "market": "mini_game",
+      "type": "榜单变化",
+      "title": "抖音热门榜：经营新品排名明显上升",
+      "summary": "游戏研究所Pro的11月28日抖音热门榜显示，《暖伴时光》上升42位至第14名，《开店赚赚赚》重返榜单并位列第三。该榜反映平台热度排名，不代表实际收入。",
+      "source": "游戏研究所 Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-11-28&period=day&platform=dy_minigame&rank_type=most_played",
+      "published_at": "2026-11-28",
+      "tags": [
+        "抖音",
+        "模拟经营"
+      ]
+    },
+    {
+      "id": "playtika-d2c-q3-2026",
+      "market": "casual_mobile",
+      "type": "商业化数据",
+      "title": "Playtika 三季度直销收入占比达40.8%",
+      "summary": "PocketGamer依据财报统计，Playtika第三季度直接面向消费者的收入为2.751亿美元，同比增长31.4%，环比下降4.1%。直销占总销售额的40.8%，但绝对收入已连续三个季度环比下降。",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/revealed-how-much-direct-to-consumer-revenue-games-publishers-really-made-in-q3-2026/",
+      "published_at": "2026-11-27",
+      "tags": [
+        "D2C",
+        "内购",
+        "休闲手游"
+      ]
+    },
+    {
+      "id": "melon-sandbox-creator-payout-2026-11",
+      "market": "casual_mobile",
+      "type": "市场数据",
+      "title": "Melon Sandbox 创作者分成同比翻倍",
+      "summary": "据PocketGamer报道，Melon Sandbox今年一月至十一月向创作者支付137万美元，同比增长102%。截至十月，已有来自51个国家的426名创作者获得分成，平台月度玩家规模增至2500万。",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/melon-sandbox-creator-payouts-rise-102-to-137m-in-2026/",
+      "published_at": "2026-11-27",
+      "tags": [
+        "UGC",
+        "沙盒",
+        "创作者经济"
+      ]
+    },
+    {
+      "id": "field-day-global-launch-2026-11",
+      "market": "casual_mobile",
+      "type": "新品发行",
+      "title": "Field Day 全球上线并加入组队模式",
+      "summary": "Bit Odd的多人撤离动作游戏已结束部分地区先行发行，在安卓和苹果平台全球推出。玩家在怪物出没的城市争夺战利品，通过角色能力、装备及分支技能树形成不同战斗构筑，新版本还加入好友组队功能。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/new-game-digest-digimon-alysion-monster-hunter-rise-field-day-cruise-chefs-more/",
+      "published_at": "2026-11-27",
+      "tags": [
+        "撤离",
+        "动作",
+        "技能构筑"
+      ]
+    },
+    {
+      "id": "cruise-chefs-global-launch-2026-11",
+      "market": "casual_mobile",
+      "type": "新品发行",
+      "title": "Cruise Chefs 将烹饪与邮轮经营结合",
+      "summary": "Cooking Fever开发商Nordcurrent推出面向全球的安卓及苹果手游。产品以限时烹饪和服务乘客为核心，同时加入港口旅行、厨房升级、食材种植和玩家交易等外围经营内容。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/new-game-digest-digimon-alysion-monster-hunter-rise-field-day-cruise-chefs-more/",
+      "published_at": "2026-11-27",
+      "tags": [
+        "烹饪",
+        "时间管理",
+        "经营"
+      ]
+    },
+    {
+      "id": "everything-is-crab-mobile-launch-2026-11",
+      "market": "casual_mobile",
+      "type": "跨平台发行",
+      "title": "Everything is Crab 移植移动端",
+      "summary": "动物进化题材的肉鸽游戏已登陆安卓及苹果平台。玩家通过捕猎、觅食或躲避其他生物求生，并从超过160种进化及专精选项中构筑角色。移动版保留已有电脑端内容，提供触屏操作与免费体验。",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/new-release-roundup-monster-hunter-rise-netflix-digimon-alysion-field-day-and-more/",
+      "published_at": "2026-11-27",
+      "tags": [
+        "肉鸽",
+        "进化",
+        "构筑",
+        "移植"
+      ]
+    },
+    {
+      "id": "attack-of-the-astrals-launch-20261126",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Attack of the Astrals 用移动直接触发攻击",
+      "summary": "这款回合制战术肉鸽于11月26日登陆Steam。角色移动时可与路径上的单位交换位置，到达目标格后自动发动范围攻击，每回合由三次移动组成，无需额外选择攻击菜单。商店提供试玩版及简体中文支持。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/3991790/Attack_of_the_Astrals/",
+      "published_at": null,
+      "tags": [
+        "战棋",
+        "肉鸽",
+        "极简交互"
+      ]
+    },
+    {
+      "id": "astral-throne-2-launch-20261126",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Astral Throne II 将传统战棋与局内构筑结合",
+      "summary": "Zero Sun Games于11月26日推出续作，玩家在随机生成的世界地图上推进，通过装备、职业和技能搭配组建队伍。战斗包含武器及魔法克制、永久死亡等机制，局外成长不提供可反复刷取的数值强化。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4084400/Astral_Throne_II_Age_of_the_Phoenix/",
+      "published_at": null,
+      "tags": [
+        "战棋",
+        "肉鸽",
+        "队伍构筑"
+      ]
+    },
+    {
+      "id": "mirrorbane-early-access-20261126",
+      "market": "steam",
+      "type": "抢先体验",
+      "title": "Mirrorbane 采用五人共享牌组的战术构筑",
+      "summary": "11月26日开启抢先体验的Mirrorbane将五名佣兵的职业牌和专属牌组合成同一套牌组。战斗中可针对个人、职业或全队使用卡牌，探索结束后回城招募、治疗及训练角色。开发商预计抢先体验持续约一年。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4679490/Mirrorbane/",
+      "published_at": null,
+      "tags": [
+        "卡牌构筑",
+        "小队",
+        "回合制",
+        "城镇经营"
+      ]
+    }
+  ]
+}
