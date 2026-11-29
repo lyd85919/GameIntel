@@ -1,8 +1,10 @@
+import json
 import sqlite3
 import tempfile
 import unittest
 from pathlib import Path
-from gameintel.__main__ import initialize
+from gameintel.__main__ import ROOT, initialize
+from gameintel.cloud import approved
 
 class FoundationTests(unittest.TestCase):
     def setUp(self):
@@ -14,12 +16,17 @@ class FoundationTests(unittest.TestCase):
         self.addCleanup(self.db.close)
         self.db.execute("PRAGMA foreign_keys=ON")
 
-    def test_sources_default_disabled_and_init_idempotent(self):
-        count = self.db.execute("SELECT count(*) FROM sources").fetchone()[0]
-        self.assertGreater(count, 0)
-        self.assertEqual(self.db.execute("SELECT count(*) FROM sources WHERE enabled=1").fetchone()[0], 0)
+    def test_source_configuration_and_init_idempotent(self):
+        sources = json.loads((ROOT / "config/sources.json").read_text(encoding="utf-8"))["sources"]
+        expected = {s["id"]: int(s["enabled"]) for s in sources}
+        self.assertGreater(len(expected), 0)
+        self.assertEqual(len(expected), len(sources))
+        for source in sources:
+            if source["enabled"]:
+                self.assertTrue(approved(source), source["id"])
+        self.assertEqual(dict(self.db.execute("SELECT id, enabled FROM sources")), expected)
         initialize(self.path)
-        self.assertEqual(self.db.execute("SELECT count(*) FROM sources").fetchone()[0], count)
+        self.assertEqual(dict(self.db.execute("SELECT id, enabled FROM sources")), expected)
 
     def test_snapshot_identity_and_history(self):
         sql = """INSERT INTO snapshots (source_id,subject_type,subject_id,metric,sample_key,region,
