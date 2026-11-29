@@ -12,3 +12,6 @@
 
 ## 2026-11-30 — G1.9 overseas game discovery
 - Added game-discovery skill, source policy and first curated radar observations. Discovery sources do not imply automated collection rights; official store corroboration preferred. Radar retains collapsed summaries.
+
+## 2026-11-30 — G2.0 radar expansion
+- Broadened source scope, taxonomy and publisher watch targets; distinguish editorial discovery, link RSS and manual-only entrypoints. Added 8 evidence-backed observations and mechanism-research export skill. Automatic cross-repository writing is not enabled.

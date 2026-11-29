@@ -161,6 +161,217 @@
       "discovery_url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
       "date": "2026-11-30",
       "origin": "radar"
+    },
+    {
+      "id": "radar-gp-com-oakever-babaabye",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "BaBaa Bye! · 方向逃脱＋连锁解锁",
+      "summary": "点按动物让它沿朝向直线移动，遇障碍即停。动物离场会逐步解锁笼子，炸弹和倒计时火箭形成额外约束。研究价值在于简单移除操作如何衍生多步依赖关系。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.oakever.babaabye",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "顺序规划",
+        "单指"
+      ],
+      "developer": "Oakever Games",
+      "platform": "Android",
+      "stage_note": "Softlaunch.games 记录11月26日首次在挪威发现；测试状态为第三方观察。",
+      "store_url": "https://play.google.com/store/apps/details?id=com.oakever.babaabye",
+      "discovery_url": "https://softlaunch.games/com.oakever.babaabye.html",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": [
+        "NO"
+      ]
+    },
+    {
+      "id": "radar-gp-com-fliqs-tidy-room-buster",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Tidy Room Buster · 杂物寻找＋场景整理",
+      "summary": "玩家在堆叠杂物中辨认并整理物品，逐渐清理书桌、卧室与客厅。官方介绍未明确所有消除规则；可研究整理反馈与场景主题如何增加分类益智的表现价值。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=us&id=com.fliqs.tidy.room.buster",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "整理",
+        "观察"
+      ],
+      "developer": "Unico Studio",
+      "platform": "Android",
+      "stage_note": "Softlaunch.games 首见11月27日，列出芬兰、爱尔兰、挪威等市场；官方美区商店亦可访问。",
+      "store_url": "https://play.google.com/store/apps/details?gl=us&id=com.fliqs.tidy.room.buster",
+      "discovery_url": "https://softlaunch.games/com.fliqs.tidy.room.buster.html",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": [
+        "FI",
+        "IE",
+        "NO"
+      ]
+    },
+    {
+      "id": "radar-ios-6834549114",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Pop Drops! · 数格矩形＋消除",
+      "summary": "根据数字确定矩形覆盖的格数，通过延展区域消除棋盘内容。产品将经典数格推理包装成短局空间益智，可研究区域划分规则与清空反馈的结合。",
+      "source": "Softlaunch.games",
+      "url": "https://softlaunch.games/6834549114.html",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "空间布局",
+        "数字益智"
+      ],
+      "developer": "Cheer Games LTD",
+      "platform": "iOS",
+      "stage_note": "来源列11月26日首次发现于美国，区域测试标记来自第三方。",
+      "store_url": null,
+      "discovery_url": "https://softlaunch.games/6834549114.html",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "id": "radar-ios-6818012389",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Sand Gecko! · 颜色吞食＋容量限制",
+      "summary": "不同颜色的壁虎只能吞食同色目标，体长决定吞食量；轨道只有五格，长壁虎最多占三格。可研究有限缓冲区容量与任务完成效率之间的决策冲突。",
+      "source": "Softlaunch.games",
+      "url": "https://softlaunch.games/6818012389.html",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "颜色分类",
+        "空间布局"
+      ],
+      "developer": "ACTIONFIT Ltd.",
+      "platform": "iOS",
+      "stage_note": "来源列11月27日美国首次发现；尚未独立试玩。",
+      "store_url": null,
+      "discovery_url": "https://softlaunch.games/6818012389.html",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "id": "radar-ios-6832553936",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Slinky Kitty · 长条角色＋顺序疏通",
+      "summary": "玩家选择猫咪移动顺序，使不同颜色的长条猫从对应出口离开。先移走占据关键空间的角色会为其他角色打开通路，形成以腾挪顺序为核心的空间解谜。",
+      "source": "Softlaunch.games",
+      "url": "https://softlaunch.games/6832553936.html",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "空间布局",
+        "顺序规划"
+      ],
+      "developer": "ACTIONFIT Ltd.",
+      "platform": "iOS",
+      "stage_note": "IndieTower 新品列表发现；Softlaunch.games 列11月27日美国首次发现。",
+      "store_url": null,
+      "discovery_url": "https://indietower.com/new/games/casual",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "id": "radar-gp-com-snapbreak-solcesto",
+      "market": "casual_mobile",
+      "type": "抢先体验",
+      "title": "Sol Cesto · 概率选行＋规则构筑",
+      "summary": "每轮选择战斗棋盘四行之一，落点由该行四格随机决定，可能遭遇怪物、宝箱或陷阱。装备和特殊牙齿能修改概率与规则，核心研究价值是少量输入产生风险管理和构筑决策。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.solcesto",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "轻战术",
+        "肉鸽",
+        "概率构筑",
+        "单指"
+      ],
+      "developer": "Snapbreak",
+      "platform": "Android",
+      "stage_note": "Gameforce Mobile 11月28日报道移动端抢先体验；商店确认玩法，完整移动版发行时间仍待确认。",
+      "store_url": "https://play.google.com/store/apps/details?id=com.snapbreak.solcesto",
+      "discovery_url": "https://www.gameforcemobile.com/news/6086-sol-cesto-enters-android-early-access-and-turns-dungeon-crawling-into-a-delightfully-unpre",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": []
+    },
+    {
+      "id": "radar-gp-com-pixo-games-bolt-bros",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Bolt Bros · 拆解螺丝＋临时槽",
+      "summary": "旋转三维物体寻找螺丝，按顺序拆除并将颜色匹配到盒子，临时槽位有限。额外槽位和工具可改变局面，适合研究空间观察与资源容量约束的组合。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.pixo.games.bolt.bros",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "颜色分类",
+        "空间布局"
+      ],
+      "developer": "PIXO GAMES",
+      "platform": "Android",
+      "stage_note": "AppsXray 11月29日公开观察列巴西、墨西哥、菲律宾、波兰；不是官方测试公告。",
+      "store_url": "https://play.google.com/store/apps/details?id=com.pixo.games.bolt.bros",
+      "discovery_url": "https://appsxray.com/soft-launches",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": [
+        "BR",
+        "MX",
+        "PH",
+        "PL"
+      ]
+    },
+    {
+      "id": "radar-ios-6478190898",
+      "market": "casual_mobile",
+      "type": "发行观察",
+      "title": "SupaMerge · 方块合成＋自动防御",
+      "summary": "合并方块生成更强英雄，英雄自动抵御波次敌军；玩家通过卡牌施放范围攻击或增益，并升级营地墙壁与炮塔。研究价值是合成输入、自动战斗和外围建设的连接。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/hk/app/supamerge/id6478190898?platform=ipad",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "合成",
+        "自动战斗",
+        "塔防",
+        "肉鸽"
+      ],
+      "developer": "WEBZEN INC.",
+      "platform": "iOS",
+      "stage_note": "IndieTower 发现该作；官方商店旧快照预定11月27日发行，实际全球发行状态未独立确认。",
+      "store_url": "https://apps.apple.com/hk/app/supamerge/id6478190898?platform=ipad",
+      "discovery_url": "https://indietower.com/new/games/casual",
+      "date": "2026-11-30",
+      "origin": "radar",
+      "regions": []
     }
   ]
 }

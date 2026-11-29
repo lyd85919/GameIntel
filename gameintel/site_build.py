@@ -43,13 +43,13 @@ def build(out):
                      "collected_count":counts[s["id"]],"last_discovered_at":last.get(s["id"])} for s in sources]
     data={"schema_version":2,"built_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),
           "editorial":sorted(daily+legacy,key=lambda x:x["date"],reverse=True),
-          "issues":issues,"radar":load_radar(ROOT),"media":load_media(ROOT,daily+legacy),"news":[],"snapshots":load_rows("snapshots"),"sources":public_sources}
+          "issues":issues,"radar":load_radar(ROOT),"radar_scope":json.loads((ROOT/"config/radar_scope.json").read_text(encoding="utf-8")),"media":load_media(ROOT,daily+legacy),"news":[],"snapshots":load_rows("snapshots"),"sources":public_sources}
     (out/"data.json").write_text(json.dumps(data,ensure_ascii=False,allow_nan=False),encoding="utf-8")
     html = (out/"index.html").read_text(encoding="utf-8")
     for name in ("app.js","style.css"):
         digest = hashlib.sha256((out/name).read_bytes()).hexdigest()[:12]
         html = html.replace("./"+name, "./"+name+"?v="+digest)
-    html = html.replace("PUBLIC BETA", "G1.9")
+    html = html.replace("PUBLIC BETA", "G2.0")
     html = html.replace("原创编辑摘要与公开链接索引 · 数据不代表全市场 · 无 AI 运行依赖", "中文行业简讯 · 数据不代表全市场")
     (out/"index.html").write_text(html,encoding="utf-8")
     (out/".nojekyll").touch()

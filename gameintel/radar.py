@@ -12,7 +12,7 @@ def load_radar(root):
         if set(doc)!={"schema_version","observation_date","items"} or doc["schema_version"]!=1 or doc["observation_date"]!=p.stem:
             raise ValueError("invalid radar observation")
         for row in doc["items"]:
-            if set(row)!=base|extra or row["date"]!=p.stem or row["origin"]!="radar" or row["market"]!="casual_mobile" or "海外新品雷达" not in row["tags"]:
+            if set(row)-{"regions"}!=base|extra or row["date"]!=p.stem or row["origin"]!="radar" or row["market"]!="casual_mobile" or "海外新品雷达" not in row["tags"]:
                 raise ValueError("invalid radar fields")
             validate_issue({"schema_version":1,"issue_date":p.stem,"coverage":{k:"仅用于结构校验" for k in ("mini_game","casual_mobile","steam")},"items":[{k:row[k] for k in base}]},p.stem)
             for k in ("developer","platform","stage_note"):
@@ -22,6 +22,8 @@ def load_radar(root):
                 if k=="store_url" and u is None:continue
                 if not isinstance(u,str) or urlsplit(u).scheme!="https" or not urlsplit(u).hostname or urlsplit(u).username or urlsplit(u).password:
                     raise ValueError("invalid radar link")
+            if "regions" in row and (not isinstance(row["regions"],list) or any(not isinstance(x,str) or len(x)!=2 or not x.isalpha() or x!=x.upper() for x in row["regions"]) or len(row["regions"])!=len(set(row["regions"]))):
+                raise ValueError("invalid radar regions")
             if row["id"] in seen:raise ValueError("duplicate radar ID")
             seen.add(row["id"]);rows.append(row)
     return rows

@@ -3,7 +3,7 @@ const $=id=>document.getElementById(id);
 const sections=[["top","今日要闻"],["new_games","新游发现"],["radar","海外新品雷达"],["market","市场趋势"],["mechanic","机制研究"],["biz","商业化"],["saved","研究收藏"]];
 const markets={all:"全部市场",mini_game:"小程序游戏",casual_mobile:"休闲手游",steam:"Steam 游戏",indie_discovery:"独立原型",mixed:"跨市场"};
 const colors={top:"--red",new_games:"--green",radar:"--green",market:"--blue",mechanic:"--magenta",biz:"--orange"};
-const state={section:"top",market:"all",date:"latest",source:"all",query:"",limit:40,data:null,opened:new Set()};
+const state={section:"top",market:"all",date:"latest",source:"all",query:"",limit:40,data:null,opened:new Set(),radarGenre:"all",radarStage:"all",radarPlatform:"all",radarRegion:"all",radarPublisher:"all"};
 function loadSet(key){try{const a=JSON.parse(localStorage.getItem(key)||"[]");return new Set(Array.isArray(a)?a.filter(x=>typeof x==="string"):[])}catch{return new Set()}}
 const saved=loadSet("gameintel.saved.v1"),read=loadSet("gameintel.read.v1");
 let storageUnavailable=false;
@@ -18,7 +18,9 @@ function dateMatch(x){const radarDates=[...(state.data.radar||[]).map(r=>r.date)
 function inSection(x,s){const t=x.type||"",tags=(x.tags||[]).join(" ");switch(s){case "top":return x.origin!=="radar";case "radar":return x.origin==="radar"||(x.tags||[]).includes("海外新品雷达");case "new_games":return /新品|新游|测试|发行|抢先体验|原型|上线|移植/.test(t);case "market":return /市场|榜单|排行|趋势|数据/.test(t);case "mechanic":return /机制|玩法|战棋|肉鸽|构筑|经营|益智|消除|射击|撤离|动作|卡牌|塔防|回合制|交互/.test(t+" "+tags);case "biz":return /商业|发行政策|广告|营收|内购|变现|收入|分成|D2C|IAA|IAP|创作者经济/i.test(t+" "+tags);case "saved":return saved.has(x.id);default:return false}}
 function category(x){for(const s of ["biz","new_games","market","mechanic"])if(inSection(x,s))return s;return "top"}
 function sourceMatch(x){return state.source==="all"||x.source===state.source}
-function queryMatch(x){return [x.title,x.summary,x.source,x.type,...(x.tags||[])].join(" ").toLowerCase().includes(state.query.toLowerCase())}
+function queryMatch(x){return [x.title,x.summary,x.source,x.type,x.developer,x.platform,x.stage_note,...(x.tags||[])].join(" ").toLowerCase().includes(state.query.toLowerCase())}
+function radarGenreMatch(x,g){const t=(x.tags||[]).join(" ").toLowerCase();return g.aliases.some(a=>t.includes(a.toLowerCase()))}
+function radarMatch(x){const g=(state.data.radar_scope?.genres||[]).find(g=>g.id===state.radarGenre);return (!g||radarGenreMatch(x,g))&&(state.radarStage==="all"||x.type===state.radarStage)&&(state.radarPlatform==="all"||(x.platform||"").includes(state.radarPlatform))&&(state.radarRegion==="all"||(state.radarRegion==="unknown"?!(x.regions||[]).length:(x.regions||[]).includes(state.radarRegion)))&&(state.radarPublisher==="all"||(x.developer||"")===state.radarPublisher)}
 function changeSection(s){state.section=s;state.limit=40;if(s==="saved"||s==="radar"){state.date="all";state.market="all";state.source="all";}else if(!sections.some(([k])=>k===s)){}$("content").scrollTop=0;render()}
 function makeCover(x){
  if(state.section!=="new_games")return null;
@@ -69,7 +71,18 @@ function render(){
  if(!["latest","all"].includes(state.date)&&!dates.includes(state.date))state.date="latest";
  selectOptions($("date"),[["latest","最新刊期"],["all","全部日期"],...dates.map(d=>[d,d])],state.date);
  selectOptions($("source"),[["all","全部来源"],...names.map(n=>[n,n])],state.source);
- const filtered=base.filter(x=>dateMatch(x)&&sourceMatch(x)&&queryMatch(x));
+ const scope=state.data.radar_scope||{};
+ $("radar-filters").hidden=!radarView;
+ if(radarView){
+  const stages=[...new Set(base.map(x=>x.type))].sort(), devs=[...new Set(base.map(x=>x.developer).filter(Boolean))].sort();
+  selectOptions($("radar-genre"),[["all","全部玩法"],...(scope.genres||[]).map(g=>[g.id,g.label])],state.radarGenre);
+  selectOptions($("radar-stage"),[["all","全部阶段"],...stages.map(x=>[x,x])],state.radarStage);
+  selectOptions($("radar-platform"),[["all","全部平台"],["Android","Android"],["iOS","iOS"]],state.radarPlatform);
+  selectOptions($("radar-region"),[["all","全部地区"],["unknown","未结构化"],...(scope.regions||[]).map(r=>[r.id,r.label])],state.radarRegion);
+  selectOptions($("radar-publisher"),[["all","全部厂商"],...devs.map(x=>[x,x])],state.radarPublisher);
+  state.radarStage=$("radar-stage").value;state.radarPublisher=$("radar-publisher").value;
+ }
+ const filtered=base.filter(x=>dateMatch(x)&&sourceMatch(x)&&queryMatch(x)&&(!radarView||radarMatch(x)));
  $("catbar").replaceChildren();for(const [k,name] of sections){
  const count=k==="radar"?all.filter(x=>inSection(x,"radar")).length:k==="saved"?all.filter(x=>saved.has(x.id)).length:editorial.filter(x=>matchesMarket(x)&&dateMatch(x)&&sourceMatch(x)&&queryMatch(x)&&inSection(x,k)).length;
  const b=button(name,"cat-chip"+(state.section===k?" is-active":""),()=>changeSection(k));
@@ -89,10 +102,15 @@ function render(){
  }else{
  const rows=filtered.filter(x=>inSection(x,state.section));
  const label=sections.find(([k])=>k===state.section)?.[1]||"情报";
- const chosen=state.date==="latest"?latest():state.date;
+ const chosen=state.date==="latest"?(radarView?base.map(x=>x.date).sort().at(-1):latest()):state.date;
  heading(label+(state.date==="all"?" · 全部日期":chosen?" · "+chosen:" · 历史简讯"),rows.length+" 条");
  const issue=issues.find(i=>i.date===chosen);
- if(radarView){const info=el("p","区域测试、新品及榜单发现 · 仅记录已核实的玩法，不代表市场验证。","radar-notice");$("coverage").append(info)}
+ if(radarView){
+ const info=el("p","新品观察 "+all.filter(x=>inSection(x,"radar")).length+" 条 · "+(scope.discovery_sources||[]).length+" 个研究入口 · "+(scope.publishers||[]).length+" 家目标厂商 · 观察不等于发行验证","radar-notice");$("coverage").append(info);
+ const d=el("details",undefined,"coverage");d.append(el("summary","雷达来源与跟踪范围"));
+ const sourceList=el("div",undefined,"radar-source-list");for(const s of scope.discovery_sources||[]){const row=el("p");row.append(safeLink(s.url,s.name),el("span"," · "+s.purpose+" · "+(s.mode==="manual_only"?"人工入口":s.mode==="rss_editorial"?"已有RSS＋研究":"编辑研究")));sourceList.append(row)}
+ d.append(sourceList,el("p","目标厂商："+(scope.publishers||[]).join("、")));$("coverage").append(d)
+ }
  if(issue&&!radarView){const d=el("details",undefined,"coverage");d.append(el("summary","本期市场覆盖"));for(const k of state.market==="all"?["mini_game","casual_mobile","steam"]:[state.market])d.append(el("p",markets[k]+"："+(issue.coverage[k]||"无覆盖说明")));$("coverage").append(d)}
  if(!rows.length)empty("当前筛选下没有已核实情报。可切换栏目或日期。");
  for(const x of rows.slice(0,state.limit))$("brief-list").append(makeCard(x));
@@ -105,5 +123,6 @@ $("source").addEventListener("change",e=>{state.source=e.target.value;state.limi
 $("search").addEventListener("input",e=>{state.query=e.target.value.trim();state.limit=40;render()});
 $("market-view").addEventListener("click",()=>changeSection("snapshots"));
 $("sources-view").addEventListener("click",()=>changeSection("sources"));
-async function refresh(){try{$("status").textContent="读取情报中…";const r=await fetch("./data.json",{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(!Array.isArray(d.editorial)||!Array.isArray(d.sources))throw Error("数据结构不匹配");state.data=d;$("status").textContent="G1.9 · "+(latest()?"最新刊期 "+latest():"首期日报未归档")+" · 构建 "+String(d.built_at||"").slice(0,16).replace("T"," ")+" UTC";render()}catch(e){$("status").textContent="读取失败："+e.message;if(!state.data){$("empty").hidden=false;$("empty").textContent="无法读取情报数据，请刷新。"}}}
+async function refresh(){try{$("status").textContent="读取情报中…";const r=await fetch("./data.json",{cache:"no-cache"});if(!r.ok)throw Error("HTTP "+r.status);const d=await r.json();if(!Array.isArray(d.editorial)||!Array.isArray(d.sources))throw Error("数据结构不匹配");state.data=d;$("status").textContent="G2.0 · "+(latest()?"最新刊期 "+latest():"首期日报未归档")+" · 构建 "+String(d.built_at||"").slice(0,16).replace("T"," ")+" UTC";render()}catch(e){$("status").textContent="读取失败："+e.message;if(!state.data){$("empty").hidden=false;$("empty").textContent="无法读取情报数据，请刷新。"}}}
+for(const [id,key] of [["radar-genre","radarGenre"],["radar-stage","radarStage"],["radar-platform","radarPlatform"],["radar-region","radarRegion"],["radar-publisher","radarPublisher"]])$(id).addEventListener("change",e=>{state[key]=e.target.value;state.limit=40;render()});
 $("refresh").addEventListener("click",refresh);refresh();

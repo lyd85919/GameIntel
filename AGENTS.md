@@ -9,3 +9,5 @@
 - For image work read .agents/skills/image-acquisition/SKILL.md and docs/G1.8.md. Keep reviewed media separate; no automatic external image publication.
 
 - For overseas casual game discovery read .agents/skills/game-discovery/SKILL.md and docs/G1.9-radar.md; daily task still writes only the current daily issue.
+
+- G2.0: read docs/G2.0.md and config/radar_scope.json for discovery scope. Mechanism research uses .agents/skills/game-mechanism-research/SKILL.md. No cross-repository publication until the user specifies and approves destination.

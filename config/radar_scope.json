@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "discovery_sources": [
+    {
+      "id": "softlaunch",
+      "name": "Softlaunch.games",
+      "url": "https://softlaunch.games/",
+      "mode": "editorial",
+      "purpose": "区域发行与新品"
+    },
+    {
+      "id": "mobilegamer",
+      "name": "MobileGamer",
+      "url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "mode": "rss_editorial",
+      "purpose": "厂商软启动报道"
+    },
+    {
+      "id": "appsxray",
+      "name": "AppsXray",
+      "url": "https://appsxray.com/soft-launches",
+      "mode": "editorial",
+      "purpose": "Android 区域可用性信号"
+    },
+    {
+      "id": "indietower",
+      "name": "IndieTower",
+      "url": "https://indietower.com/new/games/casual",
+      "mode": "editorial",
+      "purpose": "按商店品类发现新品"
+    },
+    {
+      "id": "appbrain",
+      "name": "AppBrain",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_new_free/casual/us",
+      "mode": "manual_only",
+      "purpose": "人工入口，不批量抓取"
+    },
+    {
+      "id": "pocketgamer",
+      "name": "PocketGamer",
+      "url": "https://www.pocketgamer.com/best-games/soft-launch-mobile-games/",
+      "mode": "editorial",
+      "purpose": "区域测试与玩法报道"
+    },
+    {
+      "id": "gameforce",
+      "name": "Gameforce Mobile",
+      "url": "https://www.gameforcemobile.com/category/soft-launches",
+      "mode": "editorial",
+      "purpose": "移动端测试与发行"
+    },
+    {
+      "id": "itch",
+      "name": "itch.io",
+      "url": "https://itch.io/games/newest",
+      "mode": "rss_editorial",
+      "purpose": "玩法原型；已有新品RSS"
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "url": "https://store.steampowered.com/search/?sort_by=Released_DESC",
+      "mode": "editorial",
+      "purpose": "独立新品及试玩版"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok Creative Center",
+      "url": "https://ads.tiktok.com/business/creativecenter/inspiration/topads/pc/en",
+      "mode": "manual_only",
+      "purpose": "广告创意线索"
+    },
+    {
+      "id": "meta",
+      "name": "Meta Ad Library",
+      "url": "https://www.facebook.com/ads/library/",
+      "mode": "manual_only",
+      "purpose": "广告线索，不复制素材"
+    }
+  ],
+  "genres": [
+    {
+      "id": "auto",
+      "label": "自走棋",
+      "aliases": [
+        "自走棋",
+        "自动战斗",
+        "自动攻击",
+        "auto battler",
+        "auto-battler"
+      ]
+    },
+    {
+      "id": "tactics",
+      "label": "轻战术",
+      "aliases": [
+        "战棋",
+        "轻战术",
+        "小队",
+        "战术",
+        "回合制"
+      ]
+    },
+    {
+      "id": "td",
+      "label": "塔防",
+      "aliases": [
+        "塔防",
+        "防御",
+        "tower defense"
+      ]
+    },
+    {
+      "id": "deck",
+      "label": "卡牌构筑",
+      "aliases": [
+        "卡牌构筑",
+        "牌组",
+        "卡牌",
+        "deckbuilding",
+        "技能构筑"
+      ]
+    },
+    {
+      "id": "rogue",
+      "label": "Roguelike",
+      "aliases": [
+        "肉鸽",
+        "roguelike",
+        "roguelite",
+        "随机成长"
+      ]
+    },
+    {
+      "id": "merge",
+      "label": "合成",
+      "aliases": [
+        "合成",
+        "二合",
+        "三消",
+        "merge"
+      ]
+    },
+    {
+      "id": "backpack",
+      "label": "背包构筑",
+      "aliases": [
+        "背包",
+        "物品联动"
+      ]
+    },
+    {
+      "id": "idle",
+      "label": "放置",
+      "aliases": [
+        "放置",
+        "离线收益",
+        "idle",
+        "incremental"
+      ]
+    },
+    {
+      "id": "sim",
+      "label": "模拟经营",
+      "aliases": [
+        "经营",
+        "模拟",
+        "管理",
+        "simulation"
+      ]
+    },
+    {
+      "id": "sort",
+      "label": "益智分类",
+      "aliases": [
+        "益智",
+        "颜色分类",
+        "配对",
+        "方块消除",
+        "顺序规划",
+        "解谜",
+        "puzzle"
+      ]
+    },
+    {
+      "id": "physics",
+      "label": "物理休闲",
+      "aliases": [
+        "物理",
+        "弹射",
+        "碰撞",
+        "physics"
+      ]
+    },
+    {
+      "id": "shoot",
+      "label": "轻量射击",
+      "aliases": [
+        "射击",
+        "轨道射击",
+        "survivor",
+        "shooter"
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "id": "US",
+      "label": "美国"
+    },
+    {
+      "id": "GB",
+      "label": "英国"
+    },
+    {
+      "id": "CA",
+      "label": "加拿大"
+    },
+    {
+      "id": "AU",
+      "label": "澳大利亚"
+    },
+    {
+      "id": "NZ",
+      "label": "新西兰"
+    },
+    {
+      "id": "PH",
+      "label": "菲律宾"
+    },
+    {
+      "id": "ID",
+      "label": "印度尼西亚"
+    },
+    {
+      "id": "IN",
+      "label": "印度"
+    },
+    {
+      "id": "BR",
+      "label": "巴西"
+    },
+    {
+      "id": "MX",
+      "label": "墨西哥"
+    },
+    {
+      "id": "JP",
+      "label": "日本"
+    },
+    {
+      "id": "KR",
+      "label": "韩国"
+    },
+    {
+      "id": "CN",
+      "label": "中国"
+    },
+    {
+      "id": "NO",
+      "label": "挪威"
+    },
+    {
+      "id": "FI",
+      "label": "芬兰"
+    },
+    {
+      "id": "IE",
+      "label": "爱尔兰"
+    },
+    {
+      "id": "SE",
+      "label": "瑞典"
+    },
+    {
+      "id": "PL",
+      "label": "波兰"
+    },
+    {
+      "id": "IL",
+      "label": "以色列"
+    },
+    {
+      "id": "RU",
+      "label": "俄罗斯"
+    }
+  ],
+  "publishers": [
+    "Voodoo",
+    "Supersonic",
+    "ABI Games",
+    "SayGames",
+    "Homa",
+    "Rollic",
+    "Hitapps",
+    "Tripledot",
+    "Lion Studios",
+    "Moon Active",
+    "Century Games",
+    "Outfit7",
+    "Habby",
+    "111%",
+    "Supercell",
+    "Ketchapp",
+    "Kwalee",
+    "FTY",
+    "Playrix",
+    "King",
+    "Zynga",
+    "SuperPlay",
+    "Playtika",
+    "Easybrain",
+    "Oakever Games",
+    "ACTIONFIT",
+    "Unico Studio",
+    "PIXO GAMES",
+    "Cheer Games",
+    "Freeplay",
+    "Snapbreak",
+    "WEBZEN",
+    "NimbleBit",
+    "Supercent",
+    "CrazyLabs",
+    "Miniclip",
+    "Fingersoft",
+    "Hutch",
+    "Hungry Studio",
+    "Dream Games"
+  ],
+  "target_per_day": {
+    "minimum_goal": 10,
+    "maximum_goal": 20
+  }
+}

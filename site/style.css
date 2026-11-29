@@ -903,3 +903,5 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .card-main .tags-row{margin-top:3px}.card-main .card-foot{margin-top:3px}
 
 .radar-notice{font-size:11px;color:var(--fg-dim);margin:0 0 8px}.card-detail>.detail-link{margin:5px 12px 0 0}
+
+.radar-filters{margin-top:6px}.radar-filters[hidden]{display:none}.radar-filters select{max-width:145px}.radar-source-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:3px 12px}.radar-source-list p{margin:1px 0}
