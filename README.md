@@ -2,11 +2,13 @@
 
 游戏情报资源中心。研究微信/抖音小游戏、休闲手游和 Steam 独立/中小体量游戏；积累可追溯的历史市场数据，服务品类研究和自媒体图表。
 
-当前阶段：G0.1 数据底座。详见 [G0 合同](docs/G0.md)。
+当前阶段：G0.2 云端采集底座。详见 [G0 合同](docs/G0.md)。
 
 ```sh
 python -m gameintel init
 python -m unittest discover -s tests -v
 ```
 
-Python 3.11+，仅标准库。无 AI/API 密钥依赖。默认不联网，不自动发布数据。
+Python 3.11+，仅标准库。无 AI/API 密钥依赖。默认来源全部禁用。GitHub Actions 可执行测试；合入 main 后支持每 6 小时运行及手动触发，只有已验证且允许公开发布的来源才会采集并写入 data/history。无需常开本地电脑。
+
+[云端工作流说明](docs/G0.md#G02-云端执行)
