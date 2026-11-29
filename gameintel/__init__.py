@@ -1,0 +1,1 @@
+"""GameIntel data foundation."""

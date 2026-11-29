@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "douyin",
+      "name": "抖音开放平台",
+      "market": "mini_game",
+      "homepage": "https://developer.open-douyin.com/",
+      "kind": "official_notice",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "wechat",
+      "name": "微信小游戏",
+      "market": "mini_game",
+      "homepage": "https://developers.weixin.qq.com/minigame/dev/guide/",
+      "kind": "official_notice",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "youxiputao",
+      "name": "游戏葡萄",
+      "market": "mixed",
+      "homepage": "https://www.youxiputao.com/",
+      "kind": "news",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "youxichaguan",
+      "name": "游戏茶馆",
+      "market": "mixed",
+      "homepage": "https://www.youxichaguan.com/",
+      "kind": "news",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "mobilegamer",
+      "name": "Mobilegamer.biz",
+      "market": "casual_mobile",
+      "homepage": "https://mobilegamer.biz/",
+      "kind": "rss",
+      "endpoint": "https://mobilegamer.biz/feed/",
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "pocketgamer",
+      "name": "PocketGamer.biz",
+      "market": "casual_mobile",
+      "homepage": "https://www.pocketgamer.biz/",
+      "kind": "rss",
+      "endpoint": "https://www.pocketgamer.biz/index.rss",
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "gamerefinery",
+      "name": "GameRefinery",
+      "market": "casual_mobile",
+      "homepage": "https://www.gamerefinery.com/blog/",
+      "kind": "research",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "dof",
+      "name": "Deconstructor of Fun",
+      "market": "casual_mobile",
+      "homepage": "https://www.deconstructoroffun.com/",
+      "kind": "research",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "itch",
+      "name": "itch.io",
+      "market": "indie_discovery",
+      "homepage": "https://itch.io/",
+      "kind": "rss",
+      "endpoint": "https://itch.io/feed/new.xml",
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "alphabetagamer",
+      "name": "Alpha Beta Gamer",
+      "market": "indie_discovery",
+      "homepage": "https://www.alphabetagamer.com/",
+      "kind": "news",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "market": "steam",
+      "homepage": "https://store.steampowered.com/charts/",
+      "kind": "official_api",
+      "endpoint": "https://api.steampowered.com/ISteamUserStats/GetNumberOfCurrentPlayers/v1/",
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "gamediscoverco",
+      "name": "GameDiscoverCo",
+      "market": "steam",
+      "homepage": "https://gamediscover.co/",
+      "kind": "research",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "taptap",
+      "name": "TapTap",
+      "market": "mixed",
+      "homepage": "https://www.taptap.cn/",
+      "kind": "ranking",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "appmagic",
+      "name": "AppMagic",
+      "market": "casual_mobile",
+      "homepage": "https://appmagic.rocks/",
+      "kind": "licensed_data",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "sensortower",
+      "name": "Sensor Tower",
+      "market": "casual_mobile",
+      "homepage": "https://sensortower.com/blog",
+      "kind": "licensed_data",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "nppa",
+      "name": "国家新闻出版署",
+      "market": "mixed",
+      "homepage": "https://www.nppa.gov.cn/",
+      "kind": "official_notice",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    },
+    {
+      "id": "steamdb",
+      "name": "SteamDB",
+      "market": "steam",
+      "homepage": "https://steamdb.info/",
+      "kind": "manual_only",
+      "endpoint": null,
+      "enabled": false,
+      "verification": "pending",
+      "redistribution": "unverified"
+    }
+  ]
+}

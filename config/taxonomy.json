@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "dimensions": {
+    "market": [
+      "mini_game",
+      "casual_mobile",
+      "steam"
+    ],
+    "mechanic": [
+      "deckbuilding",
+      "merge",
+      "puzzle",
+      "shooting",
+      "idle",
+      "tower_defense",
+      "auto_battler",
+      "simulation",
+      "incremental",
+      "tactical"
+    ],
+    "progression": [
+      "roguelike",
+      "equipment",
+      "collection",
+      "management"
+    ],
+    "input": [
+      "one_finger",
+      "drag",
+      "tap",
+      "dual_stick"
+    ],
+    "monetization": [
+      "IAA",
+      "IAP",
+      "hybrid",
+      "premium"
+    ],
+    "platform": [
+      "wechat",
+      "douyin",
+      "steam",
+      "ios",
+      "android",
+      "itch"
+    ],
+    "stage": [
+      "prototype",
+      "demo",
+      "soft_launch",
+      "released"
+    ]
+  }
+}
