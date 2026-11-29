@@ -10,7 +10,7 @@
 <div class="app">
 <header class="topbar">
  <div class="topbar-row">
-  <div class="brand"><span class="brand-mark">GI</span><div class="brand-text"><h1 class="brand-title">Game Intel <small>G2.0</small></h1><span class="brand-sub">游戏情报中心</span></div></div>
+  <div class="brand"><span class="brand-mark">GI</span><div class="brand-text"><h1 class="brand-title">Game Intel <small>G2.1</small></h1><span class="brand-sub">游戏情报中心</span></div></div>
   <div class="top-actions"><button class="icon-btn" id="refresh" aria-label="刷新" title="刷新">↻</button></div>
  </div>
  <div class="topbar-meta" id="status" role="status">读取情报中…</div>
@@ -19,11 +19,12 @@
 <div class="filterbar" id="filterbar">
  <div id="markets" class="marketbar" aria-label="市场"></div>
  <div class="filter-controls">
-  <label>刊期 <select id="date"></select></label>
-  <label>来源 <select id="source"></select></label>
+  <label id="date-label">刊期 <select id="date"></select></label>
+  <label id="source-label">来源 <select id="source"></select></label>
   <label class="search-label"><span class="sr-only">搜索</span><input id="search" type="search" placeholder="搜索游戏 / 玩法 / 来源"></label>
  </div>
  <div id="radar-filters" class="filter-controls radar-filters" hidden><label>玩法 <select id="radar-genre"></select></label><label>阶段 <select id="radar-stage"></select></label><label>平台 <select id="radar-platform"></select></label><label>地区 <select id="radar-region"></select></label><label>厂商 <select id="radar-publisher"></select></label></div>
+ <div id="product-filters" class="filter-controls radar-filters" hidden><label>玩法 <select id="product-genre"></select></label><label>平台 <select id="product-platform"></select></label><label>研究 <select id="product-status"></select></label><label>厂商 <select id="product-publisher"></select></label><button id="product-reset" class="expand-btn" type="button">重置筛选</button></div>
 </div>
 <main class="content" id="content">
  <div id="heading" class="section-head"></div>
@@ -31,6 +32,7 @@
  <div id="brief-list" class="brief-list"></div>
  <div id="empty" class="empty" hidden></div>
  <div id="more-wrap"></div>
+ <div id="product-page" hidden></div>
 </main>
 <footer class="bottombar"><div id="footer-status" class="statusline">正在读取</div><button id="market-view" class="footer-btn">市场行情</button><button id="sources-view" class="footer-btn">数据来源</button></footer>
 </div>

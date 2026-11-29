@@ -15,3 +15,6 @@
 
 ## 2026-11-30 — G2.0 radar expansion
 - Broadened source scope, taxonomy and publisher watch targets; distinguish editorial discovery, link RSS and manual-only entrypoints. Added 8 evidence-backed observations and mechanism-research export skill. Automatic cross-repository writing is not enabled.
+
+## 2026-11-30 — G2.1 product workspace
+- Added evidence-linked product identity and detail routes; grouped desktop navigation, mobile continuity, local research status, no fabricated metadata. Added identity and browser regression checks.

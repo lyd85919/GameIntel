@@ -11,3 +11,5 @@
 - For overseas casual game discovery read .agents/skills/game-discovery/SKILL.md and docs/G1.9-radar.md; daily task still writes only the current daily issue.
 
 - G2.0: read docs/G2.0.md and config/radar_scope.json for discovery scope. Mechanism research uses .agents/skills/game-mechanism-research/SKILL.md. No cross-repository publication until the user specifies and approves destination.
+
+- Product archive: read docs/G2.1.md; identity and joins must be evidence-based, preserve observations, never infer cross-platform merges by name or invent release dates. Research state is browser-local until an explicit research pipeline is implemented.

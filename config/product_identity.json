@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "aliases": {},
+  "editorial_seeds": [
+    {
+      "observation_id": "attack-of-the-astrals-launch-20261126",
+      "name": "Attack of the Astrals",
+      "developer": null,
+      "platform": "Steam",
+      "store_url": "https://store.steampowered.com/app/3991790/"
+    },
+    {
+      "observation_id": "astral-throne-2-launch-20261126",
+      "name": "Astral Throne II: Age of the Phoenix",
+      "developer": "Zero Sun Games",
+      "platform": "Steam",
+      "store_url": "https://store.steampowered.com/app/4084400/"
+    },
+    {
+      "observation_id": "mirrorbane-early-access-20261126",
+      "name": "Mirrorbane",
+      "developer": null,
+      "platform": "Steam",
+      "store_url": "https://store.steampowered.com/app/4679490/"
+    }
+  ]
+}
