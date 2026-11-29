@@ -6,3 +6,6 @@
 
 ## 2026-11-29 — G1.8 image acquisition
 - Added media provenance and source gates from GameBrief audit; distinguish RSS candidates, reviewed editorial previews and explicit licenses. No binary mirroring; missing/broken images collapse cleanly.
+
+## 2026-11-30 — G1.8.1 scan-first cards
+- User feedback: summary paragraphs make collapsed cards too dense. Full summary now belongs in expandable details, with compact secondary metadata. Search still indexes full summary; source and bookmark remain accessible when collapsed.

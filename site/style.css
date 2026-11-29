@@ -896,3 +896,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 .cover-link{flex:0 0 104px;display:block;width:104px;text-decoration:none}
 .cover-link .card-cover{display:block;width:104px;height:76px;object-fit:contain;object-position:center;background:var(--bg-dark);border-radius:5px}
 @media(max-width:600px){.cover-link{flex-basis:88px;width:88px}.cover-link .card-cover{width:88px;height:68px}}
+
+/* G1.8.1: scan-first cards; full brief in the expanded panel only. */
+.card-detail .detail-summary{font-size:13px;line-height:1.65;margin:0 0 7px;color:var(--fg-light)}
+.card-detail .detail-meta{display:flex;flex-wrap:wrap;gap:4px 12px;font:inherit;font-size:11px;color:var(--fg-dim);word-break:normal;margin:0}
+.card-main .tags-row{margin-top:3px}.card-main .card-foot{margin-top:3px}

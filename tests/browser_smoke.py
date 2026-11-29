@@ -33,6 +33,8 @@ def main():
                 page.locator("#date").select_option("all")
                 cards=page.locator("#brief-list .card")
                 expect(cards.first).to_be_visible()
+                expect(cards.first.locator(".detail-summary")).not_to_be_visible()
+                expect(cards.first.locator(".card-main .card-summary")).to_have_count(0)
                 cols=page.locator("#brief-list").evaluate("e => getComputedStyle(e).gridTemplateColumns.split(' ').length")
                 assert cols==(2 if width>=1000 else 1), (width,cols)
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "Horizontal overflow"
@@ -52,6 +54,9 @@ def main():
                 first_id=cards.first.get_attribute("data-id")
                 cards.first.get_by_role("button",name="详情",exact=True).click()
                 expect(page.locator(".card.is-open .card-detail").first).to_be_visible()
+                expect(cards.first.locator(".detail-summary")).to_be_visible()
+                cards.first.get_by_role("button",name="收起",exact=True).click()
+                expect(cards.first.locator(".detail-summary")).not_to_be_visible()
                 cards.first.get_by_role("button",name="收藏",exact=True).click()
                 page.reload(wait_until="networkidle")
                 page.get_by_role("button",name="研究收藏",exact=False).click()

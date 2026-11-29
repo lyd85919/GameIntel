@@ -42,7 +42,7 @@ function makeCard(x){
  const pub=x.published_at||null;
  const time=el("span",pub?pub.slice(5):"来源日期未知","card-time");time.title=pub||"未核实来源发布日期";
  top.append(kind,el("span",markets[x.market]||x.market,"tag-chip"),time);
- main.append(top,el("h2",x.title,"card-title"),el("p",x.summary,"card-summary"));
+ main.append(top,el("h2",x.title,"card-title"));
  if(x.tags?.length){const tags=el("div",undefined,"tags-row");for(const t of x.tags)tags.append(el("span",t,"tag-chip"));main.append(tags)}
  const foot=el("div",undefined,"card-foot");foot.append(el("span",x.source,"card-source"),safeLink(x.url,"原文"));
  const expand=button(state.opened.has(x.id)?"收起":"详情","expand-btn",()=>{
@@ -54,7 +54,7 @@ function makeCard(x){
  store("gameintel.saved.v1",saved);render();
  });bookmark.setAttribute("aria-label",saved.has(x.id)?"取消收藏":"收藏");bookmark.setAttribute("aria-pressed",String(saved.has(x.id)));
  foot.append(bookmark);main.append(foot);const cover=makeCover(x);if(cover)body.append(cover);body.append(main);item.append(body);
- const detail=el("div",undefined,"card-detail");detail.append(el("p","归档日期："+x.date),el("p","来源日期："+(pub||"未知")),el("p","来源："+x.source),safeLink(x.url,"打开原文"));item.append(detail);
+ const detail=el("div",undefined,"card-detail");detail.append(el("p",x.summary,"card-summary detail-summary"));const meta=el("div",undefined,"detail-meta");meta.append(el("span","归档："+x.date),el("span","发布："+(pub||"未知")),el("span",x.source));detail.append(meta);item.append(detail);
  return item;
 }
 function render(){
