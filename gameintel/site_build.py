@@ -1,5 +1,6 @@
 """Build the static website from reviewed editorial and monthly public history."""
 import argparse
+import hashlib
 import json
 import shutil
 from datetime import datetime, timezone
@@ -42,6 +43,13 @@ def build(out):
           "editorial":sorted(daily+legacy,key=lambda x:x["date"],reverse=True),
           "issues":issues,"news":[],"snapshots":load_rows("snapshots"),"sources":public_sources}
     (out/"data.json").write_text(json.dumps(data,ensure_ascii=False,allow_nan=False),encoding="utf-8")
+    html = (out/"index.html").read_text(encoding="utf-8")
+    for name in ("app.js","style.css"):
+        digest = hashlib.sha256((out/name).read_bytes()).hexdigest()[:12]
+        html = html.replace("./"+name, "./"+name+"?v="+digest)
+    html = html.replace("PUBLIC BETA", "G1.4")
+    html = html.replace("原创编辑摘要与公开链接索引 · 数据不代表全市场 · 无 AI 运行依赖", "中文行业简讯 · 数据不代表全市场")
+    (out/"index.html").write_text(html,encoding="utf-8")
     (out/".nojekyll").touch()
     return data
 
