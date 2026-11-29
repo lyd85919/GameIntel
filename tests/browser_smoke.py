@@ -1,0 +1,72 @@
+"""Real Chromium smoke test of the generated static site; no external API."""
+import argparse
+import functools
+import json
+import threading
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright, expect
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--site",type=Path,required=True)
+    p.add_argument("--screenshots",type=Path,required=True)
+    args=p.parse_args()
+    args.screenshots.mkdir(parents=True,exist_ok=True)
+    data=json.loads((args.site/"data.json").read_text(encoding="utf-8"))
+    assert data["editorial"], "No actual archived briefs to test"
+    handler=functools.partial(SimpleHTTPRequestHandler,directory=str(args.site))
+    server=ThreadingHTTPServer(("127.0.0.1",0),handler)
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    url=f"http://127.0.0.1:{server.server_port}/"
+    try:
+        with sync_playwright() as pw:
+            browser=pw.chromium.launch()
+            for width,height in [(1366,768),(390,844)]:
+                page=browser.new_page(viewport={"width":width,"height":height},device_scale_factor=1)
+                errors=[]
+                page.on("pageerror",lambda exc: errors.append(str(exc)))
+                page.goto(url,wait_until="networkidle")
+                expect(page.locator("#status")).to_contain_text("G1.7")
+                expect(page.locator(".cat-chip")).to_have_count(6)
+                page.locator("#date").select_option("all")
+                cards=page.locator("#brief-list .card")
+                expect(cards.first).to_be_visible()
+                cols=page.locator("#brief-list").evaluate("e => getComputedStyle(e).gridTemplateColumns.split(' ').length")
+                assert cols==(2 if width>=1000 else 1), (width,cols)
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "Horizontal overflow"
+                assert page.locator("#content").evaluate("e => e.scrollWidth <= e.clientWidth + 1"), "Content overflow"
+                page.screenshot(path=str(args.screenshots/f"gameintel-{width}.png"),full_page=True)
+                first_id=cards.first.get_attribute("data-id")
+                cards.first.get_by_role("button",name="详情",exact=True).click()
+                expect(page.locator(".card.is-open .card-detail").first).to_be_visible()
+                cards.first.get_by_role("button",name="收藏",exact=True).click()
+                page.reload(wait_until="networkidle")
+                page.get_by_role("button",name="研究收藏",exact=False).click()
+                expect(page.locator("#brief-list .card")).to_have_count(1)
+                assert page.locator("#brief-list .card").first.get_attribute("data-id")==first_id
+                expect(page.locator("#brief-list .card").first).to_have_class("card is-read")
+                page.get_by_role("button",name="取消收藏",exact=True).click()
+                expect(page.locator("#empty")).to_be_visible()
+                page.get_by_role("button",name="今日要闻",exact=False).click()
+                page.locator("#search").fill("__no_match_12345__")
+                expect(page.locator("#empty")).to_be_visible()
+                page.locator("#search").fill("")
+                page.get_by_role("button",name="休闲手游",exact=True).click()
+                for text in page.locator("#brief-list .card-top").all_text_contents():
+                    assert "休闲手游" in text
+                page.locator("#sources-view").click()
+                expect(page.locator("#heading")).to_contain_text("数据来源")
+                page.locator("#market-view").click()
+                expect(page.locator("#heading")).to_contain_text("历史市场行情")
+                assert not errors, errors
+                page.close()
+            browser.close()
+    finally:
+        server.shutdown()
+        server.server_close()
+    print("Browser smoke: desktop and mobile passed")
+
+if __name__=="__main__":
+    main()

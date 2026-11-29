@@ -17,3 +17,22 @@ jobs:
       - run: python -m gameintel init
       - run: python -m unittest discover -s tests -v
       - run: python -m gameintel.site_build --output "$RUNNER_TEMP/gameintel-site"
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m gameintel.site_build --output "$RUNNER_TEMP/gameintel-site"
+      - run: node --check site/app.js
+      - run: python -m pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser_smoke.py --site "$RUNNER_TEMP/gameintel-site" --screenshots "$RUNNER_TEMP/gameintel-screenshots"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gameintel-browser-screenshots
+          path: ${{ runner.temp }}/gameintel-screenshots/
+          if-no-files-found: warn
