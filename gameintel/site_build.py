@@ -4,6 +4,8 @@ import json
 import shutil
 from datetime import datetime, timezone
 from pathlib import Path
+from collections import Counter
+from gameintel.briefs import load_issues
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -23,10 +25,22 @@ def build(out):
         shutil.copyfile(ROOT/"site"/name,out/name)
     editorial=json.loads((ROOT/"site/editorial.json").read_text(encoding="utf-8"))["items"]
     sources=json.loads((ROOT/"config/sources.json").read_text(encoding="utf-8"))["sources"]
-    public_sources=[{k:s[k] for k in ("id","name","market","homepage","enabled")} for s in sources]
-    data={"schema_version":1,"built_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),
-          "editorial":sorted(editorial,key=lambda x:x["date"],reverse=True),
-          "news":load_rows("news"),"snapshots":load_rows("snapshots"),"sources":public_sources}
+    daily, issues = load_issues(ROOT/"data/briefs")
+    # Keep legacy items available, while avoiding duplication with daily briefs.
+    daily_urls = {row["url"] for row in daily}
+    legacy = [{**row,"origin":"legacy","published_at":row["date"]}
+              for row in editorial if row["url"] not in daily_urls]
+    raw = load_rows("news")
+    counts = Counter(row["source_id"] for row in raw)
+    last = {}
+    for row in raw:
+        sid = row["source_id"]
+        last[sid] = max(last.get(sid,""),row["collected_at"])
+    public_sources=[{**{k:s[k] for k in ("id","name","market","homepage","enabled")},
+                     "collected_count":counts[s["id"]],"last_discovered_at":last.get(s["id"])} for s in sources]
+    data={"schema_version":2,"built_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),
+          "editorial":sorted(daily+legacy,key=lambda x:x["date"],reverse=True),
+          "issues":issues,"news":[],"snapshots":load_rows("snapshots"),"sources":public_sources}
     (out/"data.json").write_text(json.dumps(data,ensure_ascii=False,allow_nan=False),encoding="utf-8")
     (out/".nojekyll").touch()
     return data
