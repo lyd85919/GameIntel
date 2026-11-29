@@ -31,20 +31,22 @@ const recent=marketEditorial.filter(x=>state.source==="all"||sourceKey(x)===stat
 const relevant=recent.filter(x=>state.view!=="discover"||/新|测试|发行|原型/.test(x.type));
 const dates=[...new Set([...relevant.map(x=>day(x.date)),...issues.map(x=>x.date)].filter(Boolean))].sort().reverse();
 if(state.date!=="latest"&&state.date!=="all"&&!dates.includes(state.date))state.date="latest";
-const latest=issues.length?issues.map(x=>x.date).sort().at(-1):dates[0];
+const latest=issues.length?issues.map(x=>x.date).sort().at(-1):null;
+const initialArchive=state.date==="latest"&&!issues.length;
 const effective=state.date==="latest"?latest:state.date;
-const selected=relevant.filter(x=>(state.date==="all"||day(x.date)===effective)&&match(x));
+const selected=relevant.filter(x=>(state.date==="all"||initialArchive||day(x.date)===effective)&&match(x));
 const stats=$("stats");stats.replaceChildren();
 for(const [n,v] of [["当前中文简讯",selected.length],["累计简讯",recent.length],["历史快照",snapshots.length]]){const x=el("div",undefined,"stat");x.append(el("span",n),el("strong",String(v)));stats.append(x)}
 const root=$("content");root.replaceChildren();
 if(state.view==="sources"){section(root,"来源注册表");for(const s of sources.filter(x=>marketMatch(x.market)&&match(x))){const count=s.collected_count||0;const last=s.last_discovered_at;card(root,s.name,(markets[s.market]||s.market)+" · "+(s.enabled?"已配置链接采集":"待验证 / 未启用"),s.enabled?(last?"累计 "+count+" 条 · 最后新增 "+last+" · 不代表最近一次运行成功":"尚无实际采集记录"):"不自动采集，待核验权限及接口。",s.homepage,"访问来源")}return}
 if(state.view==="market"){section(root,"历史行情");if(!snapshots.length)empty(root,"暂无已核实的历史行情快照。链接数量不是市场规模，不展示模拟曲线。");else for(const s of snapshots.slice(-30).reverse())card(root,s.subject_id,s.observed_at+" · "+s.metric,String(s.value)+" "+s.unit);return}
 filterControls(root,dates,[...options.values()]);
-section(root,state.date==="all"?"历史中文简讯":(effective||"")+" · 中文简讯");
+section(root,initialArchive?"首期日报筹备中 · 已有中文简讯":state.date==="all"?"历史中文简讯":(effective||"")+" · 中文简讯");
 const issue=issues.find(x=>x.date===effective);
 if(issue){const keys=state.market==="all"?["mini_game","casual_mobile","steam"]:[state.market];
 for(const k of keys)root.append(el("p",markets[k]+"："+(issue.coverage[k]||"无覆盖说明")));}
-else root.append(el("p","当前为既有编辑简讯；首期自动日报尚未归档。"));
+else if(initialArchive)root.append(el("p","首期自动日报尚未发布，以下为此前已整理的简讯，按来源日期倒序展示。"));
+else if(state.date!=="all")root.append(el("p","历史编辑简讯。"));
 if(!selected.length)empty(root,"本期筛选下暂无已核实简讯。可选择全部日期查看历史；缺失不代表没有市场动态。");
 for(const x of selected.slice(0,state.limit)){
 const published=x.published_at||"来源日期未知";
@@ -57,4 +59,4 @@ if(selected.length>state.limit){const more=el("button","显示更多（剩余 "+
 for(const b of document.querySelectorAll("[data-view]"))b.addEventListener("click",()=>{state.view=b.dataset.view;for(const x of document.querySelectorAll("[data-view]"))x.classList.toggle("active",x===b);render()});
 for(const b of document.querySelectorAll("[data-market]"))b.addEventListener("click",()=>{state.market=b.dataset.market;state.source="all";state.date="latest";state.limit=30;for(const x of document.querySelectorAll("[data-market]"))x.classList.toggle("active",x===b);render()});
 $("search").addEventListener("input",e=>{state.query=e.target.value.trim();state.limit=30;render()});
-fetch("./data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(d=>{state.data=d;$("status").textContent="页面构建："+d.built_at;render()}).catch(()=>{$("status").textContent="数据读取失败";empty($("content"),"请检查站点部署，或稍后刷新。")});
+fetch("./data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(d=>{state.data=d;$("status").textContent="G1.4 中文简讯版 · "+(d.issues?.length?"最新刊期 "+d.issues.at(-1).date:"首期日报未发布")+" · 构建 "+d.built_at;render()}).catch(()=>{$("status").textContent="数据读取失败";empty($("content"),"请检查站点部署，或稍后刷新。")});
