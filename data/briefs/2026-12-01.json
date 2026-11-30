@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-12-01",
+  "coverage": {
+    "mini_game": "核查微信与抖音榜单、抖音开放平台、游戏葡萄及游戏茶馆；收录有固定日期产品详情支持的抖音榜位，未确认新的平台政策。GameLook访问失败。",
+    "casual_mobile": "检索海外媒体并查看近期软启动目录与官方商店；排除滚动旧闻及已归档产品，收录一款有近期商店更新证据的合成益智游戏。部分媒体原文无法访问。",
+    "steam": "检查Steam近期发行列表与独立产品商店正文，收录两款确认十一月三十日正式发行的骰子构筑游戏。"
+  },
+  "items": [
+    {
+      "id": "kaixin-guka-douyin-rank-20261130",
+      "market": "mini_game",
+      "type": "榜单观察",
+      "title": "收纳整理游戏《开心咕卡》进入抖音热门榜前十",
+      "summary": "游戏研究所公布的十一月三十日抖音热门日榜中，珠海树帜信息科技有限公司的《开心咕卡》位列第八，归类为收纳整理。该榜位反映人气观察，不代表收入或新增用户规模。",
+      "source": "游戏研究所Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank/app/34967068?dt=2026-11-30&pd=day&platform=dy_minigame&rk=8&rt=popularity",
+      "published_at": null,
+      "tags": [
+        "抖音小游戏",
+        "收纳整理"
+      ]
+    },
+    {
+      "id": "dream-merge-cards-store-update-20261130",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Dream Merge Cards 将卡片堆叠与订单合成结合",
+      "summary": "Hitapps Games 的安卓商店页面显示十一月三十日更新。玩家点按相同物品卡片合成高级物品，清理卡堆露出下层内容，在有限步数内完成订单。游戏设有体力、辅助道具、广告及内购，正式发行范围尚未确认。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.hitappsgames.dmc",
+      "published_at": null,
+      "tags": [
+        "合成",
+        "益智",
+        "海外新品雷达"
+      ]
+    },
+    {
+      "id": "tileland-launch-20261130",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Tileland 将骰子分配与棋盘规则构筑结合",
+      "summary": "Redhard Games 于十一月三十日发行这款回合制肉鸽。每回合投出五枚骰子，玩家分配骰子用于环形棋盘移动或执行所在格的攻击、防御和治疗动作。格子随使用积累经验，可强化原功能或替换为另一种功能，十二场战斗后挑战首领。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4192180/Tileland/",
+      "published_at": null,
+      "tags": [
+        "骰子",
+        "回合制",
+        "规则构筑"
+      ]
+    },
+    {
+      "id": "dicebound-launch-20261130",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Dicebound 用骰子积分与护符构筑驱动风险决策",
+      "summary": "SideStreet Studio 于十一月三十日发行单人骰子肉鸽。玩家在继续投掷争取更高积分和及时结算之间作选择，失利可能清空本回合积分。每桌结束后可在商店选择护符卡，形成倍率及其他效果联动，逐步应对更高的目标分数。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/5321090/Dicebound/",
+      "published_at": null,
+      "tags": [
+        "骰子",
+        "肉鸽",
+        "构筑"
+      ]
+    }
+  ]
+}
