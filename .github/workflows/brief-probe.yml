@@ -1,0 +1,36 @@
+name: G1.3 Brief model experiment
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'experiments/**'
+      - '.github/workflows/brief-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: brief-model-probe-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install CPU inference dependencies
+        run: |
+          python -m pip install --no-cache-dir torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --no-cache-dir transformers==4.51.3 accelerate==1.6.0 safetensors
+      - name: Generate three unpublished test briefs
+        run: python experiments/brief_probe.py --output .local/brief-probe/report.json
+      - name: Upload evaluation report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: brief-probe-report
+          path: .local/brief-probe/report.json
+          if-no-files-found: warn
+          retention-days: 7

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "boat-test",
+    "source": "https://mobilegamer.biz/supercell-shooter-boat-game-is-back-in-limited-testing/",
+    "facts": "Mobilegamer reported on November 26, 2026 that Supercell is apparently testing a revised Boat Game with a limited audience. The new store description positions it as an extraction shooter. The iOS and Google Play listings are accessible in the United States, Canada, Mexico, Malaysia and the Philippines. Exact test arrangements remain unconfirmed.",
+    "checks": [
+      "有限测试而非正式上线",
+      "撤离射击",
+      "保留测试方式未确认"
+    ]
+  },
+  {
+    "id": "farm-merge",
+    "source": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+    "facts": "Mobilegamer's November 23, 2026 test roundup cites AppMagic: Outfit7 began limited Android distribution of Roll & Merge: Farm Go on November 9 in the US, Philippines, Puerto Rico and Slovenia. Store imagery suggests a combination of dice, merging and construction. No revenue or retention figure was supplied.",
+    "checks": [
+      "AppMagic为间接来源",
+      "安卓测试日期11月9日",
+      "截图推断而非确定结论"
+    ]
+  },
+  {
+    "id": "fishing-trip",
+    "source": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+    "facts": "Mobilegamer reported on November 23, 2026 that Ten Square Games is testing Fishing Trip on Android in five markets: Mexico, the Philippines, Brazil, Poland and Australia. An iOS release is planned later. The title has a more relaxed approach than Fishing Clash and Let's Fish; rewarded ads are expected to have a greater role, not a confirmed revenue result.",
+    "checks": [
+      "五个市场",
+      "iOS尚未上线",
+      "激励广告是预期而非实测收入"
+    ]
+  }
+]
