@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "observation_date": "2026-12-01",
+  "items": [
+    {
+      "id": "radar-gp-com-hitappsgames-blockdown",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Block down! · 落块三消＋重力连锁",
+      "summary": "选择列投放彩色方块，三个以上同色格相连即可消除，上方方块下落后还能继续触发匹配。关卡限制步数并要求收集指定颜色，适合研究单指输入与多级连锁反馈。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.hitappsgames.blockdown",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "三消",
+        "方块消除",
+        "单指"
+      ],
+      "developer": "Hitapps Games",
+      "platform": "Android",
+      "stage_note": "第三方12月1日首次观察美国；商店更新日期为11月27日，不等同首次发行。",
+      "store_url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.hitappsgames.blockdown",
+      "discovery_url": "https://softlaunch.games/com.hitappsgames.blockdown.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "id": "radar-gp-jp-co-goodroid-hyper-puzzle-yarncatch",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Yarn Catch · 拆线顺序＋五格缓冲区",
+      "summary": "从四列线轴中选择前端线轴，自动收取立体模型表面同色毛线，逐层露出内部颜色。五个暂存槽全部占满且无法继续收线即失败，可研究可见信息与容量约束。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=jp.co.goodroid.hyper.puzzle.yarncatch",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "颜色分类",
+        "顺序规划",
+        "空间布局"
+      ],
+      "developer": "GOODROID,Inc.",
+      "platform": "Android",
+      "stage_note": "第三方12月1日首次观察美国；官方商店11月27日更新，测试性质未获官方确认。",
+      "store_url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=jp.co.goodroid.hyper.puzzle.yarncatch",
+      "discovery_url": "https://softlaunch.games/jp.co.goodroid.hyper.puzzle.yarncatch.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "id": "radar-ios-6822711572",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Dark Merge Farm: Mystery Story · 合成种植＋迷雾探索",
+      "summary": "合并种子、工具和作物形成生产链，布置灯火驱散迷雾，清除受诅咒的植物并修复村庄。可研究合成产物如何同时承担生产、地图解锁和建设目标。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/dark-merge-farm-mystery-story/id6822711572",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "合成",
+        "模拟经营",
+        "探索"
+      ],
+      "developer": "Arruga Corp.",
+      "platform": "iOS",
+      "stage_note": "第三方12月1日首次观察多个市场，但澳区官方介绍仍有预订措辞，实际发行状态待核实。",
+      "store_url": "https://apps.apple.com/au/app/dark-merge-farm-mystery-story/id6822711572",
+      "discovery_url": "https://softlaunch.games/6822711572.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "AU"
+      ]
+    },
+    {
+      "id": "radar-ios-6827618781",
+      "market": "casual_mobile",
+      "type": "发行观察",
+      "title": "Slab Lab: Card Grading Idle · 卡片鉴定＋放置经营",
+      "summary": "先手动为收藏卡评级，再雇员完成检查、评级和封装三道工序，逐步升级设备并扩大店面。评级结果在揭晓前保持隐藏，可研究延迟反馈与自动化生产线的结合。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/slab-lab-card-grading-idle/id6827618781",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "放置",
+        "模拟经营",
+        "收藏"
+      ],
+      "developer": "Bruno Paiva",
+      "platform": "iOS",
+      "stage_note": "第三方12月1日首次观察多市场；澳区官方页面已核对，未确认全球发行。",
+      "store_url": "https://apps.apple.com/au/app/slab-lab-card-grading-idle/id6827618781",
+      "discovery_url": "https://softlaunch.games/6827618781.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "AU",
+        "CA",
+        "GB",
+        "FI",
+        "ID",
+        "IE",
+        "IL",
+        "NO",
+        "NZ",
+        "PH",
+        "RU",
+        "SE",
+        "US"
+      ]
+    },
+    {
+      "id": "radar-gp-com-playrix-cafescapes",
+      "market": "casual_mobile",
+      "type": "发行观察",
+      "title": "Cafescapes: Match & Story · 三消＋咖啡馆改造",
+      "summary": "通过三消关卡推进咖啡馆分区翻新，自选装饰并解锁女主角的故事。属于成熟三消与装修外围循环的题材变体，适合对照研究同厂商产品的内容包装。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=sg&hl=en&id=com.playrix.cafescapes",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "三消",
+        "模拟经营",
+        "装修"
+      ],
+      "developer": "Playrix",
+      "platform": "Android",
+      "stage_note": "第三方11月30日首次观察多市场；新加坡官方商店可访问，全球发行未确认。",
+      "store_url": "https://play.google.com/store/apps/details?gl=sg&hl=en&id=com.playrix.cafescapes",
+      "discovery_url": "https://softlaunch.games/com.playrix.cafescapes.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "AU",
+        "CA",
+        "FI",
+        "IE",
+        "MX",
+        "NO",
+        "NZ",
+        "PH",
+        "SE",
+        "SG"
+      ]
+    },
+    {
+      "id": "radar-gp-com-techtreegames-idleuniversedrill",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Idle Universe Drill · 星球破坏＋装备成长",
+      "summary": "飞船绕星球自动开火，逐格破坏地表获取矿石，矿石可出售、冶炼或制造装备。不同星球特性会改变破坏过程，适合研究可破坏地图如何连接放置收益和装备选择。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=fi&hl=en&id=com.TechTreeGames.IdleUniverseDrill",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "放置",
+        "轻量射击",
+        "物理",
+        "装备构筑"
+      ],
+      "developer": "Tech Tree Games",
+      "platform": "Android",
+      "stage_note": "第三方11月30日首次观察六个市场并标注软启动；芬兰商店核实玩法，非官方测试公告。",
+      "store_url": "https://play.google.com/store/apps/details?gl=fi&hl=en&id=com.TechTreeGames.IdleUniverseDrill",
+      "discovery_url": "https://softlaunch.games/com.TechTreeGames.IdleUniverseDrill.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "AU",
+        "CA",
+        "FI",
+        "GB",
+        "NO",
+        "SE"
+      ]
+    },
+    {
+      "id": "radar-ios-6826250860",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Blast & Balance · 方块消行＋重量平衡",
+      "summary": "旋转并放置方块填满横行，同时保持可倾斜平台平衡。消行会使上方方块下落并重新分配重量，不同材料重量也有差异，可研究传统消行规则与物理约束的叠加。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/us/app/blast-balance/id6826250860",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "物理休闲",
+        "方块消除",
+        "空间布局"
+      ],
+      "developer": "Panteon",
+      "platform": "iOS",
+      "stage_note": "第三方11月30日首次观察美国并标注软启动；官方未确认测试范围。",
+      "store_url": "https://apps.apple.com/us/app/blast-balance/id6826250860",
+      "discovery_url": "https://softlaunch.games/6826250860.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "US"
+      ]
+    },
+    {
+      "id": "radar-ios-6802175076",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Escape To Love : Merge Cat · 食物合成＋故事装修",
+      "summary": "合成餐点满足猫咪顾客需求，逐步解锁食谱，翻修港口咖啡馆并推进角色关系和身世线索。可研究订单合成、装饰选择与叙事奖励的衔接方式。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/escape-to-love-merge-cat/id6802175076",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "合成",
+        "模拟经营",
+        "叙事"
+      ],
+      "developer": "ACTIONFIT",
+      "platform": "iOS",
+      "stage_note": "第三方11月30日首次观察七个市场并标注软启动；澳区商店核实玩法。",
+      "store_url": "https://apps.apple.com/au/app/escape-to-love-merge-cat/id6802175076",
+      "discovery_url": "https://softlaunch.games/6802175076.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "AU",
+        "CA",
+        "ID",
+        "IE",
+        "NZ",
+        "PH",
+        "US"
+      ]
+    },
+    {
+      "id": "radar-ios-6839053835",
+      "market": "casual_mobile",
+      "type": "发行观察",
+      "title": "Dice of the Abyss: Roguelite · 骰子牌型＋风险构筑",
+      "summary": "掷骰后保留部分结果，组合对子、顺子等牌型进行战斗，并在继续重掷和结算之间选择。特殊骰子与不同冒险规则改变决策条件，适合研究概率资源和规则构筑。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/be/app/dice-of-the-abyss-roguelite/id6839053835",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "肉鸽",
+        "骰子",
+        "轻战术",
+        "概率构筑"
+      ],
+      "developer": "Nathan Oliveira",
+      "platform": "iOS",
+      "stage_note": "第三方11月29日首次观察多市场；比利时商店核实，未确认全球发行。",
+      "store_url": "https://apps.apple.com/be/app/dice-of-the-abyss-roguelite/id6839053835",
+      "discovery_url": "https://softlaunch.games/6839053835.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "BE"
+      ]
+    },
+    {
+      "id": "radar-ios-6839625216",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Loomi: Weave & Unravel Puzzle · 抽线顺序＋编织收藏",
+      "summary": "点按抽出毛线，按正确顺序清空织机并生成地毯图案，关卡加入结扣、冻结和锁定等障碍。完成的地毯用于房间装饰，可研究单指顺序解谜与图案收藏的连接。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/loomi-weave-unravel-puzzle/id6839625216",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "顺序规划",
+        "单指",
+        "收藏"
+      ],
+      "developer": "sahan Hasret",
+      "platform": "iOS",
+      "stage_note": "第三方11月30日列表发现；官方已有版本更新记录，首次发行日期未确认。",
+      "store_url": "https://apps.apple.com/au/app/loomi-weave-unravel-puzzle/id6839625216",
+      "discovery_url": "https://softlaunch.games/6839625216.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "AU"
+      ]
+    },
+    {
+      "id": "radar-ios-6838097261",
+      "market": "casual_mobile",
+      "type": "发行观察",
+      "title": "TangleBloom: Vine Puzzle · 藤蔓逃脱＋混色花盆",
+      "summary": "点按路径畅通的藤蔓使其离场并生成同色种荚，种荚进入花盆或有限暂存区。后续花盆需要两种颜色，冻结藤蔓也受相邻单位影响，可研究颜色需求与空间依赖的组合。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/tanglebloom-vine-puzzle/id6838097261",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "颜色分类",
+        "顺序规划",
+        "单指",
+        "空间布局"
+      ],
+      "developer": "Yasin Baser",
+      "platform": "iOS",
+      "stage_note": "第三方11月30日列表发现；澳区商店核实，发行范围未独立确认。",
+      "store_url": "https://apps.apple.com/au/app/tanglebloom-vine-puzzle/id6838097261",
+      "discovery_url": "https://softlaunch.games/6838097261.html",
+      "date": "2026-12-01",
+      "origin": "radar",
+      "regions": [
+        "AU"
+      ]
+    },
+    {
+      "id": "radar-gp-com-outfit7-farmmerge",
+      "market": "casual_mobile",
+      "type": "区域测试",
+      "title": "Roll & Merge: Farm GO · 骰子走格＋农场合成",
+      "summary": "掷骰沿棋盘移动获得作物和金币，用于升级农场地块；另在合成棋盘培育作物、工具和动物并完成订单。可研究随机资源入口与确定性合成操作的分工。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.outfit7.farmmerge",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "骰子",
+        "合成",
+        "模拟经营"
+      ],
+      "developer": "Outfit7 Limited",
+      "platform": "Android",
+      "stage_note": "11月23日媒体报道援引第三方称11月9日开始软启动；官方商店核实玩法，当前地区范围未独立核实。",
+      "store_url": "https://play.google.com/store/apps/details?id=com.outfit7.farmmerge",
+      "discovery_url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "date": "2026-12-01",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-gp-com-superplaystudios-merge",
+      "market": "casual_mobile",
+      "type": "测试观察",
+      "title": "Disney Merge Dreams · 物品合成＋主题乐园建设",
+      "summary": "合成日常物品解锁主题乐园相关道具，按章节建设景点并开放新区域，同时完成任务与限时活动。可研究成熟合成循环如何通过主题内容和章节目标提供长期推进。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.superplaystudios.merge",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "合成",
+        "模拟经营",
+        "主题乐园"
+      ],
+      "developer": "SuperPlay",
+      "platform": "Android",
+      "stage_note": "11月23日媒体报道区域测试；Android官方商店核实玩法，iOS链接未能访问，不确认其当前地区。",
+      "store_url": "https://play.google.com/store/apps/details?id=com.superplaystudios.merge",
+      "discovery_url": "https://mobilegamer.biz/the-soft-launch-games-you-need-to-know-about/",
+      "date": "2026-12-01",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-itch-369appsstudio-fall369",
+      "market": "casual_mobile",
+      "type": "发行观察",
+      "title": "FALL369 — Crystal Modes · 落块规则变体",
+      "summary": "通过移动、旋转、下落和暂存方块完成不同模式的目标，开发者提供经典、连锁、限时和生存等九种模式。可研究共用操作与素材时，规则变体如何形成不同短局体验。",
+      "source": "itch.io",
+      "url": "https://369appsstudio.itch.io/fall369",
+      "published_at": "2026-12-01",
+      "tags": [
+        "海外新品雷达",
+        "方块消除",
+        "益智分类",
+        "规则变体"
+      ],
+      "developer": "369apps.studio",
+      "platform": "Android / Windows",
+      "stage_note": "开发者页面标注已发行，UTC 11月30日22:48发布（北京时间12月1日）；明确提供Android APK，非纯PC原型。",
+      "store_url": "https://369appsstudio.itch.io/fall369",
+      "discovery_url": "https://itch.io/games/newest/platform-android",
+      "date": "2026-12-01",
+      "origin": "radar"
+    }
+  ]
+}
