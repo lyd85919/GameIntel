@@ -1,0 +1,38 @@
+# GameIntel — 本地开发入口
+# 只用 Python 标准库，不依赖第三方包。
+
+PYTHON ?= python3
+PORT ?= 8000
+SITE_DIR := .local/site
+
+.PHONY: help test build serve check clean collect
+
+help:
+	@echo "make test     运行全部单元测试"
+	@echo "make build    生成静态站到 $(SITE_DIR)"
+	@echo "make serve    构建并在 http://localhost:$(PORT) 预览"
+	@echo "make check    compileall + 测试 + 构建（提交前跑这个）"
+	@echo "make collect  本地跑一次云端采集（会写入 data/history）"
+	@echo "make clean    删除构建产物和 __pycache__"
+
+test:
+	$(PYTHON) -m unittest discover -s tests -v
+
+build:
+	$(PYTHON) -m gameintel.site_build --output $(SITE_DIR)
+
+serve: build
+	@echo "预览：http://localhost:$(PORT)  （Ctrl+C 停止）"
+	$(PYTHON) -m http.server -d $(SITE_DIR) $(PORT)
+
+check:
+	$(PYTHON) -m compileall -q gameintel tests
+	$(PYTHON) -m unittest discover -s tests
+	$(PYTHON) -m gameintel.site_build --output $(SITE_DIR)
+
+collect:
+	$(PYTHON) -m gameintel.cloud
+
+clean:
+	rm -rf $(SITE_DIR)
+	find gameintel tests -name __pycache__ -type d -prune -exec rm -rf {} +
