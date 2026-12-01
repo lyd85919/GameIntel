@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-12-02",
+  "coverage": {
+    "mini_game": "核实十二月一日微信人气日榜与抖音热门日榜的固定日期页面，收录塔防、二合和收纳产品榜位变化；国内媒体检索未确认新的平台政策。",
+    "casual_mobile": "核实十二月一日海外广告商业化报道及近期安卓商店更新，排除既有雷达产品与滚动旧闻。",
+    "steam": "核实十二月一日Steam正式发行列表及三款独立游戏商店正文，覆盖弹珠构筑、棋类规则变体和动作肉鸽。"
+  },
+  "items": [
+    {
+      "id": "wechat-tower-defense-ranking-20261201",
+      "market": "mini_game",
+      "type": "榜单观察",
+      "title": "微信人气榜：两款塔防产品排名回升",
+      "summary": "十二月一日微信人气日榜中，《赵云与阿斗》上升四位至第十四名，《向僵尸开炮》上升十八位至第二十八名。两款产品均被归为塔防，榜位变化不代表实际收入增长。",
+      "source": "游戏研究所Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-12-01&period=day&platform=wx_minigame&rank_type=popularity",
+      "published_at": null,
+      "tags": [
+        "微信小游戏",
+        "塔防"
+      ]
+    },
+    {
+      "id": "douyin-merge-ranking-20261201",
+      "market": "mini_game",
+      "type": "榜单观察",
+      "title": "抖音热门榜三款二合游戏进入前十",
+      "summary": "十二月一日抖音热门日榜中，《肥鹅美食街》《浪漫餐厅》《梦幻消除战》分别位列第六、第七和第十名，均被归为二合品类。三款产品较上一期分别上升三位、四位和六位。",
+      "source": "游戏研究所Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-12-01&period=day&platform=dy_minigame&rank_type=popularity",
+      "published_at": null,
+      "tags": [
+        "抖音小游戏",
+        "二合"
+      ]
+    },
+    {
+      "id": "douyin-kaixin-guka-rank-drop-20261201",
+      "market": "mini_game",
+      "type": "榜单变化",
+      "title": "《开心咕卡》抖音热门榜单日下降68位",
+      "summary": "十二月一日抖音热门日榜显示，收纳整理游戏《开心咕卡》由上一期第八名降至第七十六名。此次排名波动提供了前一日观察的后续数据，但无法据此确定买量、留存或收入变化。",
+      "source": "游戏研究所Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-12-01&period=day&platform=dy_minigame&rank_type=popularity",
+      "published_at": null,
+      "tags": [
+        "抖音小游戏",
+        "收纳整理"
+      ]
+    },
+    {
+      "id": "helix-external-opening-20261201",
+      "market": "casual_mobile",
+      "type": "商业化",
+      "title": "Voodoo旗下广告网络Helix向外部发行商开放",
+      "summary": "十二月一日报道称，Helix在母公司内部运行三年后向所有手游发行商开放，支持AppLovin MAX与Unity LevelPlay，已有超过350款游戏接入。厂商宣称单玩家日收入最高可提升15%，并非普遍收益保证。",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
+      "published_at": "2026-12-01",
+      "tags": [
+        "IAA",
+        "广告变现"
+      ]
+    },
+    {
+      "id": "hungry-exchange-launch-2026-12",
+      "market": "casual_mobile",
+      "type": "商业化",
+      "title": "Hungry Studio推出广告交易平台",
+      "summary": "据十二月一日报道，Block Blast开发商推出Hungry Exchange，利用自身游戏数据及广告库存，通过OpenX、Magnite和Verve等合作方提供程序化广告服务。公司称已与全球超过一百家合作伙伴建立联系。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
+      "published_at": "2026-12-01",
+      "tags": [
+        "IAA",
+        "广告交易"
+      ]
+    },
+    {
+      "id": "jiglayer-store-update-20261130",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Jiglayer以滑动拼图和辅助道具构成关卡",
+      "summary": "Tripledot的安卓商店页面显示十一月三十日更新。玩家滑动图块寻找正确拼接关系，完成每关的图片，遇到困难时可使用辅助道具。芬兰区商店标注包含广告，正式发行范围尚未确认。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=fi&hl=en&id=com.tripledot.jiglayer",
+      "published_at": null,
+      "tags": [
+        "拼图",
+        "益智",
+        "海外新品雷达"
+      ]
+    },
+    {
+      "id": "mergeball-hero-beta-announcement-20261201",
+      "market": "casual_mobile",
+      "type": "测试预告",
+      "title": "Mergeball Hero将落球合成与角色战斗结合",
+      "summary": "Gravity的安卓商店页面于十二月一日更新，并预告十二月二日开启封闭测试。玩家通过相同弹珠合并和连续合成攻击地下城怪物，外围包含英雄、神器和宠物成长，以及实时单人对战。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=ie&hl=en&id=com.gravity.mergeballhero.aos",
+      "published_at": null,
+      "tags": [
+        "合成",
+        "角色成长",
+        "海外新品雷达"
+      ]
+    },
+    {
+      "id": "pegs-sorcery-launch-20261201",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Pegs & Sorcery以弹珠碰撞生成卡牌资源",
+      "summary": "SuperBlast于十二月一日发行这款构筑肉鸽。玩家瞄准并发射弹珠，通过碰撞钉板获取法力，再消耗法力使用英雄卡牌。不同英雄具有独立卡牌与弹珠行为，局内可组合道具、特性及牌组升级，商店提供免费试玩。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4735720/Pegs_Sorcery/",
+      "published_at": null,
+      "tags": [
+        "弹珠",
+        "卡牌构筑",
+        "回合制"
+      ]
+    },
+    {
+      "id": "unchess-launch-20261201",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "unchess将国际象棋扩展为规则变体对战",
+      "summary": "Trash Games于十二月一日发行该作，除传统象棋外，还提供四人棋局、立体棋盘和缩圈生存模式。开启强化规则后，玩家赛前选择三张能力牌，可改变棋子状态或棋盘障碍，直播观众也可参与效果投票。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/5356700/unchess/",
+      "published_at": null,
+      "tags": [
+        "棋类",
+        "规则修改",
+        "轻战术"
+      ]
+    },
+    {
+      "id": "heroic-gambit-launch-20261201",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Heroic Gambit提供六种职业的动作肉鸽",
+      "summary": "Grinning Eagles于十二月一日发行该作，玩家选择六种职业之一进入随机生成的地下城，面对敌人、陷阱和谜题。不同职业具有不同成长选项，装备可在城镇强化，完成特定成就可获得跨局保留的角色升级。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4706050/Heroic_Gambit/",
+      "published_at": null,
+      "tags": [
+        "动作肉鸽",
+        "职业",
+        "装备成长"
+      ]
+    }
+  ]
+}
