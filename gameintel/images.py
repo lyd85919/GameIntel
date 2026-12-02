@@ -3,7 +3,7 @@ import json
 import re
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, urlsplit
 import xml.etree.ElementTree as ET
 from datetime import date
 
@@ -94,6 +94,18 @@ def steam_app(url):
     except ValueError:
         return None
 
+def play_app(url):
+    try:
+        u=urlsplit(url)
+        if u.scheme!="https" or u.hostname!="play.google.com" or u.path!="/store/apps/details" or u.username or u.password or u.port not in (None,443):
+            return None
+        ids=parse_qs(u.query).get("id",[])
+        if len(ids)==1 and re.fullmatch(r"[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z0-9_]+)+",ids[0]):
+            return ids[0]
+    except ValueError:
+        return None
+    return None
+
 def load_media(root, editorial):
     root=Path(root)
     path=root/"data/media/index.json"
@@ -103,7 +115,7 @@ def load_media(root, editorial):
     cfg=json.loads((root/"config/media_sources.json").read_text(encoding="utf-8"))
     if doc.get("schema_version")!=1 or cfg.get("schema_version")!=1:
         raise ValueError("invalid media schema")
-    hosts=next(s["hosts"] for s in cfg["sources"] if s["id"]=="steam")
+    hosts={s["id"]:s["hosts"] for s in cfg["sources"]}
     briefs={x["id"]:x for x in editorial}
     result={}
     seen=set()
@@ -115,12 +127,24 @@ def load_media(root, editorial):
         brief=briefs.get(key)
         if not brief or row.get("display")!="editorial_preview":
             continue
-        app=steam_app(brief["url"])
-        if not app or steam_app(row["source_url"])!=app or row["product_id"]!="steam:"+app:
-            raise ValueError("image and product mismatch")
+        product=row.get("product_id","")
         url=row["image_url"]
-        if not valid_url(url,hosts) or not looks_image(url) or "/apps/"+app+"/" not in urlsplit(url).path:
-            raise ValueError("invalid Steam artwork URL")
+        if product.startswith("steam:"):
+            app=product.split(":",1)[1]
+            if steam_app(brief["url"])!=app or steam_app(row["source_url"])!=app:
+                raise ValueError("image and product mismatch")
+            if not valid_url(url,hosts["steam"]) or not looks_image(url) or "/apps/"+app+"/" not in urlsplit(url).path:
+                raise ValueError("invalid Steam artwork URL")
+        elif product.startswith("android:"):
+            package=product.split(":",1)[1]
+            if play_app(brief["url"])!=package or play_app(row["source_url"])!=package:
+                raise ValueError("image and product mismatch")
+            if not valid_url(url,hosts["google_play"]):
+                raise ValueError("invalid Google Play artwork URL")
+            if not urlsplit(url).path.strip("/"):
+                raise ValueError("invalid Google Play artwork URL")
+        else:
+            raise ValueError("unknown media provider")
         if not row["credit"].strip() or not row["rights_note"].strip():
             raise ValueError("missing media provenance")
         date.fromisoformat(row["reviewed_on"])

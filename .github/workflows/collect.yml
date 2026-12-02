@@ -22,7 +22,7 @@ jobs:
       - id: collect
         continue-on-error: true
         run: python -m gameintel.cloud
-      - name: Attach reviewed Steam covers
+      - name: Attach reviewed store covers
         continue-on-error: true
         run: python -m gameintel.media_sync
       - name: Persist successful public observations

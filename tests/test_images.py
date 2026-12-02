@@ -1,6 +1,9 @@
+import json
+import tempfile
 import unittest
 import xml.etree.ElementTree as ET
-from gameintel.images import image_candidates, rss_image_candidates, valid_url, steam_app, load_media
+from pathlib import Path
+from gameintel.images import image_candidates, rss_image_candidates, valid_url, steam_app, play_app, load_media
 from gameintel.site_build import ROOT
 from gameintel.briefs import load_issues
 
@@ -23,3 +26,26 @@ class ImageTests(unittest.TestCase):
         self.assertGreaterEqual(len(media),3)
         self.assertTrue(all(m["display"]=="editorial_preview" for m in media.values()))
         self.assertTrue(set(media) <= {r["id"] for r in rows})
+
+    def test_play_app_and_media(self):
+        self.assertEqual(play_app("https://play.google.com/store/apps/details?id=com.tripledot.jiglayer"),"com.tripledot.jiglayer")
+        self.assertIsNone(play_app("https://play.google.com/store/apps/details"))
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            (root/"config").mkdir()
+            (root/"data/media").mkdir(parents=True)
+            cfg={"schema_version":1,"sources":[
+                {"id":"steam","hosts":["shared.akamai.steamstatic.com"]},
+                {"id":"google_play","hosts":["play-lh.googleusercontent.com"]}]}
+            media={"schema_version":1,"items":[{
+                "brief_id":"x","product_id":"android:com.a.b",
+                "image_url":"https://play-lh.googleusercontent.com/abc=w240",
+                "source_url":"https://play.google.com/store/apps/details?id=com.a.b",
+                "credit":"Google Play 商店 · A","display":"editorial_preview",
+                "rights_note":"仅编辑预览","reviewed_on":"2026-12-02"}]}
+            (root/"config/media_sources.json").write_text(json.dumps(cfg),encoding="utf-8")
+            (root/"data/media/index.json").write_text(json.dumps(media),encoding="utf-8")
+            rows=[{"id":"x","url":"https://play.google.com/store/apps/details?id=com.a.b"}]
+            result=load_media(root,rows)
+            self.assertIn("x",result)
+            self.assertEqual(result["x"]["image_url"],"https://play-lh.googleusercontent.com/abc=w240")

@@ -17,7 +17,7 @@ make build    # 生成静态站到 .local/site
 make serve    # 构建并预览 http://localhost:8000
 make check    # compileall + 测试 + 构建（提交前必跑）
 make collect  # 本地跑一次采集，会写入 data/history
-make media    # 给 Steam 新游补齐官方封面，写入 data/media/index.json
+make media    # 给 Steam / Google Play 新游补齐官方封面，写入 data/media/index.json
 make clean    # 清理构建产物和 __pycache__
 ```
 

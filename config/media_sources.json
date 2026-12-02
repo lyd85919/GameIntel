@@ -13,6 +13,15 @@
       "public_display": "curated_only"
     },
     {
+      "id": "google_play",
+      "mode": "auto_editorial_preview",
+      "hosts": [
+        "play-lh.googleusercontent.com",
+        "lh3.googleusercontent.com"
+      ],
+      "public_display": "curated_only"
+    },
+    {
       "id": "itch",
       "mode": "rss_candidate",
       "hosts": [

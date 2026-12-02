@@ -28,6 +28,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Attach reviewed store covers (best effort)
+        continue-on-error: true
+        run: python -m gameintel.media_sync
       - run: python -m gameintel.site_build --output _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
