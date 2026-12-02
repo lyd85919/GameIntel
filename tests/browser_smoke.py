@@ -76,8 +76,9 @@ def main():
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "Horizontal overflow"
                 assert page.locator("#content").evaluate("e => e.scrollWidth <= e.clientWidth + 1"), "Content overflow"
                 page.screenshot(path=str(args.screenshots/f"gameintel-{width}.png"),full_page=True)
-                # Mock the external transport only, exercise actual indexed records and fallback.
-                page.route("https://shared.fastly.steamstatic.com/**",lambda route: route.fulfill(status=200,content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="104" height="76"><rect width="104" height="76" fill="#456"/></svg>'))
+                # Mock external store CDNs only, exercise indexed records and fallback.
+                for host in ("shared.fastly.steamstatic.com","shared.akamai.steamstatic.com","play-lh.googleusercontent.com","lh3.googleusercontent.com","img.itch.zone"):
+                    page.route(f"https://{host}/**",lambda route: route.fulfill(status=200,content_type="image/svg+xml",body='<svg xmlns="http://www.w3.org/2000/svg" width="104" height="76"><rect width="104" height="76" fill="#456"/></svg>'))
                 page.get_by_role("button",name="新游发现",exact=False).click()
                 expect(page.locator(".cover-link")).to_have_count(len(data["media"]))
                 if data["media"]:
