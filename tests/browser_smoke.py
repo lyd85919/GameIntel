@@ -42,7 +42,6 @@ def main():
                 page.locator("#radar-region").select_option("all")
                 page.locator("#radar-platform").select_option("iOS")
                 expect(page.locator("#brief-list")).to_contain_text("SupaMerge")
-                page.locator("#radar-platform").select_option("all")
                 page.get_by_role("link",name="SupaMerge",exact=False).first.click()
                 expect(page.locator("#product-page")).to_be_visible()
                 expect(page.locator(".product-name")).to_have_text("SupaMerge")
