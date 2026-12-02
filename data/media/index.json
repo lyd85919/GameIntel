@@ -2,16 +2,6 @@
   "schema_version": 1,
   "items": [
     {
-      "brief_id": "attack-of-the-astrals-launch-20261126",
-      "product_id": "steam:3991790",
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3991790/35140118e5977a29e7c052485e55b0a0e09b174b/header.jpg?t=1795842412",
-      "source_url": "https://store.steampowered.com/app/3991790/",
-      "credit": "Steam 商店 · Attack of the Astrals",
-      "display": "editorial_preview",
-      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
-      "reviewed_on": "2026-11-29"
-    },
-    {
       "brief_id": "astral-throne-2-launch-20261126",
       "product_id": "steam:4084400",
       "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4084400/a3bc0abf17611288d72ccc24c1e022b10396049a/header.jpg?t=1795799631",
@@ -22,24 +12,14 @@
       "reviewed_on": "2026-11-29"
     },
     {
-      "brief_id": "mirrorbane-early-access-20261126",
-      "product_id": "steam:4679490",
-      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679490/59464c1b46aa61df65cfd3be996bdff40b2b7548/header.jpg?t=1795770674",
-      "source_url": "https://store.steampowered.com/app/4679490/",
-      "credit": "Steam 商店 · Mirrorbane",
+      "brief_id": "attack-of-the-astrals-launch-20261126",
+      "product_id": "steam:3991790",
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3991790/35140118e5977a29e7c052485e55b0a0e09b174b/header.jpg?t=1795842412",
+      "source_url": "https://store.steampowered.com/app/3991790/",
+      "credit": "Steam 商店 · Attack of the Astrals",
       "display": "editorial_preview",
       "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
       "reviewed_on": "2026-11-29"
-    },
-    {
-      "brief_id": "tileland-launch-20261130",
-      "product_id": "steam:4192180",
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4192180/0754a0a829058a330cc0208c598db15bf7ebe436/header.jpg?t=1796075609",
-      "source_url": "https://store.steampowered.com/app/4192180/",
-      "credit": "Steam 商店 · Tileland",
-      "display": "editorial_preview",
-      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
-      "reviewed_on": "2026-12-02"
     },
     {
       "brief_id": "dicebound-launch-20261130",
@@ -52,21 +32,11 @@
       "reviewed_on": "2026-12-02"
     },
     {
-      "brief_id": "pegs-sorcery-launch-20261201",
-      "product_id": "steam:4735720",
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4735720/e5687968e30237e8b8125bd05a48c4d22a940a86/header.jpg?t=1796158109",
-      "source_url": "https://store.steampowered.com/app/4735720/",
-      "credit": "Steam 商店 · Pegs & Sorcery",
-      "display": "editorial_preview",
-      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
-      "reviewed_on": "2026-12-02"
-    },
-    {
-      "brief_id": "unchess-launch-20261201",
-      "product_id": "steam:5356700",
-      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356700/9045e39ab4e9e4edd833c464ed057fa622cf0a40/header.jpg?t=1796160779",
-      "source_url": "https://store.steampowered.com/app/5356700/",
-      "credit": "Steam 商店 · unchess",
+      "brief_id": "dream-merge-cards-store-update-20261130",
+      "product_id": "android:com.hitappsgames.dmc",
+      "image_url": "https://play-lh.googleusercontent.com/NT1VmyZpLghCHnr_7I_6-WXyJOPkc8EJxlb_GvfyWmpHYeSUDCsmqzdfuuxW1XiLsEwOgE6OHfhkGzWnV5dCSA=s0-br30",
+      "source_url": "https://play.google.com/store/apps/details?id=com.hitappsgames.dmc",
+      "credit": "Google Play 商店 · Dream Merge Cards",
       "display": "editorial_preview",
       "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
       "reviewed_on": "2026-12-02"
@@ -77,6 +47,66 @@
       "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4706050/de92f1e85240fab0302956f22c982b2d2f153ea6/header.jpg?t=1796158078",
       "source_url": "https://store.steampowered.com/app/4706050/",
       "credit": "Steam 商店 · Heroic Gambit",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "brief_id": "jiglayer-store-update-20261130",
+      "product_id": "android:com.tripledot.jiglayer",
+      "image_url": "https://play-lh.googleusercontent.com/pcsb/AEecphbOkp_ZQPPuJaO_UuQ8cLlOPyW_0uEBpS0TL7GLVRQjUPQHxlsZWeTmYaRRF1Cyb887TxJ82NAKqthMiPbJxAUfIJuUsEM=s0-br30",
+      "source_url": "https://play.google.com/store/apps/details?id=com.tripledot.jiglayer",
+      "credit": "Google Play 商店 · Jiglayer",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "brief_id": "mergeball-hero-beta-announcement-20261201",
+      "product_id": "android:com.gravity.mergeballhero.aos",
+      "image_url": "https://play-lh.googleusercontent.com/A8JBSTqn-xDNP3CK-GoPZ__4RvvW39-qDJxhT4u2yYDHZLjSS-sZKVeTGgOaP_v0JIpUblI4pn4lG5awH-1_zOs=s0-br30",
+      "source_url": "https://play.google.com/store/apps/details?id=com.gravity.mergeballhero.aos",
+      "credit": "Google Play 商店 · Mergeball Hero: Merge Games",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "brief_id": "mirrorbane-early-access-20261126",
+      "product_id": "steam:4679490",
+      "image_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4679490/59464c1b46aa61df65cfd3be996bdff40b2b7548/header.jpg?t=1795770674",
+      "source_url": "https://store.steampowered.com/app/4679490/",
+      "credit": "Steam 商店 · Mirrorbane",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-11-29"
+    },
+    {
+      "brief_id": "pegs-sorcery-launch-20261201",
+      "product_id": "steam:4735720",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4735720/e5687968e30237e8b8125bd05a48c4d22a940a86/header.jpg?t=1796158109",
+      "source_url": "https://store.steampowered.com/app/4735720/",
+      "credit": "Steam 商店 · Pegs & Sorcery",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "brief_id": "tileland-launch-20261130",
+      "product_id": "steam:4192180",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4192180/0754a0a829058a330cc0208c598db15bf7ebe436/header.jpg?t=1796075609",
+      "source_url": "https://store.steampowered.com/app/4192180/",
+      "credit": "Steam 商店 · Tileland",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-02"
+    },
+    {
+      "brief_id": "unchess-launch-20261201",
+      "product_id": "steam:5356700",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5356700/9045e39ab4e9e4edd833c464ed057fa622cf0a40/header.jpg?t=1796160779",
+      "source_url": "https://store.steampowered.com/app/5356700/",
+      "credit": "Steam 商店 · unchess",
       "display": "editorial_preview",
       "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
       "reviewed_on": "2026-12-02"
