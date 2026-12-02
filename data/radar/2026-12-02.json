@@ -1,0 +1,360 @@
+{
+  "schema_version": 1,
+  "observation_date": "2026-12-02",
+  "items": [
+    {
+      "id": "radar-gp-com-leap-hiddenmeow",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Hidden Meow - Find Cats · 场景寻物",
+      "summary": "在插画场景中寻找隐藏的猫咪，支持缩放和提示，没有强调时间压力。可研究通过视觉遮挡和细节密度控制寻物难度，而不增加操作复杂度。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=ru&hl=en&id=com.leap.hiddenmeow",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智",
+        "寻物"
+      ],
+      "developer": "Leap Game Studios",
+      "platform": "Android",
+      "stage_note": "第三方12月2日首次观察，商店更新日期为11月28日；不认定为首次发行。",
+      "store_url": "https://play.google.com/store/apps/details?gl=ru&hl=en&id=com.leap.hiddenmeow",
+      "discovery_url": "https://softlaunch.games/com.leap.hiddenmeow.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "AU",
+        "PH",
+        "RU",
+        "US"
+      ]
+    },
+    {
+      "id": "radar-gp-com-kiloo-bullettime",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Bullet Time · 双摇杆射击＋装备成长",
+      "summary": "采用俯视双摇杆操作，移动与瞄准分离，关卡包含首领战和多档难度，武器与护甲可以升级。可研究传统射击关卡与装备成长的衔接。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=nl&hl=en&id=com.kiloo.bullettime",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "轻量射击",
+        "装备成长"
+      ],
+      "developer": "Kiloo",
+      "platform": "Android",
+      "stage_note": "第三方12月1日首次观察，商店同日更新；不认定为原作首次发行。",
+      "store_url": "https://play.google.com/store/apps/details?gl=nl&hl=en&id=com.kiloo.bullettime",
+      "discovery_url": "https://softlaunch.games/com.kiloo.bullettime.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "NL",
+        "CA",
+        "FI",
+        "GB",
+        "ID",
+        "IE",
+        "IN",
+        "MX",
+        "NO",
+        "NZ",
+        "SE"
+      ]
+    },
+    {
+      "id": "radar-gp-com-leap-shuffleloop",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Shuffle Loop · 循环传送带＋卡片分类",
+      "summary": "点按卡堆将卡片送入循环传送带，同色卡片进入对应通道，通道填满后清除。传送带容量有限，隐藏卡片和扩容道具增加顺序规划的价值。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=fi&hl=en&id=com.leap.shuffleloop",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "容量限制"
+      ],
+      "developer": "Leap Game Studios",
+      "platform": "Android",
+      "stage_note": "第三方12月1日首次观察，官方同日更新。",
+      "store_url": "https://play.google.com/store/apps/details?gl=fi&hl=en&id=com.leap.shuffleloop",
+      "discovery_url": "https://softlaunch.games/com.leap.shuffleloop.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "FI",
+        "CA",
+        "GB",
+        "ID",
+        "IE",
+        "IN",
+        "MX",
+        "NO",
+        "NZ",
+        "SE"
+      ]
+    },
+    {
+      "id": "radar-ios-6471895357",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Kingdom Manager · 人才经营＋竞技配置",
+      "summary": "通过招募、培养和安排居民职业经营王国，玩家主动结束一天推进模拟；竞技场允许配置角斗士与战术后观看结果。可研究人才资源与经济系统的连接。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/kingdom-manager/id6471895357",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "模拟经营",
+        "轻战术"
+      ],
+      "developer": "MoonBear LTD",
+      "platform": "iOS",
+      "stage_note": "澳区官方商店预计12月3日发行，与第三方12月1日发行标记不一致；按预发行观察处理。",
+      "store_url": "https://apps.apple.com/au/app/kingdom-manager/id6471895357",
+      "discovery_url": "https://softlaunch.games/6471895357.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": []
+    },
+    {
+      "id": "radar-ios-6829627194",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Kingdomforge: Reinos Nórdicos · 战斗预演＋命运干预",
+      "summary": "战前展示战斗结果，玩家消耗有限资源移动建筑或调整技能时机以改变结局；卡牌放置于9×9棋盘上的建筑组合。研究价值在于确定性预演与有限干预。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/be/app/kingdomforge-reinos-n%C3%B3rdicos/id6829627194",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "卡牌构筑",
+        "肉鸽",
+        "轻战术"
+      ],
+      "developer": "Nathan Oliveira",
+      "platform": "iOS",
+      "stage_note": "第三方12月1日首次观察，官方商店确认玩法，实际全球发行时间未核实。",
+      "store_url": "https://apps.apple.com/be/app/kingdomforge-reinos-n%C3%B3rdicos/id6829627194",
+      "discovery_url": "https://softlaunch.games/6829627194.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "BE",
+        "CA",
+        "FI",
+        "GB",
+        "ID",
+        "IE",
+        "IL",
+        "NO",
+        "NZ",
+        "PH",
+        "RU",
+        "US"
+      ]
+    },
+    {
+      "id": "radar-ios-6832486590",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Pose Stack · 动态姿势＋物理堆叠",
+      "summary": "触屏冻结舞动角色的当前姿势，滑动调整位置与角度，松手后角色落下并堆叠至目标高度。不同平台材质影响堆叠，可研究动态形状生成与单指操作。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/be/app/pose-stack/id6832486590",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "物理休闲",
+        "单指"
+      ],
+      "developer": "KAYAC Inc.",
+      "platform": "iOS",
+      "stage_note": "第三方12月1日首次观察并标注区域测试，未核实官方测试公告。",
+      "store_url": "https://apps.apple.com/be/app/pose-stack/id6832486590",
+      "discovery_url": "https://softlaunch.games/6832486590.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "BE",
+        "ID",
+        "IE",
+        "PH",
+        "US"
+      ]
+    },
+    {
+      "id": "radar-ios-6830035729",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "ダンジョンストア クレーンで仕入れます！ · 抓取战斗＋经营",
+      "summary": "通过抓取攻击球、武器或恢复道具对抗怪物，也可抓取商品带回商店出售；战斗间选择能力强化。研究价值是同一操作产生战斗生存与经营收益之间的取舍。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B9%E3%83%88%E3%82%A2-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%81%A7%E4%BB%95%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99/id6830035729",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "模拟经营",
+        "技能构筑",
+        "单指"
+      ],
+      "developer": "Shun Nishida",
+      "platform": "iOS",
+      "stage_note": "澳区官方商店预计12月8日发行，第三方12月1日观察不作为已发行证据。",
+      "store_url": "https://apps.apple.com/au/app/%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B9%E3%83%88%E3%82%A2-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%81%A7%E4%BB%95%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99/id6830035729",
+      "discovery_url": "https://softlaunch.games/6830035729.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": []
+    },
+    {
+      "id": "radar-ios-6837476235",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Gemspire: Tower Defense · 宝石选取＋迷宫塔防",
+      "summary": "每轮限时抽取并摆放宝石，选择保留、融合或组合成特殊塔，未保留宝石变为改变敌军路径的石墙。波次之间选择增益，可研究弃选资源如何转化为空间策略。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/ca/app/gemspire-tower-defense/id6837476235",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "塔防",
+        "合成",
+        "随机成长"
+      ],
+      "developer": "Abzal Toremuratuly",
+      "platform": "iOS",
+      "stage_note": "第三方11月30日首次观察加拿大和英国，测试性质未获官方独立确认。",
+      "store_url": "https://apps.apple.com/ca/app/gemspire-tower-defense/id6837476235",
+      "discovery_url": "https://softlaunch.games/6837476235.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "id": "radar-gp-com-keystorm-marsdust-idle-tycoon-base-builder",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "MarsDust: Idle Tycoon Builder · 地块探索＋生产经营",
+      "summary": "逐格探索火星地图，发现资源并建设生产设施，同时管理供电、积尘和仓储容量，离线收益用于后续投资。可研究探索与生产瓶颈如何形成经营决策。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=ie&hl=en&id=com.keystorm.marsdust.idle.tycoon.base.builder",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "放置",
+        "模拟经营"
+      ],
+      "developer": "KEYSTORM HOLDINGS LTD",
+      "platform": "Android",
+      "stage_note": "第三方11月30日首次观察，官方商店11月27日更新。",
+      "store_url": "https://play.google.com/store/apps/details?gl=ie&hl=en&id=com.keystorm.marsdust.idle.tycoon.base.builder",
+      "discovery_url": "https://softlaunch.games/com.keystorm.marsdust.idle.tycoon.base.builder.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "AU",
+        "CA",
+        "FI",
+        "GB",
+        "ID",
+        "IE",
+        "IN",
+        "MX",
+        "NO",
+        "NZ",
+        "PH",
+        "RU",
+        "SE",
+        "US"
+      ]
+    },
+    {
+      "id": "radar-gp-com-king-minecraftblast",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Minecraft Blast · 消除＋世界建设",
+      "summary": "消除关卡使用Minecraft方块和障碍物，通关奖励用于建造与装饰场景，并提供伙伴外观定制和活动。可研究成熟消除循环与沙盒主题的结合。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=ca&id=com.king.minecraftblast",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智",
+        "建造"
+      ],
+      "developer": "King",
+      "platform": "Android",
+      "stage_note": "第三方12月1日观察加拿大和澳大利亚；官方商店10月27日更新，非今日发行。",
+      "store_url": "https://play.google.com/store/apps/details?gl=ca&id=com.king.minecraftblast",
+      "discovery_url": "https://appsxray.com/soft-launches",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "id": "radar-gp-com-pixo-games-tasty-loop",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Tasty Loop · 食材需求＋循环容量",
+      "summary": "根据分区锅具的食材需求选择投放顺序，不匹配的食材继续在传送带循环并占据容量。关卡没有时间或步数限制，适合研究容量约束如何替代倒计时压力。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=br&id=com.pixo.games.tasty.loop",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "益智分类",
+        "容量限制"
+      ],
+      "developer": "PIXO GAMES",
+      "platform": "Android",
+      "stage_note": "第三方12月1日观察四个地区；官方商店10月29日更新，非今日发行。",
+      "store_url": "https://play.google.com/store/apps/details?gl=br&id=com.pixo.games.tasty.loop",
+      "discovery_url": "https://appsxray.com/soft-launches",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "BR",
+        "MX",
+        "PH",
+        "PL"
+      ]
+    },
+    {
+      "id": "radar-ios-6822079435",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Basketball Club: Scout & Draft · 球员选秀＋阵容经营",
+      "summary": "比较球员属性并招募，配置首发五人和替补，通过训练及设施升级提升队伍，在模拟比赛中推进联赛。可研究阵容配置与俱乐部资源投入的循环。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/basketball-club-scout-draft/id6822079435",
+      "published_at": null,
+      "tags": [
+        "海外新品雷达",
+        "模拟经营",
+        "阵容构筑"
+      ],
+      "developer": "UDO GAMES OYUN YAZILIM ANONIM SIRKETI",
+      "platform": "iOS",
+      "stage_note": "第三方12月1日观察，官方澳区商店确认产品介绍；测试性质未独立核实。",
+      "store_url": "https://apps.apple.com/au/app/basketball-club-scout-draft/id6822079435",
+      "discovery_url": "https://softlaunch.games/6822079435.html",
+      "date": "2026-12-02",
+      "origin": "radar",
+      "regions": [
+        "AU"
+      ]
+    }
+  ]
+}
