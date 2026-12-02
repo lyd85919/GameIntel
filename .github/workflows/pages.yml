@@ -2,6 +2,10 @@ name: Deploy GameIntel Pages
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/research/**'
+      - 'reports/**'
+      - 'exports/**'
   workflow_run:
     workflows: ["Collect public game intelligence"]
     types: [completed]

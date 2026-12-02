@@ -13,3 +13,5 @@
 - G2.0: read docs/G2.0.md and config/radar_scope.json for discovery scope. Mechanism research uses .agents/skills/game-mechanism-research/SKILL.md. No cross-repository publication until the user specifies and approves destination.
 
 - Product archive: read docs/G2.1.md; identity and joins must be evidence-based, preserve observations, never infer cross-platform merges by name or invent release dates. Research state is browser-local until an explicit research pipeline is implemented.
+
+- For market research, read `exports/*.json` and `docs/OPENCODE.md`; use only pack fields, cite game ids and URLs, separate facts/proxies/inferences, and never invent sales, revenue, retention or wishlists.

@@ -211,7 +211,12 @@ def main():
     else:
         app_ids = set(int(x) for x in config["app_ids"]) | local_steam_apps(ROOT)
         snapshot = collect(app_ids)
-        save_snapshot(ROOT, snapshot)
+        if existing:
+            merged = {game["app_id"]: game for game in existing.get("games", [])}
+            merged.update({game["app_id"]: game for game in snapshot.get("games", [])})
+            snapshot["games"] = sorted(merged.values(), key=lambda game: game["app_id"])
+        if snapshot["games"] or not existing:
+            save_snapshot(ROOT, snapshot)
     report = build_report(snapshot, config)
     out = args.output or (ROOT / "reports" / f"steam-strategy-{snapshot['date']}.md")
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -22,3 +22,11 @@ make research
 ```
 
 生成 `reports/steam-strategy-YYYY-MM-DD.md`：Steam 卡牌/构筑/策略样本、公开评价与当前在线、样本内观察和数据缺口。单日快照不是趋势；至少连续 2–4 周才有意义。
+
+## 本地分析包
+
+```sh
+make export
+```
+
+生成 `exports/steam-strategy.json`（机器可读）和 `exports/steam-strategy.md`。本地 `git pull` 后交给 OpenCode 分析，规则见 [docs/OPENCODE.md](docs/OPENCODE.md)。

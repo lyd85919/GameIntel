@@ -1,0 +1,1263 @@
+{
+  "schema_version": 1,
+  "track": "steam-strategy",
+  "title": "Steam 卡牌 / 构筑 / 策略",
+  "generated_at": "2026-12-02T13:46:32+00:00",
+  "source_snapshot": "data/research/steam/2026-12-02.json",
+  "snapshot_date": "2026-12-02",
+  "scope": {
+    "market": "steam",
+    "included": [
+      "Card Game",
+      "Deckbuilding",
+      "Card Battler",
+      "Strategy",
+      "Tactics",
+      "Roguelike"
+    ],
+    "excluded": [
+      "大型网游",
+      "电竞",
+      "主机独占"
+    ],
+    "caveats": [
+      "当前在线是抓取时刻快照，不是峰值，也不等于销量。",
+      "评价数是累计值；近 30 天评价来自商店页摘要。",
+      "没有愿望单、销量、留存、收入等非公开数据。",
+      "样本由人工种子 + 本地情报中的 Steam 链接组成，不代表全市场。",
+      "价格按 Steam 美区美元显示。"
+    ]
+  },
+  "games": [
+    {
+      "id": "steam:601840",
+      "name": "Griftlands",
+      "market": "steam",
+      "release_date": "Jun 1, 2021",
+      "price": "$19.99",
+      "developers": [
+        "Klei Entertainment"
+      ],
+      "publishers": [
+        "Klei Entertainment"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "tags": [
+        "Card Battler",
+        "Roguelite",
+        "Deckbuilding",
+        "Choices Matter",
+        "RPG"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": false,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 5304,
+        "positive_pct": 93,
+        "recent_reviews": 11,
+        "recent_positive_pct": 72,
+        "ccu": 23
+      },
+      "store_url": "https://store.steampowered.com/app/601840/",
+      "evidence": [
+        "https://store.steampowered.com/app/601840/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:646570",
+      "name": "Slay the Spire",
+      "market": "steam",
+      "release_date": "Jan 23, 2019",
+      "price": "$24.99",
+      "developers": [
+        "Mega Crit"
+      ],
+      "publishers": [
+        "Mega Crit"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Card Game",
+        "Card Battler",
+        "Roguelike",
+        "Deckbuilding"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 77689,
+        "positive_pct": 97,
+        "recent_reviews": 911,
+        "recent_positive_pct": 95,
+        "ccu": 6829
+      },
+      "store_url": "https://store.steampowered.com/app/646570/",
+      "evidence": [
+        "https://store.steampowered.com/app/646570/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:861540",
+      "name": "Dicey Dungeons",
+      "market": "steam",
+      "release_date": "Aug 13, 2019",
+      "price": "$14.99",
+      "developers": [
+        "Terry Cavanagh"
+      ],
+      "publishers": [
+        "Terry Cavanagh"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Card Battler",
+        "Deckbuilding",
+        "Roguelite",
+        "Roguelike"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 6331,
+        "positive_pct": 89,
+        "recent_reviews": 30,
+        "recent_positive_pct": 86,
+        "ccu": 39
+      },
+      "store_url": "https://store.steampowered.com/app/861540/",
+      "evidence": [
+        "https://store.steampowered.com/app/861540/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:998740",
+      "name": "Ring of Pain",
+      "market": "steam",
+      "release_date": "Oct 15, 2020",
+      "price": "$19.99",
+      "developers": [
+        "Simon Boxer",
+        "Twice Different"
+      ],
+      "publishers": [
+        "Balor Games"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Dungeon Crawler",
+        "Card Game",
+        "Roguelite",
+        "Turn-Based",
+        "Roguelike"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 1510,
+        "positive_pct": 92,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 20
+      },
+      "store_url": "https://store.steampowered.com/app/998740/",
+      "evidence": [
+        "https://store.steampowered.com/app/998740/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:1092790",
+      "name": "Inscryption",
+      "market": "steam",
+      "release_date": "Oct 19, 2021",
+      "price": "$19.99",
+      "developers": [
+        "Daniel Mullins Games"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Card Battler",
+        "Card Game",
+        "Story Rich",
+        "Deckbuilding",
+        "Horror"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": false,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 77394,
+        "positive_pct": 96,
+        "recent_reviews": 906,
+        "recent_positive_pct": 95,
+        "ccu": 928
+      },
+      "store_url": "https://store.steampowered.com/app/1092790/",
+      "evidence": [
+        "https://store.steampowered.com/app/1092790/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:1102190",
+      "name": "Monster Train",
+      "market": "steam",
+      "release_date": "May 21, 2020",
+      "price": "$24.99",
+      "developers": [
+        "Shiny Shoe"
+      ],
+      "publishers": [
+        "Good Shepherd Entertainment"
+      ],
+      "genres": [
+        "Strategy"
+      ],
+      "tags": [
+        "Card Battler",
+        "Roguelite",
+        "Card Game",
+        "Deckbuilding",
+        "Turn-Based Tactics"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 12286,
+        "positive_pct": 96,
+        "recent_reviews": 28,
+        "recent_positive_pct": 100,
+        "ccu": 105
+      },
+      "store_url": "https://store.steampowered.com/app/1102190/",
+      "evidence": [
+        "https://store.steampowered.com/app/1102190/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:1404850",
+      "name": "Luck be a Landlord",
+      "market": "steam",
+      "release_date": "Jan 6, 2023",
+      "price": "$7.39",
+      "developers": [
+        "TrampolineTales"
+      ],
+      "publishers": [
+        "TrampolineTales"
+      ],
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Deckbuilding",
+        "Roguelite",
+        "Strategy",
+        "Procedural Generation"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 5363,
+        "positive_pct": 94,
+        "recent_reviews": 28,
+        "recent_positive_pct": 85,
+        "ccu": 100
+      },
+      "store_url": "https://store.steampowered.com/app/1404850/",
+      "evidence": [
+        "https://store.steampowered.com/app/1404850/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:1811990",
+      "name": "Wildfrost",
+      "market": "steam",
+      "release_date": "Apr 12, 2023",
+      "price": "$19.99",
+      "developers": [
+        "Deadpan Games",
+        "Gaziter"
+      ],
+      "publishers": [
+        "Chucklefish"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Card Battler",
+        "Roguelike Deckbuilder",
+        "Difficult",
+        "Card Game",
+        "Turn-Based Tactics"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 5380,
+        "positive_pct": 91,
+        "recent_reviews": 28,
+        "recent_positive_pct": 100,
+        "ccu": 49
+      },
+      "store_url": "https://store.steampowered.com/app/1811990/",
+      "evidence": [
+        "https://store.steampowered.com/app/1811990/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:1970580",
+      "name": "Backpack Hero",
+      "market": "steam",
+      "release_date": "Nov 14, 2023",
+      "price": "$9.99",
+      "developers": [
+        "Jaspel"
+      ],
+      "publishers": [
+        "Pretty Soon",
+        "IndieArk",
+        "Pretty Soon"
+      ],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "tags": [
+        "Replay Value",
+        "Inventory Management",
+        "Turn-Based",
+        "Roguelike Deckbuilder",
+        "Deckbuilding"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 4134,
+        "positive_pct": 87,
+        "recent_reviews": 18,
+        "recent_positive_pct": 66,
+        "ccu": 110
+      },
+      "store_url": "https://store.steampowered.com/app/1970580/",
+      "evidence": [
+        "https://store.steampowered.com/app/1970580/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:2379780",
+      "name": "Balatro",
+      "market": "steam",
+      "release_date": "Feb 20, 2024",
+      "price": "$14.99",
+      "developers": [
+        "LocalThunk"
+      ],
+      "publishers": [
+        "Playstack"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Card Game",
+        "Roguelike",
+        "Roguelike Deckbuilder",
+        "Deckbuilding",
+        "Singleplayer"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 106221,
+        "positive_pct": 98,
+        "recent_reviews": 1341,
+        "recent_positive_pct": 96,
+        "ccu": 5965
+      },
+      "store_url": "https://store.steampowered.com/app/2379780/",
+      "evidence": [
+        "https://store.steampowered.com/app/2379780/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:3991790",
+      "name": "Attack of the Astrals",
+      "market": "steam",
+      "release_date": "Nov 26, 2026",
+      "price": "$9.59",
+      "developers": [
+        "Hewer's Workshop"
+      ],
+      "publishers": [
+        "Goblinz Publishing",
+        "Gamirror Games"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Strategy",
+        "Turn-Based Tactics",
+        "Turn-Based Combat",
+        "Turn-Based Strategy",
+        "Roguelike"
+      ],
+      "classification": {
+        "group": "adjacent",
+        "deckbuilder": false,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 95,
+        "positive_pct": 96,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 105
+      },
+      "store_url": "https://store.steampowered.com/app/3991790/",
+      "evidence": [
+        "https://store.steampowered.com/app/3991790/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:4084400",
+      "name": "Astral Throne II: Age of the Phoenix",
+      "market": "steam",
+      "release_date": "Nov 26, 2026",
+      "price": "$17.99",
+      "developers": [
+        "Zero Sun Games"
+      ],
+      "publishers": [
+        "Zero Sun Games"
+      ],
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "tags": [
+        "Tactical RPG",
+        "Turn-Based Tactics",
+        "Roguelite",
+        "Party-Based RPG",
+        "RPG"
+      ],
+      "classification": {
+        "group": "adjacent",
+        "deckbuilder": false,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 35,
+        "positive_pct": 80,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 13
+      },
+      "store_url": "https://store.steampowered.com/app/4084400/",
+      "evidence": [
+        "https://store.steampowered.com/app/4084400/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:4192180",
+      "name": "Tileland",
+      "market": "steam",
+      "release_date": "Nov 30, 2026",
+      "price": "$3.59",
+      "developers": [
+        "Redhard Games"
+      ],
+      "publishers": [
+        "Redhard Games"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Strategy"
+      ],
+      "tags": [
+        "Action",
+        "Adventure",
+        "Strategy",
+        "Card Game",
+        "Turn-Based Strategy",
+        "Action RPG",
+        "Turn-Based Tactics",
+        "Turn-Based Combat",
+        "Strategy RPG",
+        "Dungeon Crawler",
+        "Card Battler",
+        "Choose Your Own Adventure"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": false,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 0
+      },
+      "store_url": "https://store.steampowered.com/app/4192180/",
+      "evidence": [
+        "https://store.steampowered.com/app/4192180/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:4679490",
+      "name": "Mirrorbane",
+      "market": "steam",
+      "release_date": "Nov 26, 2026",
+      "price": "$16.99",
+      "developers": [
+        "Dekovir Ltd"
+      ],
+      "publishers": [
+        "Dekovir Ltd"
+      ],
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy",
+        "Early Access"
+      ],
+      "tags": [
+        "Early Access",
+        "Party-Based RPG",
+        "Roguelike Deckbuilder",
+        "Card Battler",
+        "Roguelite",
+        "Deckbuilding",
+        "RPG",
+        "Turn-Based Combat",
+        "Strategy",
+        "Dark Fantasy",
+        "Card Game",
+        "Roguelike"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 32,
+        "positive_pct": 93,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 40
+      },
+      "store_url": "https://store.steampowered.com/app/4679490/",
+      "evidence": [
+        "https://store.steampowered.com/app/4679490/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:4706050",
+      "name": "Heroic Gambit",
+      "market": "steam",
+      "release_date": "Dec 1, 2026",
+      "price": "$8.49",
+      "developers": [
+        "Grinning Eagles"
+      ],
+      "publishers": [
+        "Grinning Eagles"
+      ],
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "tags": [
+        "Roguelite",
+        "Action RPG",
+        "Platformer",
+        "Procedural Generation",
+        "Philosophical",
+        "Action Roguelike",
+        "2D",
+        "Fantasy",
+        "Medieval",
+        "Class-Based",
+        "Magic",
+        "Character Customization"
+      ],
+      "classification": {
+        "group": "adjacent",
+        "deckbuilder": false,
+        "roguelike": true,
+        "tactics": false,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 0
+      },
+      "store_url": "https://store.steampowered.com/app/4706050/",
+      "evidence": [
+        "https://store.steampowered.com/app/4706050/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:4735720",
+      "name": "Pegs & Sorcery",
+      "market": "steam",
+      "release_date": "Dec 1, 2026",
+      "price": "$9.59",
+      "developers": [
+        "SuperBlast"
+      ],
+      "publishers": [
+        "SuperBlast"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "tags": [
+        "Deckbuilding",
+        "Roguelite",
+        "Roguelike",
+        "Pinball",
+        "Turn-Based Combat",
+        "Roguelike Deckbuilder",
+        "Dungeon Crawler",
+        "Casual",
+        "Adventure",
+        "PvE",
+        "Fantasy",
+        "Action Roguelike"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 0
+      },
+      "store_url": "https://store.steampowered.com/app/4735720/",
+      "evidence": [
+        "https://store.steampowered.com/app/4735720/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:5321090",
+      "name": "Dicebound",
+      "market": "steam",
+      "release_date": "Nov 30, 2026",
+      "price": "$4.79",
+      "developers": [
+        "SideStreet Studio"
+      ],
+      "publishers": [
+        "SideStreet Studio"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "tags": [
+        "Strategy",
+        "Roguelike",
+        "Roguelike Deckbuilder",
+        "Pixel Graphics",
+        "Retro",
+        "Deckbuilding",
+        "Singleplayer",
+        "Indie",
+        "Dice"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 0
+      },
+      "store_url": "https://store.steampowered.com/app/5321090/",
+      "evidence": [
+        "https://store.steampowered.com/app/5321090/"
+      ],
+      "confidence": "public_snapshot"
+    },
+    {
+      "id": "steam:5356700",
+      "name": "unchess",
+      "market": "steam",
+      "release_date": "Dec 1, 2026",
+      "price": "$4.99",
+      "developers": [
+        "Trash Games"
+      ],
+      "publishers": [
+        "Trash Games"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Casual",
+        "Strategy",
+        "Board Game",
+        "Turn-Based Strategy",
+        "Turn-Based Tactics",
+        "3D",
+        "Chess",
+        "Colorful",
+        "Stylized",
+        "Top-Down",
+        "Family Friendly",
+        "Comedy"
+      ],
+      "classification": {
+        "group": "adjacent",
+        "deckbuilder": false,
+        "roguelike": false,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 0
+      },
+      "store_url": "https://store.steampowered.com/app/5356700/",
+      "evidence": [
+        "https://store.steampowered.com/app/5356700/"
+      ],
+      "confidence": "public_snapshot"
+    }
+  ],
+  "content": [
+    {
+      "id": "unchess-launch-20261201",
+      "title": "unchess将国际象棋扩展为规则变体对战",
+      "summary": "Trash Games于十二月一日发行该作，除传统象棋外，还提供四人棋局、立体棋盘和缩圈生存模式。开启强化规则后，玩家赛前选择三张能力牌，可改变棋子状态或棋盘障碍，直播观众也可参与效果投票。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/5356700/unchess/",
+      "date": "2026-12-02",
+      "type": "新品发行",
+      "tags": [
+        "棋类",
+        "规则修改",
+        "轻战术"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "radar-ios-6837476235",
+      "title": "Gemspire: Tower Defense · 宝石选取＋迷宫塔防",
+      "summary": "每轮限时抽取并摆放宝石，选择保留、融合或组合成特殊塔，未保留宝石变为改变敌军路径的石墙。波次之间选择增益，可研究弃选资源如何转化为空间策略。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/ca/app/gemspire-tower-defense/id6837476235",
+      "date": "2026-12-02",
+      "type": "新品观察",
+      "tags": [
+        "海外新品雷达",
+        "塔防",
+        "合成",
+        "随机成长"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-ios-6830035729",
+      "title": "ダンジョンストア クレーンで仕入れます！ · 抓取战斗＋经营",
+      "summary": "通过抓取攻击球、武器或恢复道具对抗怪物，也可抓取商品带回商店出售；战斗间选择能力强化。研究价值是同一操作产生战斗生存与经营收益之间的取舍。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B9%E3%83%88%E3%82%A2-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%81%A7%E4%BB%95%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99/id6830035729",
+      "date": "2026-12-02",
+      "type": "新品观察",
+      "tags": [
+        "海外新品雷达",
+        "模拟经营",
+        "技能构筑",
+        "单指"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-ios-6829627194",
+      "title": "Kingdomforge: Reinos Nórdicos · 战斗预演＋命运干预",
+      "summary": "战前展示战斗结果，玩家消耗有限资源移动建筑或调整技能时机以改变结局；卡牌放置于9×9棋盘上的建筑组合。研究价值在于确定性预演与有限干预。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/be/app/kingdomforge-reinos-n%C3%B3rdicos/id6829627194",
+      "date": "2026-12-02",
+      "type": "新品观察",
+      "tags": [
+        "海外新品雷达",
+        "卡牌构筑",
+        "肉鸽",
+        "轻战术"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-ios-6822079435",
+      "title": "Basketball Club: Scout & Draft · 球员选秀＋阵容经营",
+      "summary": "比较球员属性并招募，配置首发五人和替补，通过训练及设施升级提升队伍，在模拟比赛中推进联赛。可研究阵容配置与俱乐部资源投入的循环。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/basketball-club-scout-draft/id6822079435",
+      "date": "2026-12-02",
+      "type": "新品观察",
+      "tags": [
+        "海外新品雷达",
+        "模拟经营",
+        "阵容构筑"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-ios-6471895357",
+      "title": "Kingdom Manager · 人才经营＋竞技配置",
+      "summary": "通过招募、培养和安排居民职业经营王国，玩家主动结束一天推进模拟；竞技场允许配置角斗士与战术后观看结果。可研究人才资源与经济系统的连接。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/kingdom-manager/id6471895357",
+      "date": "2026-12-02",
+      "type": "新品观察",
+      "tags": [
+        "海外新品雷达",
+        "模拟经营",
+        "轻战术"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "pegs-sorcery-launch-20261201",
+      "title": "Pegs & Sorcery以弹珠碰撞生成卡牌资源",
+      "summary": "SuperBlast于十二月一日发行这款构筑肉鸽。玩家瞄准并发射弹珠，通过碰撞钉板获取法力，再消耗法力使用英雄卡牌。不同英雄具有独立卡牌与弹珠行为，局内可组合道具、特性及牌组升级，商店提供免费试玩。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4735720/Pegs_Sorcery/",
+      "date": "2026-12-02",
+      "type": "新品发行",
+      "tags": [
+        "弹珠",
+        "卡牌构筑",
+        "回合制"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "heroic-gambit-launch-20261201",
+      "title": "Heroic Gambit提供六种职业的动作肉鸽",
+      "summary": "Grinning Eagles于十二月一日发行该作，玩家选择六种职业之一进入随机生成的地下城，面对敌人、陷阱和谜题。不同职业具有不同成长选项，装备可在城镇强化，完成特定成就可获得跨局保留的角色升级。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4706050/Heroic_Gambit/",
+      "date": "2026-12-02",
+      "type": "新品发行",
+      "tags": [
+        "动作肉鸽",
+        "职业",
+        "装备成长"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "tileland-launch-20261130",
+      "title": "Tileland 将骰子分配与棋盘规则构筑结合",
+      "summary": "Redhard Games 于十一月三十日发行这款回合制肉鸽。每回合投出五枚骰子，玩家分配骰子用于环形棋盘移动或执行所在格的攻击、防御和治疗动作。格子随使用积累经验，可强化原功能或替换为另一种功能，十二场战斗后挑战首领。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4192180/Tileland/",
+      "date": "2026-12-01",
+      "type": "新品发行",
+      "tags": [
+        "骰子",
+        "回合制",
+        "规则构筑"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "radar-ios-6839053835",
+      "title": "Dice of the Abyss: Roguelite · 骰子牌型＋风险构筑",
+      "summary": "掷骰后保留部分结果，组合对子、顺子等牌型进行战斗，并在继续重掷和结算之间选择。特殊骰子与不同冒险规则改变决策条件，适合研究概率资源和规则构筑。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/be/app/dice-of-the-abyss-roguelite/id6839053835",
+      "date": "2026-12-01",
+      "type": "发行观察",
+      "tags": [
+        "海外新品雷达",
+        "肉鸽",
+        "骰子",
+        "轻战术",
+        "概率构筑"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-ios-6827618781",
+      "title": "Slab Lab: Card Grading Idle · 卡片鉴定＋放置经营",
+      "summary": "先手动为收藏卡评级，再雇员完成检查、评级和封装三道工序，逐步升级设备并扩大店面。评级结果在揭晓前保持隐藏，可研究延迟反馈与自动化生产线的结合。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/slab-lab-card-grading-idle/id6827618781",
+      "date": "2026-12-01",
+      "type": "发行观察",
+      "tags": [
+        "海外新品雷达",
+        "放置",
+        "模拟经营",
+        "收藏"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-gp-com-techtreegames-idleuniversedrill",
+      "title": "Idle Universe Drill · 星球破坏＋装备成长",
+      "summary": "飞船绕星球自动开火，逐格破坏地表获取矿石，矿石可出售、冶炼或制造装备。不同星球特性会改变破坏过程，适合研究可破坏地图如何连接放置收益和装备选择。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=fi&hl=en&id=com.TechTreeGames.IdleUniverseDrill",
+      "date": "2026-12-01",
+      "type": "区域测试",
+      "tags": [
+        "海外新品雷达",
+        "放置",
+        "轻量射击",
+        "物理",
+        "装备构筑"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-gp-com-outfit7-farmmerge",
+      "title": "Roll & Merge: Farm GO · 骰子走格＋农场合成",
+      "summary": "掷骰沿棋盘移动获得作物和金币，用于升级农场地块；另在合成棋盘培育作物、工具和动物并完成订单。可研究随机资源入口与确定性合成操作的分工。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.outfit7.farmmerge",
+      "date": "2026-12-01",
+      "type": "区域测试",
+      "tags": [
+        "海外新品雷达",
+        "骰子",
+        "合成",
+        "模拟经营"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "dream-merge-cards-store-update-20261130",
+      "title": "Dream Merge Cards 将卡片堆叠与订单合成结合",
+      "summary": "Hitapps Games 的安卓商店页面显示十一月三十日更新。玩家点按相同物品卡片合成高级物品，清理卡堆露出下层内容，在有限步数内完成订单。游戏设有体力、辅助道具、广告及内购，正式发行范围尚未确认。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.hitappsgames.dmc",
+      "date": "2026-12-01",
+      "type": "新品观察",
+      "tags": [
+        "合成",
+        "益智",
+        "海外新品雷达"
+      ],
+      "market": "casual_mobile",
+      "origin": "daily"
+    },
+    {
+      "id": "dicebound-launch-20261130",
+      "title": "Dicebound 用骰子积分与护符构筑驱动风险决策",
+      "summary": "SideStreet Studio 于十一月三十日发行单人骰子肉鸽。玩家在继续投掷争取更高积分和及时结算之间作选择，失利可能清空本回合积分。每桌结束后可在商店选择护符卡，形成倍率及其他效果联动，逐步应对更高的目标分数。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/5321090/Dicebound/",
+      "date": "2026-12-01",
+      "type": "新品发行",
+      "tags": [
+        "骰子",
+        "肉鸽",
+        "构筑"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "radar-ios-6478190898",
+      "title": "SupaMerge · 方块合成＋自动防御",
+      "summary": "合并方块生成更强英雄，英雄自动抵御波次敌军；玩家通过卡牌施放范围攻击或增益，并升级营地墙壁与炮塔。研究价值是合成输入、自动战斗和外围建设的连接。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/hk/app/supamerge/id6478190898?platform=ipad",
+      "date": "2026-11-30",
+      "type": "发行观察",
+      "tags": [
+        "海外新品雷达",
+        "合成",
+        "自动战斗",
+        "塔防",
+        "肉鸽"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "radar-gp-com-snapbreak-solcesto",
+      "title": "Sol Cesto · 概率选行＋规则构筑",
+      "summary": "每轮选择战斗棋盘四行之一，落点由该行四格随机决定，可能遭遇怪物、宝箱或陷阱。装备和特殊牙齿能修改概率与规则，核心研究价值是少量输入产生风险管理和构筑决策。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=com.snapbreak.solcesto",
+      "date": "2026-11-30",
+      "type": "抢先体验",
+      "tags": [
+        "海外新品雷达",
+        "轻战术",
+        "肉鸽",
+        "概率构筑",
+        "单指"
+      ],
+      "market": "casual_mobile",
+      "origin": "radar"
+    },
+    {
+      "id": "mirrorbane-early-access-20261126",
+      "title": "Mirrorbane 采用五人共享牌组的战术构筑",
+      "summary": "11月26日开启抢先体验的Mirrorbane将五名佣兵的职业牌和专属牌组合成同一套牌组。战斗中可针对个人、职业或全队使用卡牌，探索结束后回城招募、治疗及训练角色。开发商预计抢先体验持续约一年。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4679490/Mirrorbane/",
+      "date": "2026-11-29",
+      "type": "抢先体验",
+      "tags": [
+        "卡牌构筑",
+        "小队",
+        "回合制",
+        "城镇经营"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "field-day-global-launch-2026-11",
+      "title": "Field Day 全球上线并加入组队模式",
+      "summary": "Bit Odd的多人撤离动作游戏已结束部分地区先行发行，在安卓和苹果平台全球推出。玩家在怪物出没的城市争夺战利品，通过角色能力、装备及分支技能树形成不同战斗构筑，新版本还加入好友组队功能。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/new-game-digest-digimon-alysion-monster-hunter-rise-field-day-cruise-chefs-more/",
+      "date": "2026-11-29",
+      "type": "新品发行",
+      "tags": [
+        "撤离",
+        "动作",
+        "技能构筑"
+      ],
+      "market": "casual_mobile",
+      "origin": "daily"
+    },
+    {
+      "id": "everything-is-crab-mobile-launch-2026-11",
+      "title": "Everything is Crab 移植移动端",
+      "summary": "动物进化题材的肉鸽游戏已登陆安卓及苹果平台。玩家通过捕猎、觅食或躲避其他生物求生，并从超过160种进化及专精选项中构筑角色。移动版保留已有电脑端内容，提供触屏操作与免费体验。",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/new-release-roundup-monster-hunter-rise-netflix-digimon-alysion-field-day-and-more/",
+      "date": "2026-11-29",
+      "type": "跨平台发行",
+      "tags": [
+        "肉鸽",
+        "进化",
+        "构筑",
+        "移植"
+      ],
+      "market": "casual_mobile",
+      "origin": "daily"
+    },
+    {
+      "id": "attack-of-the-astrals-launch-20261126",
+      "title": "Attack of the Astrals 用移动直接触发攻击",
+      "summary": "这款回合制战术肉鸽于11月26日登陆Steam。角色移动时可与路径上的单位交换位置，到达目标格后自动发动范围攻击，每回合由三次移动组成，无需额外选择攻击菜单。商店提供试玩版及简体中文支持。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/3991790/Attack_of_the_Astrals/",
+      "date": "2026-11-29",
+      "type": "新品发行",
+      "tags": [
+        "战棋",
+        "肉鸽",
+        "极简交互"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "astral-throne-2-launch-20261126",
+      "title": "Astral Throne II 将传统战棋与局内构筑结合",
+      "summary": "Zero Sun Games于11月26日推出续作，玩家在随机生成的世界地图上推进，通过装备、职业和技能搭配组建队伍。战斗包含武器及魔法克制、永久死亡等机制，局外成长不提供可反复刷取的数值强化。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4084400/Astral_Throne_II_Age_of_the_Phoenix/",
+      "date": "2026-11-29",
+      "type": "新品发行",
+      "tags": [
+        "战棋",
+        "肉鸽",
+        "队伍构筑"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    }
+  ],
+  "questions": [
+    "直接同类里，哪些是长线运营，哪些是一次性内容型？",
+    "Roguelike 是默认答案，还是可替换的结构？",
+    "评价数高但当前在线低的样本，说明了什么？",
+    "价格带与评价数/当前在线之间有没有可观察的关系？",
+    "Co-op / PvP 样本很少时，这是空白还是伪需求？",
+    "新品（2026）与成熟作品相比，早期信号应该怎么看？"
+  ],
+  "gaps": [
+    "只有单日快照；趋势需要连续 2–4 周。",
+    "没有失败/停运样本时，结论会偏乐观。",
+    "Steam 标签不能完全代表核心玩法。",
+    "缺少愿望单、销量、留存、退款率。"
+  ]
+}
