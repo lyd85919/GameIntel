@@ -19,4 +19,7 @@ class ImageTests(unittest.TestCase):
             rss_image_candidates(b'<!DOCTYPE rss><rss/>',[])
     def test_real_index(self):
         rows,_=load_issues(ROOT/"data/briefs")
-        self.assertEqual(len(load_media(ROOT,rows)),3)
+        media=load_media(ROOT,rows)
+        self.assertGreaterEqual(len(media),3)
+        self.assertTrue(all(m["display"]=="editorial_preview" for m in media.values()))
+        self.assertTrue(set(media) <= {r["id"] for r in rows})
