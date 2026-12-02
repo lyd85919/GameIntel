@@ -17,7 +17,7 @@ from urllib.parse import urlsplit
 from urllib.request import Request, urlopen
 
 from gameintel.briefs import load_issues
-from gameintel.images import looks_image, play_app, steam_app, valid_url
+from gameintel.images import itch_target, looks_image, play_app, steam_app, steamdb_app, valid_url
 
 ROOT = Path(__file__).resolve().parents[1]
 STEAM_API = "https://store.steampowered.com/api/appdetails?appids={}&filters=basic&l=schinese"
@@ -26,6 +26,7 @@ USER_AGENT = "GameIntel/0.1 (public media sync)"
 RIGHTS = "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。"
 PLAY_SUFFIX = re.compile(r"\s*-\s*Apps on Google Play\s*$", re.I)
 PLAY_IMAGE = re.compile(r"https://(?:play-lh\.googleusercontent\.com|lh3\.googleusercontent\.com)/[^\"'\\\s]+")
+ITCH_IMAGE = re.compile(r"https://img\.itch\.zone/[^\"'\\\s]+")
 
 
 def provider_hosts(root=ROOT):
@@ -76,20 +77,30 @@ class PlayParser(HTMLParser):
             self.title += data
 
 
-def parse_play_html(raw):
+def parse_page_html(raw, suffix=None, image_pattern=None):
     text = raw.decode("utf-8", "replace") if isinstance(raw, bytes) else str(raw)
     parser = PlayParser()
     parser.feed(text)
     name = (parser.meta.get("og:title") or parser.title or "").strip()
-    name = PLAY_SUFFIX.sub("", name).strip()[:80]
+    if suffix:
+        name = suffix.sub("", name).strip()
+    name = name[:80]
     image = (parser.meta.get("og:image") or parser.meta.get("twitter:image") or "").strip()
-    if not image:
+    if not image and image_pattern:
         normalized = unescape(text).replace("\\u003d", "=").replace("\\/", "/")
-        match = PLAY_IMAGE.search(normalized)
+        match = image_pattern.search(normalized)
         image = match.group(0) if match else ""
     if not name or not image:
-        raise ValueError("Google Play details incomplete")
+        raise ValueError("store page details incomplete")
     return name, image
+
+
+def parse_play_html(raw):
+    return parse_page_html(raw, PLAY_SUFFIX, PLAY_IMAGE)
+
+
+def parse_itch_html(raw):
+    return parse_page_html(raw, None, ITCH_IMAGE)
 
 
 def fetch_steam(app_id, get=urlopen):
@@ -118,20 +129,30 @@ def fetch_play(package, get=urlopen):
     return parse_play_html(raw)
 
 
+def fetch_itch(url, get=urlopen):
+    req = Request(url, headers={"User-Agent": USER_AGENT})
+    with get(req, timeout=25) as response:
+        raw = response.read(2_000_000)
+    return parse_itch_html(raw)
+
+
 def source_target(url):
-    app = steam_app(url)
+    app = steam_app(url) or steamdb_app(url)
     if app:
         return "steam", app, f"https://store.steampowered.com/app/{app}/"
     package = play_app(url)
     if package:
         return "android", package, f"https://play.google.com/store/apps/details?id={package}"
+    key = itch_target(url)
+    if key:
+        return "itch", key, "https://" + key[len("itch:"):]
     return None
 
 
 def make_entry(row, provider, key, name, image, hosts, reviewed_on):
     if provider == "steam":
         source_url = f"https://store.steampowered.com/app/{key}/"
-        if steam_app(row.get("url", "")) != key:
+        if (steam_app(row.get("url", "")) or steamdb_app(row.get("url", ""))) != key:
             raise ValueError("brief URL does not match Steam app")
         if not valid_url(image, hosts["steam"]) or not looks_image(image):
             raise ValueError("image URL is not an allowed Steam asset")
@@ -147,6 +168,14 @@ def make_entry(row, provider, key, name, image, hosts, reviewed_on):
             raise ValueError("image URL is not an allowed Google Play asset")
         product_id = f"android:{key}"
         credit = f"Google Play 商店 · {name}"
+    elif provider == "itch":
+        source_url = "https://" + key[len("itch:"):]
+        if itch_target(row.get("url", "")) != key:
+            raise ValueError("brief URL does not match itch.io page")
+        if not valid_url(image, hosts["itch"]) or not looks_image(image):
+            raise ValueError("image URL is not an allowed itch.io asset")
+        product_id = key
+        credit = f"itch.io · {name}"
     else:
         raise ValueError("unknown media provider")
     return {
@@ -171,11 +200,16 @@ def sync_media(doc, rows, get=urlopen, today=None, hosts=None):
         target = source_target(row.get("url", ""))
         if not target or row["id"] in existing:
             continue
-        provider, key, _ = target
+        provider, key, source_url = target
         cache_key = provider + ":" + key
         try:
             if cache_key not in cache:
-                cache[cache_key] = fetch_steam(key, get=get) if provider == "steam" else fetch_play(key, get=get)
+                if provider == "steam":
+                    cache[cache_key] = fetch_steam(key, get=get)
+                elif provider == "itch":
+                    cache[cache_key] = fetch_itch(source_url, get=get)
+                else:
+                    cache[cache_key] = fetch_play(key, get=get)
             name, image = cache[cache_key]
             entry = make_entry(row, provider, key, name, image, hosts, reviewed_on)
         except Exception as exc:

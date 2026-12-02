@@ -2,11 +2,12 @@ import json
 import unittest
 from datetime import date
 
-from gameintel.media_sync import make_entry, parse_play_html, sync_media
+from gameintel.media_sync import make_entry, parse_itch_html, parse_play_html, sync_media
 
 HOSTS = {
     "steam": ["shared.akamai.steamstatic.com"],
     "google_play": ["play-lh.googleusercontent.com"],
+    "itch": ["img.itch.zone"],
 }
 APP = 4735720
 STEAM_IMAGE = f"https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/{APP}/x/header.jpg?t=1"
@@ -25,6 +26,18 @@ PLAY_HTML = (
     '<html><head><title>Jiglayer - Apps on Google Play</title>'
     '<meta property="og:title" content="Jiglayer - Apps on Google Play">'
     f'<meta property="og:image" content="{PLAY_IMAGE}">'
+    "</head></html>"
+).encode()
+ITCH_ROW = {
+    "id": "some-game-release-20261202",
+    "market": "steam",
+    "url": "https://studio.itch.io/some-game",
+}
+ITCH_IMAGE = "https://img.itch.zone/abc/cover.png"
+ITCH_HTML = (
+    '<html><head><title>Some Game by Studio</title>'
+    '<meta property="og:title" content="Some Game by Studio">'
+    f'<meta property="og:image" content="{ITCH_IMAGE}">'
     "</head></html>"
 ).encode()
 
@@ -47,12 +60,14 @@ def steam_payload(success=True, image=STEAM_IMAGE):
     return json.dumps({str(APP): {"success": success, "data": {"name": "Pegs & Sorcery", "header_image": image}}}).encode()
 
 
-def fake_get(steam_body=None, play_body=None, calls=None):
+def fake_get(steam_body=None, play_body=None, itch_body=None, calls=None):
     def get(req, timeout):
         if calls is not None:
             calls.append(req.full_url)
         if "play.google.com" in req.full_url:
             return Response(play_body if play_body is not None else PLAY_HTML)
+        if "itch.io" in req.full_url:
+            return Response(itch_body if itch_body is not None else ITCH_HTML)
         return Response(steam_body if steam_body is not None else steam_payload())
 
     return get
@@ -71,6 +86,23 @@ class MediaSyncTests(unittest.TestCase):
         self.assertEqual(play["credit"], "Google Play 商店 · Jiglayer")
         self.assertEqual(play["reviewed_on"], "2026-12-02")
         self.assertIn("play.google.com", play["source_url"])
+
+    def test_adds_steamdb_and_itch(self):
+        steamdb = {"id": "steamdb-app-20261202", "market": "steam", "url": f"https://steamdb.info/app/{APP}/"}
+        doc, added, errors = sync_media({"schema_version": 1, "items": []}, [steamdb, ITCH_ROW],
+                                        get=fake_get(), today=date(2026, 12, 2), hosts=HOSTS)
+        self.assertEqual(len(added), 2)
+        self.assertEqual(errors, [])
+        by_product = {entry["product_id"]: entry for entry in doc["items"]}
+        self.assertEqual(by_product[f"steam:{APP}"]["source_url"], f"https://store.steampowered.com/app/{APP}/")
+        itch = by_product["itch:studio.itch.io/some-game"]
+        self.assertEqual(itch["credit"], "itch.io · Some Game by Studio")
+        self.assertEqual(itch["image_url"], ITCH_IMAGE)
+
+    def test_parses_itch_metadata(self):
+        name, image = parse_itch_html(ITCH_HTML)
+        self.assertEqual(name, "Some Game by Studio")
+        self.assertEqual(image, ITCH_IMAGE)
 
     def test_second_run_is_idempotent(self):
         rows = [STEAM_ROW, PLAY_ROW]

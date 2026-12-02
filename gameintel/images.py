@@ -106,6 +106,31 @@ def play_app(url):
         return None
     return None
 
+def steamdb_app(url):
+    try:
+        u=urlsplit(url)
+        if u.scheme!="https" or u.hostname!="steamdb.info" or u.username or u.password or u.port not in (None,443):
+            return None
+        m=re.match(r"^/app/([1-9][0-9]*)(?:/|$)",u.path)
+        return m.group(1) if m else None
+    except ValueError:
+        return None
+
+def itch_target(url):
+    try:
+        u=urlsplit(url)
+        if u.scheme!="https" or u.username or u.password or u.port not in (None,443):
+            return None
+        host=(u.hostname or "").lower()
+        if not (host=="itch.io" or host.endswith(".itch.io")):
+            return None
+        path=u.path.strip("/")
+        if not path:
+            return None
+        return "itch:"+host+"/"+path
+    except ValueError:
+        return None
+
 def load_media(root, editorial):
     root=Path(root)
     path=root/"data/media/index.json"
@@ -131,7 +156,7 @@ def load_media(root, editorial):
         url=row["image_url"]
         if product.startswith("steam:"):
             app=product.split(":",1)[1]
-            if steam_app(brief["url"])!=app or steam_app(row["source_url"])!=app:
+            if (steam_app(brief["url"]) or steamdb_app(brief["url"]))!=app or steam_app(row["source_url"])!=app:
                 raise ValueError("image and product mismatch")
             if not valid_url(url,hosts["steam"]) or not looks_image(url) or "/apps/"+app+"/" not in urlsplit(url).path:
                 raise ValueError("invalid Steam artwork URL")
@@ -143,6 +168,11 @@ def load_media(root, editorial):
                 raise ValueError("invalid Google Play artwork URL")
             if not urlsplit(url).path.strip("/"):
                 raise ValueError("invalid Google Play artwork URL")
+        elif product.startswith("itch:"):
+            if itch_target(brief["url"])!=product or itch_target(row["source_url"])!=product:
+                raise ValueError("image and product mismatch")
+            if not valid_url(url,hosts["itch"]) or not looks_image(url):
+                raise ValueError("invalid itch.io artwork URL")
         else:
             raise ValueError("unknown media provider")
         if not row["credit"].strip() or not row["rights_note"].strip():

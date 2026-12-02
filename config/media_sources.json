@@ -23,11 +23,11 @@
     },
     {
       "id": "itch",
-      "mode": "rss_candidate",
+      "mode": "auto_editorial_preview",
       "hosts": [
         "img.itch.zone"
       ],
-      "public_display": "pending_review"
+      "public_display": "curated_only"
     },
     {
       "id": "pocketgamer",

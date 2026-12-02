@@ -3,7 +3,7 @@ import tempfile
 import unittest
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from gameintel.images import image_candidates, rss_image_candidates, valid_url, steam_app, play_app, load_media
+from gameintel.images import image_candidates, rss_image_candidates, valid_url, steam_app, steamdb_app, play_app, itch_target, load_media
 from gameintel.site_build import ROOT
 from gameintel.briefs import load_issues
 
@@ -49,3 +49,29 @@ class ImageTests(unittest.TestCase):
             result=load_media(root,rows)
             self.assertIn("x",result)
             self.assertEqual(result["x"]["image_url"],"https://play-lh.googleusercontent.com/abc=w240")
+
+    def test_steamdb_itch_targets_and_itch_media(self):
+        self.assertEqual(steamdb_app("https://steamdb.info/app/123/"),"123")
+        self.assertIsNone(steamdb_app("https://steamdb.info/upcoming/"))
+        self.assertEqual(itch_target("https://studio.itch.io/game"),"itch:studio.itch.io/game")
+        self.assertIsNone(itch_target("https://itch.io/"))
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            (root/"config").mkdir()
+            (root/"data/media").mkdir(parents=True)
+            cfg={"schema_version":1,"sources":[
+                {"id":"steam","hosts":["shared.akamai.steamstatic.com"]},
+                {"id":"google_play","hosts":["play-lh.googleusercontent.com"]},
+                {"id":"itch","hosts":["img.itch.zone"]}]}
+            media={"schema_version":1,"items":[{
+                "brief_id":"x","product_id":"itch:studio.itch.io/game",
+                "image_url":"https://img.itch.zone/abc.png",
+                "source_url":"https://studio.itch.io/game",
+                "credit":"itch.io · Game","display":"editorial_preview",
+                "rights_note":"仅编辑预览","reviewed_on":"2026-12-02"}]}
+            (root/"config/media_sources.json").write_text(json.dumps(cfg),encoding="utf-8")
+            (root/"data/media/index.json").write_text(json.dumps(media),encoding="utf-8")
+            rows=[{"id":"x","url":"https://studio.itch.io/game"}]
+            result=load_media(root,rows)
+            self.assertIn("x",result)
+            self.assertEqual(result["x"]["image_url"],"https://img.itch.zone/abc.png")

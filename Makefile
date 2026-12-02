@@ -13,7 +13,7 @@ help:
 	@echo "make serve    构建并在 http://localhost:$(PORT) 预览"
 	@echo "make check    compileall + 测试 + 构建（提交前跑这个）"
 	@echo "make collect  本地跑一次云端采集（会写入 data/history）"
-	@echo "make media    给 Steam / Google Play 新游补齐官方封面（写入 data/media/index.json）"
+	@echo "make media    给 Steam / Google Play / itch 新游补齐官方封面（写入 data/media/index.json）"
 	@echo "make clean    删除构建产物和 __pycache__"
 
 test:
