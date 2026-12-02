@@ -26,7 +26,8 @@ make research
 ## 本地分析包
 
 ```sh
-make export
+make export       # Steam 卡牌/构筑/策略
+make minigame     # 小程序三消/二合
 ```
 
-生成 `exports/steam-strategy.json`（机器可读）和 `exports/steam-strategy.md`。本地 `git pull` 后交给 OpenCode 分析，规则见 [docs/OPENCODE.md](docs/OPENCODE.md)。
+生成 `exports/steam-strategy.json` 和 `exports/minigame-match3.json`（以及同名 `.md`）。本地 `git pull` 后交给 OpenCode 分析，规则见 [docs/OPENCODE.md](docs/OPENCODE.md)。

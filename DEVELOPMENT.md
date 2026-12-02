@@ -20,7 +20,8 @@ make collect  # 本地跑一次采集，会写入 data/history
 make media    # 给 Steam / Google Play / itch 新游补齐官方封面，写入 data/media/index.json
 make candidates  # 收集 PocketGamer / MobileGamer 待审图片候选，写入 data/media/candidates.json
 make research    # 生成 Steam 卡牌/构筑/策略市场简报，写入 reports/
-make export      # 生成给 OpenCode 的分析包，写入 exports/
+make export      # 生成 Steam 研究包给 OpenCode，写入 exports/
+make minigame    # 生成小程序三消/二合研究包给 OpenCode，写入 exports/
 make clean    # 清理构建产物和 __pycache__
 ```
 
