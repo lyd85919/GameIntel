@@ -282,6 +282,60 @@
       "source_id": "itch",
       "canonical_url": "https://mali101.itch.io/coun-8",
       "collected_at": "2026-12-01T16:18:20Z"
+    },
+    {
+      "id": "54e0fd3a7684a7d102d0108e36710986711ce2f215f0a3e9de1ae1e5bd87f19e",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/unity-spark-the-firms-ai-game-making-tool-is-now-in-closed-beta/",
+      "collected_at": "2026-12-02T15:12:20Z"
+    },
+    {
+      "id": "6c43cfcd1f33138db9207333230b31d7b67103f43e1b3626ec8877d9ecd4ccba",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/",
+      "collected_at": "2026-12-02T15:12:20Z"
+    },
+    {
+      "id": "3d79b02874aa1c3b71c0c312394f20cf5c8d356f9a9a7e7dd54dc29ff5b83eb1",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/",
+      "collected_at": "2026-12-02T15:12:20Z"
+    },
+    {
+      "id": "feb1589ee62940efce2aacb827c455ccd0fd126de2f44fbcdd99b6999a8c8f05",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/",
+      "collected_at": "2026-12-02T15:12:21Z"
+    },
+    {
+      "id": "3854fc2de4963871337b7d6419eed661b0438738050c39a8cf34f753be49c119",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/there-is-money-for-games-just-not-necessarily-for-your-game/",
+      "collected_at": "2026-12-02T15:12:21Z"
+    },
+    {
+      "id": "4296d97988e04156f05b30e37328e1eb7090afeae4d5364f0b83aadf91bcf8cf",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/sciplay-names-matt-labbat-executive-vice-president-and-ceo/",
+      "collected_at": "2026-12-02T15:12:21Z"
+    },
+    {
+      "id": "720a0973470bfdf71e76b449c8e3c28607b603f81170f87e484cbaae2340319a",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/street-fighter-duel-to-end-service-in-march-2027/",
+      "collected_at": "2026-12-02T15:12:21Z"
+    },
+    {
+      "id": "45def2ea25378703dc62293c6a675aa0b4fad429a736ecdc23c571666a06c7e1",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/roblox-begins-public-beta-for-browser-based-game-access-on-chrome/",
+      "collected_at": "2026-12-02T15:12:21Z"
+    },
+    {
+      "id": "a6ab8235bb98b2e805f0539b774f6e4db741dd165fb2295fd3e02389219100c5",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/jagexrobloxsquare-enixstarbreezeunity-and-more-to-speak-at-pgc-london-2027/",
+      "collected_at": "2026-12-02T15:12:21Z"
     }
   ]
 }
