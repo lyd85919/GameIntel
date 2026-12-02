@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "brief_id": "playtika-d2c-q3-2026",
+      "source_id": "pocketgamer",
+      "source_url": "https://www.pocketgamer.biz/revealed-how-much-direct-to-consumer-revenue-games-publishers-really-made-in-q3-2026/",
+      "image_url": "https://media.pocketgamer.biz/images/142409/90373/direct-to-consumer-d2c-revenue-report-q3-2026_l660.jpg",
+      "credit": "PocketGamer.biz",
+      "status": "pending_review",
+      "captured_on": "2026-12-02"
+    },
+    {
+      "brief_id": "melon-sandbox-creator-payout-2026-11",
+      "source_id": "pocketgamer",
+      "source_url": "https://www.pocketgamer.biz/melon-sandbox-creator-payouts-rise-102-to-137m-in-2026/",
+      "image_url": "https://media.pocketgamer.biz/images/142414/90374/melonsandboxpoppyplaytime_l660.jpg",
+      "credit": "PocketGamer.biz",
+      "status": "pending_review",
+      "captured_on": "2026-12-02"
+    },
+    {
+      "brief_id": "field-day-global-launch-2026-11",
+      "source_id": "mobilegamer",
+      "source_url": "https://mobilegamer.biz/new-game-digest-digimon-alysion-monster-hunter-rise-field-day-cruise-chefs-more/",
+      "image_url": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/new-game-digest.png?fit=1200%2C553&ssl=1",
+      "credit": "Mobilegamer.biz · New game digest: Digimon Alysion, Monster Hunter Rise, Field Day, Cruise Chefs, ",
+      "status": "pending_review",
+      "captured_on": "2026-12-02"
+    },
+    {
+      "brief_id": "cruise-chefs-global-launch-2026-11",
+      "source_id": "mobilegamer",
+      "source_url": "https://mobilegamer.biz/new-game-digest-digimon-alysion-monster-hunter-rise-field-day-cruise-chefs-more/",
+      "image_url": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/new-game-digest.png?fit=1200%2C553&ssl=1",
+      "credit": "Mobilegamer.biz · New game digest: Digimon Alysion, Monster Hunter Rise, Field Day, Cruise Chefs, ",
+      "status": "pending_review",
+      "captured_on": "2026-12-02"
+    },
+    {
+      "brief_id": "everything-is-crab-mobile-launch-2026-11",
+      "source_id": "pocketgamer",
+      "source_url": "https://www.pocketgamer.biz/new-release-roundup-monster-hunter-rise-netflix-digimon-alysion-field-day-and-more/",
+      "image_url": "https://media.pocketgamer.biz/images/142406/90370/new-release-roundup-271126_l660.jpg",
+      "credit": "PocketGamer.biz",
+      "status": "pending_review",
+      "captured_on": "2026-12-02"
+    },
+    {
+      "brief_id": "helix-external-opening-20261201",
+      "source_id": "pocketgamer",
+      "source_url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
+      "image_url": "https://media.pocketgamer.biz/images/142460/90390/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo_l660.jpg",
+      "credit": "PocketGamer.biz",
+      "status": "pending_review",
+      "captured_on": "2026-12-02"
+    },
+    {
+      "brief_id": "hungry-exchange-launch-2026-12",
+      "source_id": "mobilegamer",
+      "source_url": "https://mobilegamer.biz/voodoo-and-hungry-studio-have-launched-their-own-ad-products/",
+      "image_url": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/helix-hungry-exchange.png?fit=1200%2C542&ssl=1",
+      "credit": "Mobilegamer.biz · Voodoo and Hungry Studio have launched their own ad products",
+      "status": "pending_review",
+      "captured_on": "2026-12-02"
+    }
+  ]
+}

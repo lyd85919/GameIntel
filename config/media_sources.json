@@ -39,9 +39,14 @@
     },
     {
       "id": "mobilegamer",
-      "mode": "disabled",
-      "hosts": [],
-      "public_display": "disabled"
+      "mode": "page_candidate",
+      "hosts": [
+        "i0.wp.com",
+        "i1.wp.com",
+        "i2.wp.com",
+        "mobilegamer.biz"
+      ],
+      "public_display": "pending_review"
     },
     {
       "id": "rps",
