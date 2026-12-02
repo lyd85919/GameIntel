@@ -56,10 +56,11 @@ function makeCard(x){
  const item=el("article",undefined,"card"+(read.has(x.id)?" is-read":"")+(state.opened.has(x.id)?" is-open":""));
  item.dataset.id=x.id;
  const body=el("div",undefined,"card-body"),main=el("div",undefined,"card-main"),top=el("div",undefined,"card-top");
- const kind=el("span",x.type,"cat-tag");kind.style.setProperty("--cat-color","var("+colors[category(x)]+")");
+ item.style.setProperty("--cat-color","var("+colors[category(x)]+")");
+ const kind=el("span",x.type,"cat-tag");
  const pub=x.published_at||null;
- const time=el("span",pub?pub.slice(5):"来源日期未知","card-time");time.title=pub||"未核实来源发布日期";
- top.append(kind,el("span",markets[x.market]||x.market,"tag-chip"),time);
+ top.append(kind,el("span",markets[x.market]||x.market,"tag-chip"));
+ if(pub){const time=el("span",pub.slice(5),"card-time");time.title=pub;top.append(time)}
  const title=el("h2",undefined,"card-title"),pid=state.data.product_links?.[x.id];if(pid)title.append(productLink(pid,x.title));else title.textContent=x.title;main.append(top,title);
  if(x.tags?.length){const tags=el("div",undefined,"tags-row");for(const t of x.tags)tags.append(el("span",t,"tag-chip"));main.append(tags)}
  const foot=el("div",undefined,"card-foot");foot.append(el("span",x.source,"card-source"),safeLink(x.url,"原文"));
@@ -161,6 +162,7 @@ function render(){
  const count=k==="products"?products.length:k==="radar"?all.filter(x=>inSection(x,"radar")).length:k==="saved"?all.filter(x=>saved.has(x.id)).length:editorial.filter(x=>matchesMarket(x)&&dateMatch(x)&&sourceMatch(x)&&queryMatch(x)&&inSection(x,k)).length;
  const b=button(name,"cat-chip"+((state.section===k||(detailView&&k==="products"))?" is-active":""),()=>changeSection(k));
  b.setAttribute("aria-pressed",String(state.section===k||(detailView&&k==="products")));b.append(el("span",String(count),"chip-n"));$("catbar").append(b)}
+ if(window.matchMedia("(max-width:1099px)").matches){const active=$("catbar").querySelector(".cat-chip.is-active");if(active)active.scrollIntoView({block:"nearest",inline:"nearest"})}
  $("markets").replaceChildren();for(const k of ["all","mini_game","casual_mobile","steam"]){
  const b=button(markets[k],"market-chip"+(state.market===k?" is-active":""),()=>{state.market=k;state.source="all";state.limit=40;render()});b.setAttribute("aria-pressed",String(state.market===k));$("markets").append(b)}
  const auxiliary=state.section==="snapshots"||state.section==="sources"||detailView;
@@ -188,10 +190,28 @@ function render(){
  const sourceList=el("div",undefined,"radar-source-list");for(const s of scope.discovery_sources||[]){const row=el("p");row.append(safeLink(s.url,s.name),el("span"," · "+s.purpose+" · "+(s.mode==="manual_only"?"人工入口":s.mode==="rss_editorial"?"已有RSS＋研究":"编辑研究")));sourceList.append(row)}
  d.append(sourceList,el("p","目标厂商："+(scope.publishers||[]).join("、")));$("coverage").append(d)
  }
- if(issue&&!radarView){const d=el("details",undefined,"coverage");d.append(el("summary","本期市场覆盖"));for(const k of state.market==="all"?["mini_game","casual_mobile","steam"]:[state.market])d.append(el("p",markets[k]+"："+(issue.coverage[k]||"无覆盖说明")));$("coverage").append(d)}
+ if(issue&&!radarView){
+  const keys=state.market==="all"?["mini_game","casual_mobile","steam"]:[state.market];
+  const covered=keys.filter(k=>issue.coverage?.[k]);
+  if(covered.length){
+   const strip=el("div",undefined,"coverage-strip");
+   strip.append(el("span","本期覆盖","coverage-label"));
+   for(const k of covered){const chip=el("span",markets[k],"coverage-chip");chip.title=issue.coverage[k];strip.append(chip)}
+   const d=el("details",undefined,"coverage-more");d.append(el("summary","覆盖说明"));
+   for(const k of covered)d.append(el("p",markets[k]+"："+issue.coverage[k]));
+   strip.append(d);$("coverage").append(strip)
+  }
+ }
  if(!rows.length)empty("当前筛选下没有已核实情报。可切换栏目或日期。");
  for(const x of rows.slice(0,state.limit))$("brief-list").append(makeCard(x));
  if(rows.length>state.limit)$("more-wrap").append(button("显示更多","more-btn",()=>{state.limit+=40;render()}));
+ if(rows.length<6&&state.section==="top"){
+  const grid=el("div",undefined,"explore-grid");
+  for(const [key,label,meta] of [["radar","海外新品雷达",all.filter(x=>inSection(x,"radar")).length+" 条观察"],["products","产品档案库",products.length+" 款档案"],["mechanic","机制研究",editorial.filter(x=>inSection(x,"mechanic")).length+" 条机制"]]){
+   const card=button("","explore-card",()=>changeSection(key));card.append(el("span",label,"explore-title"),el("span",meta,"explore-meta"),el("span","去看看 →","explore-cta"));grid.append(card)
+  }
+  $("more-wrap").append(grid)
+ }
  }
  $("footer-status").textContent="简讯 "+editorial.length+" 条 · 产品 "+products.length+" 款 · 收藏 "+saved.size+" · "+(storageUnavailable?"存储不可用，仅本次会话":"收藏仅本浏览器");
 }

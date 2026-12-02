@@ -100,3 +100,17 @@ python3 -m http.server -d .local/site 8000
 - 不新增假数据、假封面、假统计；
 - `make check` 通过；
 - 未处理字段继续显示“未知/待核实”，不隐藏成 0。
+
+## 实施记录
+
+- 2026-12-02：P1-1 ~ P1-5 已实现。
+  - 侧边栏分组标签改为小号、加字距、带分隔线；
+  - 无 `published_at` 的卡片不再显示“来源日期未知”；
+  - 新增“本期覆盖”条，以及条目较少时的“继续看看”入口；
+  - 移动端栏目栏增加渐隐遮罩、scroll-snap，并自动滚入当前栏目；
+  - 卡片左侧边框使用分类色。
+- 验证：`make check`、`node --check site/app.js`、Chromium 1366×768 / 390×844 截图。
+- 截图：
+  - `docs/screenshots/ui-p1-2026-12-02-1366.png`
+  - `docs/screenshots/ui-p1-2026-12-02-390.png`
+
