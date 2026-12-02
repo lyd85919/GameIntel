@@ -17,6 +17,7 @@ make build    # 生成静态站到 .local/site
 make serve    # 构建并预览 http://localhost:8000
 make check    # compileall + 测试 + 构建（提交前必跑）
 make collect  # 本地跑一次采集，会写入 data/history
+make media    # 给 Steam 新游补齐官方封面，写入 data/media/index.json
 make clean    # 清理构建产物和 __pycache__
 ```
 
@@ -70,4 +71,4 @@ git push -u origin feat/xxx       # 或确认后直推 main
 
 1. 推送到 `main`；
 2. `pages.yml` 用 `python -m gameintel.site_build --output _site` 构建并部署到 GitHub Pages；
-3. `collect.yml` 在定时/手动触发时采集，成功才提交 `data/history`，失败会显式报错。
+3. `collect.yml` 在定时/手动触发时采集，成功才提交 `data/history`；随后 `python -m gameintel.media_sync` 给 Steam 新游补官方封面并提交 `data/media/index.json`。两步失败都不会阻断另一条。
