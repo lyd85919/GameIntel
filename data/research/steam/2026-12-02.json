@@ -1,0 +1,730 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-02T12:37:34+00:00",
+  "games": [
+    {
+      "app_id": 601840,
+      "name": "Griftlands",
+      "type": "game",
+      "release_date": "Jun 1, 2021",
+      "coming_soon": false,
+      "price": "$19.99",
+      "developers": [
+        "Klei Entertainment"
+      ],
+      "publishers": [
+        "Klei Entertainment"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "Griftlands is a deck-building roguelite where you negotiate, fight, steal or otherwise persuade others to get your way. Every decision is important, be it the jobs you take, the friends you make, or the cards you collect.",
+      "store_url": "https://store.steampowered.com/app/601840/",
+      "ccu": 23,
+      "tags": [
+        "Card Battler",
+        "Roguelite",
+        "Deckbuilding",
+        "Choices Matter",
+        "RPG"
+      ],
+      "review_score": "Mostly Positive",
+      "positive_pct": 93,
+      "total_reviews": 5304,
+      "recent_positive_pct": 72,
+      "recent_reviews": 11
+    },
+    {
+      "app_id": 646570,
+      "name": "Slay the Spire",
+      "type": "game",
+      "release_date": "Jan 23, 2019",
+      "coming_soon": false,
+      "price": "$24.99",
+      "developers": [
+        "Mega Crit"
+      ],
+      "publishers": [
+        "Mega Crit"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "We fused card games and roguelikes together to make the best single player deckbuilder we could. Craft a unique deck, encounter bizarre creatures, discover relics of immense power, and Slay the Spire!",
+      "store_url": "https://store.steampowered.com/app/646570/",
+      "ccu": 6829,
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Card Game",
+        "Card Battler",
+        "Roguelike",
+        "Deckbuilding"
+      ],
+      "review_score": "Overwhelmingly Positive",
+      "positive_pct": 97,
+      "total_reviews": 77689,
+      "recent_positive_pct": 95,
+      "recent_reviews": 911
+    },
+    {
+      "app_id": 861540,
+      "name": "Dicey Dungeons",
+      "type": "game",
+      "release_date": "Aug 13, 2019",
+      "coming_soon": false,
+      "price": "$14.99",
+      "developers": [
+        "Terry Cavanagh"
+      ],
+      "publishers": [
+        "Terry Cavanagh"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "Become a giant walking dice, explore dungeons and defy Lady Luck in this dice powered roguelike! Now featuring &quot;Reunion&quot;, a free DLC with six brand-new episodes!",
+      "store_url": "https://store.steampowered.com/app/861540/",
+      "ccu": 39,
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Card Battler",
+        "Deckbuilding",
+        "Roguelite",
+        "Roguelike"
+      ],
+      "review_score": "Very Positive",
+      "positive_pct": 89,
+      "total_reviews": 6331,
+      "recent_positive_pct": 86,
+      "recent_reviews": 30
+    },
+    {
+      "app_id": 998740,
+      "name": "Ring of Pain",
+      "type": "game",
+      "release_date": "Oct 15, 2020",
+      "coming_soon": false,
+      "price": "$19.99",
+      "developers": [
+        "Simon Boxer",
+        "Twice Different"
+      ],
+      "publishers": [
+        "Balor Games"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "short_description": "Enter the Ring of Pain, a roguelike card crawler where encounters come to you. Each step around the ring a dire decision. Go for the loot or backstab a creeping horror? Meet strange friends bearing gifts and treasure. Choose your gear wisely to survive and discover the secrets of the Ring of Pain.",
+      "store_url": "https://store.steampowered.com/app/998740/",
+      "ccu": 20,
+      "tags": [
+        "Dungeon Crawler",
+        "Card Game",
+        "Roguelite",
+        "Turn-Based",
+        "Roguelike"
+      ],
+      "review_score": "Very Positive",
+      "positive_pct": 92,
+      "total_reviews": 1510,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 1092790,
+      "name": "Inscryption",
+      "type": "game",
+      "release_date": "Oct 19, 2021",
+      "coming_soon": false,
+      "price": "$19.99",
+      "developers": [
+        "Daniel Mullins Games"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "genres": [
+        "Adventure",
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "Inscryption is an inky black card-based odyssey that blends the deckbuilding roguelike, escape-room style puzzles, and psychological horror into a blood-laced smoothie. Darker still are the secrets inscrybed upon the cards...",
+      "store_url": "https://store.steampowered.com/app/1092790/",
+      "ccu": 928,
+      "tags": [
+        "Card Battler",
+        "Card Game",
+        "Story Rich",
+        "Deckbuilding",
+        "Horror"
+      ],
+      "review_score": "Overwhelmingly Positive",
+      "positive_pct": 96,
+      "total_reviews": 77394,
+      "recent_positive_pct": 95,
+      "recent_reviews": 906
+    },
+    {
+      "app_id": 1102190,
+      "name": "Monster Train",
+      "type": "game",
+      "release_date": "May 21, 2020",
+      "coming_soon": false,
+      "price": "$24.99",
+      "developers": [
+        "Shiny Shoe"
+      ],
+      "publishers": [
+        "Good Shepherd Entertainment"
+      ],
+      "genres": [
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "short_description": "Monster Train is a strategic roguelike deck building game with a twist. Set on a train to hell, you’ll use tactical decision making to defend multiple vertical battlegrounds. With real time competitive multiplayer and endless replayability, Monster Train is always on time.",
+      "store_url": "https://store.steampowered.com/app/1102190/",
+      "ccu": 105,
+      "tags": [
+        "Card Battler",
+        "Roguelite",
+        "Card Game",
+        "Deckbuilding",
+        "Turn-Based Tactics"
+      ],
+      "review_score": "Very Positive",
+      "positive_pct": 96,
+      "total_reviews": 12286,
+      "recent_positive_pct": 100,
+      "recent_reviews": 28
+    },
+    {
+      "app_id": 1404850,
+      "name": "Luck be a Landlord",
+      "type": "game",
+      "release_date": "Jan 6, 2023",
+      "coming_soon": false,
+      "price": "$7.39",
+      "developers": [
+        "TrampolineTales"
+      ],
+      "publishers": [
+        "TrampolineTales"
+      ],
+      "genres": [
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "Luck be a Landlord is a roguelike deckbuilder about using a slot machine to earn rent money and defeat capitalism. This game does not contain any real-world currency gambling or microtransactions.",
+      "store_url": "https://store.steampowered.com/app/1404850/",
+      "ccu": 100,
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Deckbuilding",
+        "Roguelite",
+        "Strategy",
+        "Procedural Generation"
+      ],
+      "review_score": "Very Positive",
+      "positive_pct": 94,
+      "total_reviews": 5363,
+      "recent_positive_pct": 85,
+      "recent_reviews": 28
+    },
+    {
+      "app_id": 1811990,
+      "name": "Wildfrost",
+      "type": "game",
+      "release_date": "Apr 12, 2023",
+      "coming_soon": false,
+      "price": "$19.99",
+      "developers": [
+        "Deadpan Games",
+        "Gaziter"
+      ],
+      "publishers": [
+        "Chucklefish"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "short_description": "Take on the elements in Wildfrost, a tactical roguelike deckbuilder! Journey across a frozen tundra, collecting cards strong enough to banish the eternal winter…",
+      "store_url": "https://store.steampowered.com/app/1811990/",
+      "ccu": 49,
+      "tags": [
+        "Card Battler",
+        "Roguelike Deckbuilder",
+        "Difficult",
+        "Card Game",
+        "Turn-Based Tactics"
+      ],
+      "review_score": "Very Positive",
+      "positive_pct": 91,
+      "total_reviews": 5380,
+      "recent_positive_pct": 100,
+      "recent_reviews": 28
+    },
+    {
+      "app_id": 1970580,
+      "name": "Backpack Hero",
+      "type": "game",
+      "release_date": "Nov 14, 2023",
+      "coming_soon": false,
+      "price": "$9.99",
+      "developers": [
+        "Jaspel"
+      ],
+      "publishers": [
+        "Pretty Soon",
+        "IndieArk",
+        "Pretty Soon"
+      ],
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "The inventory management roguelike! Collect rare items, organize your backpack, and vanquish your foes!",
+      "store_url": "https://store.steampowered.com/app/1970580/",
+      "ccu": 110,
+      "tags": [
+        "Replay Value",
+        "Inventory Management",
+        "Turn-Based",
+        "Roguelike Deckbuilder",
+        "Deckbuilding"
+      ],
+      "review_score": "Mixed",
+      "positive_pct": 87,
+      "total_reviews": 4134,
+      "recent_positive_pct": 66,
+      "recent_reviews": 18
+    },
+    {
+      "app_id": 2379780,
+      "name": "Balatro",
+      "type": "game",
+      "release_date": "Feb 20, 2024",
+      "coming_soon": false,
+      "price": "$14.99",
+      "developers": [
+        "LocalThunk"
+      ],
+      "publishers": [
+        "Playstack"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "short_description": "The poker roguelike. Balatro is a hypnotically satisfying deckbuilder where you play illegal poker hands, discover game-changing jokers, and trigger adrenaline-pumping, outrageous combos.",
+      "store_url": "https://store.steampowered.com/app/2379780/",
+      "ccu": 5965,
+      "tags": [
+        "Card Game",
+        "Roguelike",
+        "Roguelike Deckbuilder",
+        "Deckbuilding",
+        "Singleplayer"
+      ],
+      "review_score": "Overwhelmingly Positive",
+      "positive_pct": 98,
+      "total_reviews": 106221,
+      "recent_positive_pct": 96,
+      "recent_reviews": 1341
+    },
+    {
+      "app_id": 3991790,
+      "name": "Attack of the Astrals",
+      "type": "game",
+      "release_date": "Nov 26, 2026",
+      "coming_soon": false,
+      "price": "$9.59",
+      "developers": [
+        "Hewer's Workshop"
+      ],
+      "publishers": [
+        "Goblinz Publishing",
+        "Gamirror Games"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "Heroes and villains fight the cosmos in this tactical roguelike! Every move unleashes an attack in quick battles that reward creative strategies. Combine necromancy, explosives, mimicry and more to thwart the evolving Astral threat!",
+      "store_url": "https://store.steampowered.com/app/3991790/",
+      "ccu": 105,
+      "tags": [
+        "Strategy",
+        "Turn-Based Tactics",
+        "Turn-Based Combat",
+        "Turn-Based Strategy",
+        "Roguelike"
+      ],
+      "review_score": "Very Positive",
+      "positive_pct": 96,
+      "total_reviews": 95,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 4084400,
+      "name": "Astral Throne II: Age of the Phoenix",
+      "type": "game",
+      "release_date": "Nov 26, 2026",
+      "coming_soon": false,
+      "price": "$17.99",
+      "developers": [
+        "Zero Sun Games"
+      ],
+      "publishers": [
+        "Zero Sun Games"
+      ],
+      "genres": [
+        "RPG",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "short_description": "How many times are you willing to die for revenge? Rise from the ashes to uncover a divine conspiracy in this Roguelite Strategy RPG inspired by the classics. Lead an ever-growing team on a continent-spanning quest, fight tactical turn-based battles, and synergize your skills for decisive victory.",
+      "store_url": "https://store.steampowered.com/app/4084400/",
+      "ccu": 13,
+      "tags": [
+        "Tactical RPG",
+        "Turn-Based Tactics",
+        "Roguelite",
+        "Party-Based RPG",
+        "RPG"
+      ],
+      "review_score": "Positive",
+      "positive_pct": 80,
+      "total_reviews": 35,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 4192180,
+      "name": "Tileland",
+      "type": "game",
+      "release_date": "Nov 30, 2026",
+      "coming_soon": false,
+      "price": "$3.59",
+      "developers": [
+        "Redhard Games"
+      ],
+      "publishers": [
+        "Redhard Games"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "short_description": "Tileland is a turn-based roguelike played with dice. Each turn you roll 5 dice to move between the tiles on the ring, then attack, defend or heal with the action of the tile you stand on. Upgrade your tiles, collect runes and potions, choose your path on the map and beat the boss after 12 battles.",
+      "store_url": "https://store.steampowered.com/app/4192180/",
+      "ccu": 0,
+      "tags": [
+        "Action",
+        "Adventure",
+        "Strategy",
+        "Card Game",
+        "Turn-Based Strategy",
+        "Action RPG",
+        "Turn-Based Tactics",
+        "Turn-Based Combat",
+        "Strategy RPG",
+        "Dungeon Crawler",
+        "Card Battler",
+        "Choose Your Own Adventure"
+      ],
+      "review_score": null,
+      "positive_pct": null,
+      "total_reviews": null,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 4679490,
+      "name": "Mirrorbane",
+      "type": "game",
+      "release_date": "Nov 26, 2026",
+      "coming_soon": false,
+      "price": "$16.99",
+      "developers": [
+        "Dekovir Ltd"
+      ],
+      "publishers": [
+        "Dekovir Ltd"
+      ],
+      "genres": [
+        "Indie",
+        "RPG",
+        "Strategy",
+        "Early Access"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "short_description": "A tactical roguelike deckbuilder set in a dark fantasy world with atmospheric pixel art. Recruit unique heroes, combine their cards into a single deck, and develop your team in town between expeditions.",
+      "store_url": "https://store.steampowered.com/app/4679490/",
+      "ccu": 40,
+      "tags": [
+        "Early Access",
+        "Party-Based RPG",
+        "Roguelike Deckbuilder",
+        "Card Battler",
+        "Roguelite",
+        "Deckbuilding",
+        "RPG",
+        "Turn-Based Combat",
+        "Strategy",
+        "Dark Fantasy",
+        "Card Game",
+        "Roguelike"
+      ],
+      "review_score": "Positive",
+      "positive_pct": 93,
+      "total_reviews": 32,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 4706050,
+      "name": "Heroic Gambit",
+      "type": "game",
+      "release_date": "Dec 1, 2026",
+      "coming_soon": false,
+      "price": "$8.49",
+      "developers": [
+        "Grinning Eagles"
+      ],
+      "publishers": [
+        "Grinning Eagles"
+      ],
+      "genres": [
+        "Action",
+        "Indie",
+        "RPG"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "short_description": "Heroic Gambit is an action roguelite set in the fantastic world of Nemia. Navigate the randomly generated dungeons, through progressively more challenging foes, traps and riddles of the Founders. Good reflexes and solid strategy are required to reach your ultimate goal.",
+      "store_url": "https://store.steampowered.com/app/4706050/",
+      "ccu": 0,
+      "tags": [
+        "Roguelite",
+        "Action RPG",
+        "Platformer",
+        "Procedural Generation",
+        "Philosophical",
+        "Action Roguelike",
+        "2D",
+        "Fantasy",
+        "Medieval",
+        "Class-Based",
+        "Magic",
+        "Character Customization"
+      ],
+      "review_score": null,
+      "positive_pct": null,
+      "total_reviews": null,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 4735720,
+      "name": "Pegs & Sorcery",
+      "type": "game",
+      "release_date": "Dec 1, 2026",
+      "coming_soon": false,
+      "price": "$9.59",
+      "developers": [
+        "SuperBlast"
+      ],
+      "publishers": [
+        "SuperBlast"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "RPG"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "short_description": "Aim your orbs. Power your party. Build your deck. In this pachinko roguelike deckbuilder, bounce through pegs to earn mana, then unleash cards in turn-based battles. Combine heroes, cards, and upgrades as you choose your path through each run.",
+      "store_url": "https://store.steampowered.com/app/4735720/",
+      "ccu": 0,
+      "tags": [
+        "Deckbuilding",
+        "Roguelite",
+        "Roguelike",
+        "Pinball",
+        "Turn-Based Combat",
+        "Roguelike Deckbuilder",
+        "Dungeon Crawler",
+        "Casual",
+        "Adventure",
+        "PvE",
+        "Fantasy",
+        "Action Roguelike"
+      ],
+      "review_score": null,
+      "positive_pct": null,
+      "total_reviews": null,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 5321090,
+      "name": "Dicebound",
+      "type": "game",
+      "release_date": "Nov 30, 2026",
+      "coming_soon": false,
+      "price": "$4.79",
+      "developers": [
+        "SideStreet Studio"
+      ],
+      "publishers": [
+        "SideStreet Studio"
+      ],
+      "genres": [
+        "Indie"
+      ],
+      "platforms": [
+        "Windows"
+      ],
+      "short_description": "Dicebound is a single-player dice roguelike about pushing your luck. Roll, score, and bank points before a Farkle wipes the turn. Build powerful Charm synergies, survive escalating Blinds, and chase bigger scores with every throw.",
+      "store_url": "https://store.steampowered.com/app/5321090/",
+      "ccu": 0,
+      "tags": [
+        "Strategy",
+        "Roguelike",
+        "Roguelike Deckbuilder",
+        "Pixel Graphics",
+        "Retro",
+        "Deckbuilding",
+        "Singleplayer",
+        "Indie",
+        "Dice"
+      ],
+      "review_score": null,
+      "positive_pct": null,
+      "total_reviews": null,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    },
+    {
+      "app_id": 5356700,
+      "name": "unchess",
+      "type": "game",
+      "release_date": "Dec 1, 2026",
+      "coming_soon": false,
+      "price": "$4.99",
+      "developers": [
+        "Trash Games"
+      ],
+      "publishers": [
+        "Trash Games"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Strategy"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "short_description": "Chess, unchained. Play real chess, then break it: power-ups, four-player free-for-alls, a 3D cube board and Chess Royale – a battle royale where kings parachute in. Built for streamers: your Twitch chat can vote, freeze and meddle live.",
+      "store_url": "https://store.steampowered.com/app/5356700/",
+      "ccu": 0,
+      "tags": [
+        "Casual",
+        "Strategy",
+        "Board Game",
+        "Turn-Based Strategy",
+        "Turn-Based Tactics",
+        "3D",
+        "Chess",
+        "Colorful",
+        "Stylized",
+        "Top-Down",
+        "Family Friendly",
+        "Comedy"
+      ],
+      "review_score": null,
+      "positive_pct": null,
+      "total_reviews": null,
+      "recent_positive_pct": null,
+      "recent_reviews": null
+    }
+  ],
+  "errors": []
+}

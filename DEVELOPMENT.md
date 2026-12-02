@@ -19,6 +19,7 @@ make check    # compileall + 测试 + 构建（提交前必跑）
 make collect  # 本地跑一次采集，会写入 data/history
 make media    # 给 Steam / Google Play / itch 新游补齐官方封面，写入 data/media/index.json
 make candidates  # 收集 PocketGamer / MobileGamer 待审图片候选，写入 data/media/candidates.json
+make research    # 生成 Steam 卡牌/构筑/策略市场简报，写入 reports/
 make clean    # 清理构建产物和 __pycache__
 ```
 

@@ -5,7 +5,7 @@ PYTHON ?= python3
 PORT ?= 8000
 SITE_DIR := .local/site
 
-.PHONY: help test build serve check clean collect media candidates
+.PHONY: help test build serve check clean collect media candidates research
 
 help:
 	@echo "make test       运行全部单元测试"
@@ -15,6 +15,7 @@ help:
 	@echo "make collect    本地跑一次云端采集（会写入 data/history）"
 	@echo "make media      给 Steam / Google Play / itch 新游补齐官方封面（写入 data/media/index.json）"
 	@echo "make candidates 收集 PocketGamer / MobileGamer 待审图片候选（写入 data/media/candidates.json）"
+	@echo "make research   生成 Steam 卡牌/构筑/策略市场简报（写入 reports/）"
 	@echo "make clean      删除构建产物和 __pycache__"
 
 test:
@@ -40,6 +41,9 @@ media:
 
 candidates:
 	$(PYTHON) -m gameintel.media_candidates
+
+research:
+	$(PYTHON) -m gameintel.research --track steam-strategy
 
 clean:
 	rm -rf $(SITE_DIR)

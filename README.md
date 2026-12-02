@@ -14,3 +14,11 @@ Python 3.11+，仅标准库。无 AI/API 密钥依赖。首版开放三个公开
 [云端工作流说明](docs/G0.md#G02-云端执行)
 
 网页 MVP 位于 `site/`，构建命令 `python -m gameintel.site_build --output .local/site`。GitHub Pages 选择 GitHub Actions 发布方式。
+
+## 研究简报
+
+```sh
+make research
+```
+
+生成 `reports/steam-strategy-YYYY-MM-DD.md`：Steam 卡牌/构筑/策略样本、公开评价与当前在线、样本内观察和数据缺口。单日快照不是趋势；至少连续 2–4 周才有意义。
