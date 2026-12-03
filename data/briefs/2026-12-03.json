@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-12-03",
+  "coverage": {
+    "mini_game": "核实十二月二日抖音热门日榜的两项产品变化；微信当日固定日期页面访问失败，国内媒体检索未获得可核实的新政策。",
+    "casual_mobile": "核实十二月二日海外媒体的益智品类、休闲产品及独立移植收入分析；检查软启动目录和既有雷达，未收录缺乏独立新事件证据的测试产品。",
+    "steam": "核实十二月二日Steam发行列表及两款独立产品商店正文，覆盖横版战术和桌面放置。"
+  },
+  "items": [
+    {
+      "id": "douyin-xiufanyiqie-ranking-20261202",
+      "market": "mini_game",
+      "type": "榜单观察",
+      "title": "《秀翻一切》抖音热门榜上升106位",
+      "summary": "十二月二日抖音热门日榜中，成都鱼游濠上科技有限公司的《秀翻一切》升至第十三名，并位列该榜解谜分类首位。单日热度变化不能用于推断实际收入。",
+      "source": "游戏研究所Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-12-02&period=day&platform=dy_minigame&rank_type=popularity",
+      "published_at": null,
+      "tags": [
+        "抖音小游戏",
+        "解谜"
+      ]
+    },
+    {
+      "id": "douyin-last-warrior-first-ranking-20261202",
+      "market": "mini_game",
+      "type": "榜单观察",
+      "title": "《最后一个勇士》首次进入该站抖音热门榜",
+      "summary": "十二月二日抖音热门日榜显示，邯郸太空船信息科技有限公司的《最后一个勇士》位列第十四名，归入休闲品类。首次入榜指该站历史记录，并不等于游戏首次发行。",
+      "source": "游戏研究所Pro",
+      "url": "https://ai.xianjianwendao.com/kb/rank?date=2026-12-02&period=day&platform=dy_minigame&rank_type=popularity",
+      "published_at": null,
+      "tags": [
+        "抖音小游戏",
+        "休闲"
+      ]
+    },
+    {
+      "id": "room-sort-download-trend-20261129",
+      "market": "casual_mobile",
+      "type": "市场数据",
+      "title": "房间整理类益智游戏出现下载增长信号",
+      "summary": "十二月二日Mobilegamer援引AppMagic估算，Tidy Room在十一月二十三至二十九日获得约180万次安装。另一款结合分类和三维配对的Amochiroom Puzzle此前一周获得约190万次安装。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/",
+      "published_at": "2026-12-02",
+      "tags": [
+        "收纳整理",
+        "益智"
+      ]
+    },
+    {
+      "id": "sled-surfers-downloads-20261129",
+      "market": "casual_mobile",
+      "type": "市场数据",
+      "title": "Sled Surfers累计安装估算达4800万",
+      "summary": "据十二月二日报道，AppMagic估算CrazyLabs旗下该产品在十一月二十三至二十九日获得约340万次安装，累计安装约4800万次，累计内购收入估算为960万美元，不代表包含广告的总收入。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/",
+      "published_at": "2026-12-02",
+      "tags": [
+        "休闲手游",
+        "IAP"
+      ]
+    },
+    {
+      "id": "indie-mobile-port-revenue-analysis-20261202",
+      "market": "casual_mobile",
+      "type": "市场数据",
+      "title": "独立构筑游戏移动移植收入获得新估算",
+      "summary": "十二月二日Mobilegamer依据AppMagic数据分析独立游戏移动版表现，其中Balatro累计商店收入估算为2220万美元，Slay the Spire为1250万美元。统计不包含订阅服务等渠道收入。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/",
+      "published_at": "2026-12-02",
+      "tags": [
+        "构筑",
+        "移植",
+        "商店收入"
+      ]
+    },
+    {
+      "id": "candy-crush-saga-iap-milestone-20261202",
+      "market": "casual_mobile",
+      "type": "商业化数据",
+      "title": "糖果传奇累计商店内购消费突破150亿美元",
+      "summary": "十二月二日Sensor Tower经媒体披露，糖果传奇自移动商店发行以来累计内购消费超过150亿美元，历时十四年有余。该估算仅涵盖苹果与谷歌商店消费者支出，不包含系列其他作品或其他平台。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/candy-crush-saga-has-passed-15bn-in-lifetime-iap-revenue-says-sensor-tower/",
+      "published_at": "2026-12-02",
+      "tags": [
+        "三消",
+        "IAP"
+      ]
+    },
+    {
+      "id": "micro-generals-launch-20261202",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Micro Generals采用单线推进的横版即时战术",
+      "summary": "十二月二日发行的这款单人游戏将战场压缩至一条横向战线，玩家购买部队、争夺补给点并建设防御设施。六个阵营拥有各自的单位与升级树，战役胜利可获得用于解锁强化的经验。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/5262660/Micro_Generals/",
+      "published_at": null,
+      "tags": [
+        "轻战术",
+        "横版",
+        "即时战略"
+      ]
+    },
+    {
+      "id": "bloomies-launch-20261202",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Bloomies将桌面宠物与自动战斗成长结合",
+      "summary": "十二月二日Silvanuz发行该桌面放置游戏。玩家种植种子收获宠物蛋，可收集超过七十种宠物，通过自动战斗获取经验和金币，击败首领解锁新种子，并逐步学习自动收蛋与孵化技能。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4075630/Bloomies/",
+      "published_at": null,
+      "tags": [
+        "放置",
+        "自动战斗",
+        "收集"
+      ]
+    }
+  ]
+}
