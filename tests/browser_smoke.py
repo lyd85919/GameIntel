@@ -29,7 +29,7 @@ def main():
                 page.on("pageerror",lambda exc: errors.append(str(exc)))
                 page.goto(url,wait_until="networkidle")
                 expect(page.locator("#status")).to_contain_text("G2.1")
-                expect(page.locator(".cat-chip")).to_have_count(8)
+                expect(page.locator(".cat-chip")).to_have_count(9)
                 page.get_by_role("button",name="海外新品雷达",exact=False).click()
                 expect(page.locator("#heading")).to_contain_text("海外新品雷达")
                 expect(page.locator("#brief-list .card").first).to_be_visible()
@@ -110,6 +110,12 @@ def main():
                     assert "休闲手游" in text
                 page.locator("#sources-view").click()
                 expect(page.locator("#heading")).to_contain_text("数据来源")
+                page.get_by_role("button",name="品类榜",exact=False).click()
+                expect(page.locator("#heading")).to_contain_text("品类榜")
+                expect(page.locator(".research-table").first).to_be_visible()
+                expect(page.locator("#brief-list")).to_contain_text("Merge Maestro")
+                expect(page.locator("#coverage")).to_contain_text("没有金额")
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), "Research horizontal overflow"
                 page.locator("#market-view").click()
                 expect(page.locator("#heading")).to_contain_text("历史市场行情")
                 assert not errors, errors
