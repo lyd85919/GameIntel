@@ -110,6 +110,26 @@
       "display": "editorial_preview",
       "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
       "reviewed_on": "2026-12-02"
+    },
+    {
+      "brief_id": "micro-generals-launch-20261202",
+      "product_id": "steam:5262660",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5262660/907e2339bf11d7c90cb4674dc86aeb6867dd4c01/header.jpg?t=1796251696",
+      "source_url": "https://store.steampowered.com/app/5262660/",
+      "credit": "Steam 商店 · Micro Generals",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-03"
+    },
+    {
+      "brief_id": "bloomies-launch-20261202",
+      "product_id": "steam:4075630",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4075630/469b473ea74b927550e1022dc2ed5401627b1d53/header.jpg?t=1796252589",
+      "source_url": "https://store.steampowered.com/app/4075630/",
+      "credit": "Steam 商店 · Bloomies",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-03"
     }
   ]
 }
