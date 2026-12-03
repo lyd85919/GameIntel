@@ -70,6 +70,15 @@ class SteamCasualTests(unittest.TestCase):
         self.assertIn("品类概览", text)
 
 
+    def test_pack_trend_uses_previous(self):
+        previous = {"genres": {"match3": {"rows": [game(100, "Bejeweled & Friends", 3, 3900, 95, 350)]}}}
+        pack = build_pack(SNAPSHOT, previous, "2026-12-02")
+        genre = pack["genres"][0]
+        self.assertTrue(genre["trend"]["available"])
+        self.assertEqual(genre["trend"]["previous_date"], "2026-12-02")
+        self.assertEqual(genre["games"][0]["change"]["rank_delta"], 2)
+        self.assertEqual(genre["games"][0]["change"]["reviews_delta"], 100)
+
     def test_site_build_exposes_research_packs(self):
         from gameintel.site_build import build
         with tempfile.TemporaryDirectory() as tmp:

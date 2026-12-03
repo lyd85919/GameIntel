@@ -1,8 +1,8 @@
 # Steam 卡牌 / 构筑 / 策略 — 本地分析包
 
-- 生成：2026-12-02T13:46:32+00:00
+- 生成：2026-12-03T05:30:40+00:00
 - 快照：`data/research/steam/2026-12-02.json`（2026-12-02）
-- 游戏：18 款；相关内容：22 条
+- 游戏：18 款；相关内容：24 条
 
 ## 怎么用
 
@@ -21,31 +21,35 @@ git pull
 - 样本由人工种子 + 本地情报中的 Steam 链接组成，不代表全市场。
 - 价格按 Steam 美区美元显示。
 
+首期快照，暂无对比；下次采集后开始计算变化。
+
 ## 游戏
 
-| 游戏 | 发行 | 价格 | 评价 | 好评率 | 当前在线 | 标签 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Balatro | Feb 20, 2024 | $14.99 | 106,221 | 98% | 5,965 | Card Game, Roguelike, Roguelike Deckbuilder, Deckbuilding, Singleplayer |
-| Slay the Spire | Jan 23, 2019 | $24.99 | 77,689 | 97% | 6,829 | Roguelike Deckbuilder, Card Game, Card Battler, Roguelike, Deckbuilding |
-| Inscryption | Oct 19, 2021 | $19.99 | 77,394 | 96% | 928 | Card Battler, Card Game, Story Rich, Deckbuilding, Horror |
-| Monster Train | May 21, 2020 | $24.99 | 12,286 | 96% | 105 | Card Battler, Roguelite, Card Game, Deckbuilding, Turn-Based Tactics |
-| Dicey Dungeons | Aug 13, 2019 | $14.99 | 6,331 | 89% | 39 | Roguelike Deckbuilder, Card Battler, Deckbuilding, Roguelite, Roguelike |
-| Wildfrost | Apr 12, 2023 | $19.99 | 5,380 | 91% | 49 | Card Battler, Roguelike Deckbuilder, Difficult, Card Game, Turn-Based Tactics |
-| Luck be a Landlord | Jan 6, 2023 | $7.39 | 5,363 | 94% | 100 | Roguelike Deckbuilder, Deckbuilding, Roguelite, Strategy, Procedural Generation |
-| Griftlands | Jun 1, 2021 | $19.99 | 5,304 | 93% | 23 | Card Battler, Roguelite, Deckbuilding, Choices Matter, RPG |
-| Backpack Hero | Nov 14, 2023 | $9.99 | 4,134 | 87% | 110 | Replay Value, Inventory Management, Turn-Based, Roguelike Deckbuilder, Deckbuilding |
-| Ring of Pain | Oct 15, 2020 | $19.99 | 1,510 | 92% | 20 | Dungeon Crawler, Card Game, Roguelite, Turn-Based, Roguelike |
-| Attack of the Astrals | Nov 26, 2026 | $9.59 | 95 | 96% | 105 | Strategy, Turn-Based Tactics, Turn-Based Combat, Turn-Based Strategy, Roguelike |
-| Astral Throne II: Age of the Phoenix | Nov 26, 2026 | $17.99 | 35 | 80% | 13 | Tactical RPG, Turn-Based Tactics, Roguelite, Party-Based RPG, RPG |
-| Mirrorbane | Nov 26, 2026 | $16.99 | 32 | 93% | 40 | Early Access, Party-Based RPG, Roguelike Deckbuilder, Card Battler, Roguelite |
-| Tileland | Nov 30, 2026 | $3.59 | — | — | 0 | Action, Adventure, Strategy, Card Game, Turn-Based Strategy |
-| Heroic Gambit | Dec 1, 2026 | $8.49 | — | — | 0 | Roguelite, Action RPG, Platformer, Procedural Generation, Philosophical |
-| Pegs & Sorcery | Dec 1, 2026 | $9.59 | — | — | 0 | Deckbuilding, Roguelite, Roguelike, Pinball, Turn-Based Combat |
-| Dicebound | Nov 30, 2026 | $4.79 | — | — | 0 | Strategy, Roguelike, Roguelike Deckbuilder, Pixel Graphics, Retro |
-| unchess | Dec 1, 2026 | $4.99 | — | — | 0 | Casual, Strategy, Board Game, Turn-Based Strategy, Turn-Based Tactics |
+| 游戏 | 发行 | 价格 | 评价 | 好评率 | 当前在线 | 评价增量 | 标签 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Balatro | Feb 20, 2024 | $14.99 | 106,221 | 98% | 5,965 | — | Card Game, Roguelike, Roguelike Deckbuilder, Deckbuilding, Singleplayer |
+| Slay the Spire | Jan 23, 2019 | $24.99 | 77,689 | 97% | 6,829 | — | Roguelike Deckbuilder, Card Game, Card Battler, Roguelike, Deckbuilding |
+| Inscryption | Oct 19, 2021 | $19.99 | 77,394 | 96% | 928 | — | Card Battler, Card Game, Story Rich, Deckbuilding, Horror |
+| Monster Train | May 21, 2020 | $24.99 | 12,286 | 96% | 105 | — | Card Battler, Roguelite, Card Game, Deckbuilding, Turn-Based Tactics |
+| Dicey Dungeons | Aug 13, 2019 | $14.99 | 6,331 | 89% | 39 | — | Roguelike Deckbuilder, Card Battler, Deckbuilding, Roguelite, Roguelike |
+| Wildfrost | Apr 12, 2023 | $19.99 | 5,380 | 91% | 49 | — | Card Battler, Roguelike Deckbuilder, Difficult, Card Game, Turn-Based Tactics |
+| Luck be a Landlord | Jan 6, 2023 | $7.39 | 5,363 | 94% | 100 | — | Roguelike Deckbuilder, Deckbuilding, Roguelite, Strategy, Procedural Generation |
+| Griftlands | Jun 1, 2021 | $19.99 | 5,304 | 93% | 23 | — | Card Battler, Roguelite, Deckbuilding, Choices Matter, RPG |
+| Backpack Hero | Nov 14, 2023 | $9.99 | 4,134 | 87% | 110 | — | Replay Value, Inventory Management, Turn-Based, Roguelike Deckbuilder, Deckbuilding |
+| Ring of Pain | Oct 15, 2020 | $19.99 | 1,510 | 92% | 20 | — | Dungeon Crawler, Card Game, Roguelite, Turn-Based, Roguelike |
+| Attack of the Astrals | Nov 26, 2026 | $9.59 | 95 | 96% | 105 | — | Strategy, Turn-Based Tactics, Turn-Based Combat, Turn-Based Strategy, Roguelike |
+| Astral Throne II: Age of the Phoenix | Nov 26, 2026 | $17.99 | 35 | 80% | 13 | — | Tactical RPG, Turn-Based Tactics, Roguelite, Party-Based RPG, RPG |
+| Mirrorbane | Nov 26, 2026 | $16.99 | 32 | 93% | 40 | — | Early Access, Party-Based RPG, Roguelike Deckbuilder, Card Battler, Roguelite |
+| Tileland | Nov 30, 2026 | $3.59 | — | — | 0 | — | Action, Adventure, Strategy, Card Game, Turn-Based Strategy |
+| Heroic Gambit | Dec 1, 2026 | $8.49 | — | — | 0 | — | Roguelite, Action RPG, Platformer, Procedural Generation, Philosophical |
+| Pegs & Sorcery | Dec 1, 2026 | $9.59 | — | — | 0 | — | Deckbuilding, Roguelite, Roguelike, Pinball, Turn-Based Combat |
+| Dicebound | Nov 30, 2026 | $4.79 | — | — | 0 | — | Strategy, Roguelike, Roguelike Deckbuilder, Pixel Graphics, Retro |
+| unchess | Dec 1, 2026 | $4.99 | — | — | 0 | — | Casual, Strategy, Board Game, Turn-Based Strategy, Turn-Based Tactics |
 
 ## 相关内容
 
+- [Micro Generals采用单线推进的横版即时战术](https://store.steampowered.com/app/5262660/Micro_Generals/) — Steam · 2026-12-03
+- [独立构筑游戏移动移植收入获得新估算](https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/) — Mobilegamer.biz · 2026-12-03
 - [unchess将国际象棋扩展为规则变体对战](https://store.steampowered.com/app/5356700/unchess/) — Steam · 2026-12-02
 - [Gemspire: Tower Defense · 宝石选取＋迷宫塔防](https://apps.apple.com/ca/app/gemspire-tower-defense/id6837476235) — App Store · 2026-12-02
 - [ダンジョンストア クレーンで仕入れます！ · 抓取战斗＋经营](https://apps.apple.com/au/app/%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%82%B9%E3%83%88%E3%82%A2-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%81%A7%E4%BB%95%E5%85%A5%E3%82%8C%E3%81%BE%E3%81%99/id6830035729) — App Store · 2026-12-02

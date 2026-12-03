@@ -11,6 +11,7 @@ from gameintel.briefs import load_issues
 from gameintel.radar import load_radar
 from gameintel.research import classify, latest_snapshot, load_track, safe, table
 from gameintel.steam_metrics import load_snapshot
+from gameintel import trends
 
 ROOT = Path(__file__).resolve().parents[1]
 TERMS = re.compile(r"卡牌|构筑|牌组|策略|战术|战棋|肉鸽|骰子|deck|card|tactic|strategy|rogue|dice", re.I)
@@ -48,9 +49,19 @@ def load_content(root=ROOT):
     return sorted(out, key=lambda x: (x["date"], x["id"]), reverse=True)[:80]
 
 
-def build_pack(snapshot, config, content, snapshot_path):
+def build_pack(snapshot, config, content, snapshot_path, previous=None, previous_date=None):
+    rows, summary = trends.annotate(
+        snapshot.get("games", []),
+        (previous or {}).get("games", []),
+        key=lambda row: row.get("app_id"),
+        fields=[
+            ("reviews_delta", lambda row: row.get("total_reviews")),
+            ("ccu_delta", lambda row: row.get("ccu")),
+        ],
+    )
+    summary["previous_date"] = previous_date
     games = []
-    for game in snapshot.get("games", []):
+    for game in rows:
         meta = classify(game)
         games.append({
             "id": f"steam:{game['app_id']}",
@@ -73,6 +84,8 @@ def build_pack(snapshot, config, content, snapshot_path):
             "store_url": game.get("store_url", ""),
             "evidence": [game.get("store_url", "")],
             "confidence": "public_snapshot",
+            "change": game.get("change", {}),
+            "is_new": bool(game.get("is_new")),
         })
     return {
         "schema_version": 1,
@@ -81,6 +94,7 @@ def build_pack(snapshot, config, content, snapshot_path):
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "source_snapshot": str(snapshot_path),
         "snapshot_date": snapshot.get("date"),
+        "trend": summary,
         "scope": {
             "market": "steam",
             "included": ["Card Game", "Deckbuilding", "Card Battler", "Strategy", "Tactics", "Roguelike"],
@@ -123,6 +137,7 @@ def build_markdown(pack):
             f"{f['total_reviews']:,}" if isinstance(f.get("total_reviews"), int) else "—",
             f"{f['positive_pct']}%" if isinstance(f.get("positive_pct"), int) else "—",
             f"{f['ccu']:,}" if isinstance(f.get("ccu"), int) else "—",
+            trends.fmt_delta((game.get("change") or {}).get("reviews_delta")),
             safe(", ".join(game["tags"][:5])),
         ])
     lines = [
@@ -147,9 +162,11 @@ def build_markdown(pack):
     lines += [f"- {c}" for c in pack["scope"]["caveats"]]
     lines += [
         "",
+        trends.describe(pack.get("trend")),
+        "",
         "## 游戏",
         "",
-        table(["游戏", "发行", "价格", "评价", "好评率", "当前在线", "标签"], rows),
+        table(["游戏", "发行", "价格", "评价", "好评率", "当前在线", "评价增量", "标签"], rows),
         "",
         "## 相关内容",
         "",
@@ -172,7 +189,8 @@ def main():
     config = load_track(ROOT, args.track)
     snapshot_path = args.snapshot or sorted((ROOT / "data/research/steam").glob("????-??-??.json"))[-1]
     snapshot = load_snapshot(snapshot_path)
-    pack = build_pack(snapshot, config, load_content(ROOT), snapshot_path.relative_to(ROOT))
+    previous_date, previous = trends.load_previous(ROOT / "data/research/steam", snapshot.get("date"))
+    pack = build_pack(snapshot, config, load_content(ROOT), snapshot_path.relative_to(ROOT), previous, previous_date)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     json_path = args.output_dir / "steam-strategy.json"
     md_path = args.output_dir / "steam-strategy.md"

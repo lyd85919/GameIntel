@@ -1001,3 +1001,4 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,su
 @media(max-width:600px){.research-block{margin-top:8px}.research-table{font-size:11px}.research-table th,.research-table td{padding:5px 7px}}
 .brief-list.research-list{display:block}
 .brief-list.research-list>.research-block{max-width:1100px}
+.research-meta{font-size:11px;color:var(--fg-dim);padding:7px 10px 0;margin:0}

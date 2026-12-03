@@ -15,6 +15,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from gameintel.steam_metrics import collect as collect_games
+from gameintel import trends
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "GameIntel/0.1 (public research)"
@@ -153,11 +154,25 @@ def median(values):
     return int(statistics.median(values)) if values else None
 
 
-def build_pack(snapshot):
+def build_pack(snapshot, previous=None, previous_date=None):
+    previous_genres = (previous or {}).get("genres", {})
     genres = []
     for key, data in snapshot.get("genres", {}).items():
+        previous_rows = previous_genres.get(key, {}).get("rows")
+        rows, summary = trends.annotate(
+            data.get("rows", []),
+            previous_rows,
+            key=lambda row: row.get("app_id"),
+            fields=[
+                ("rank_delta", lambda row: row.get("rank")),
+                ("reviews_delta", lambda row: row.get("total_reviews")),
+                ("ccu_delta", lambda row: row.get("ccu")),
+            ],
+            invert={"rank_delta"},
+        )
+        summary["previous_date"] = previous_date
         games = []
-        for game in data.get("rows", []):
+        for game in rows:
             games.append({
                 "id": f"steam:{game['app_id']}",
                 "app_id": game["app_id"],
@@ -178,6 +193,8 @@ def build_pack(snapshot):
                     "ccu": game.get("ccu"),
                 },
                 "evidence": [f"https://store.steampowered.com/app/{game['app_id']}/"],
+                "change": game.get("change", {}),
+                "is_new": bool(game.get("is_new")),
             })
         genres.append({
             "key": key,
@@ -192,6 +209,7 @@ def build_pack(snapshot):
                 "ccu": median([g["feedback"]["ccu"] for g in games]),
             },
             "games": games,
+            "trend": summary,
         })
     return {
         "schema_version": 1,
@@ -208,6 +226,7 @@ def build_pack(snapshot):
                 "评价数是累计值，好评率是累计比例；当前在线是抓取时刻快照。",
                 "Steam 不公开单款游戏销量或收入；不要用评价数推算销量并当成事实。",
                 "标签由玩家投票，同一游戏可属于多个品类；跨品类重复不代表两个市场。",
+                "在线变化是两个抓取时刻的差，受时段和地区影响，不等于趋势。",
                 "Management 标签包含策略、体育和经营模拟，不等于休闲经营；Cozy 也混有放置、走路模拟。",
                 "二合在 Steam 没有稳定标签，只有人工种子，不能当作全市场。",
             ],
@@ -243,6 +262,17 @@ def fmt_int(value):
 
 def fmt_pct(value):
     return f"{value}%" if isinstance(value, int) else "—"
+
+
+def change_cell(game):
+    change = game.get("change") or {}
+    rank = trends.fmt_rank(change.get("rank_delta"))
+    reviews = trends.fmt_delta(change.get("reviews_delta"))
+    if rank == "—" and reviews == "—":
+        return "—"
+    if rank == "—":
+        return reviews
+    return f"{rank} · {reviews}"
 
 
 def build_markdown(pack):
@@ -292,10 +322,11 @@ def build_markdown(pack):
             lines.append(f"Valve 标签 Top Sellers 前 {genre['game_count']} 名；该标签全量 {fmt_int(genre['total_count'])} 款。")
         else:
             lines.append(f"人工种子 {genre['game_count']} 款；Steam 没有稳定的二合标签，不能代表全市场。")
+        lines.append(trends.describe(genre.get("trend")))
         lines += [
             "",
             table(
-                ["名次", "游戏", "发行", "价格", "评价", "好评率", "在线", "标签"],
+                ["名次", "游戏", "发行", "价格", "评价", "好评率", "在线", "较上期", "标签"],
                 [[
                     safe(g["rank"]),
                     safe(g["name"]),
@@ -304,6 +335,7 @@ def build_markdown(pack):
                     fmt_int(g["feedback"]["total_reviews"]),
                     fmt_pct(g["feedback"]["positive_pct"]),
                     fmt_int(g["feedback"]["ccu"]),
+                    change_cell(g),
                     safe(", ".join(g["tags"][:4])),
                 ] for g in genre["games"]],
             ),
@@ -335,7 +367,7 @@ def main():
             except ValueError:
                 pass
         save_snapshot(ROOT, snapshot)
-    pack = build_pack(snapshot)
+    pack = build_pack(snapshot, *reversed(trends.load_previous(ROOT / "data/research/steam-casual", snapshot["date"])))
     args.output_dir.mkdir(parents=True, exist_ok=True)
     json_path = args.output_dir / "steam-casual.json"
     md_path = args.output_dir / "steam-casual.md"

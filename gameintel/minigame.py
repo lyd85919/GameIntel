@@ -11,6 +11,7 @@ from pathlib import Path
 
 from gameintel.briefs import load_issues
 from gameintel.radar import load_radar
+from gameintel import trends
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "GameIntel/0.1 (public research)"
@@ -134,11 +135,20 @@ def load_content(root=ROOT):
     return sorted(out, key=lambda x: (x["date"], x["id"]), reverse=True)[:60]
 
 
-def build_pack(snapshot, content):
+def build_pack(snapshot, content, previous=None, previous_date=None):
     games, platforms = [], {}
+    previous_platforms = (previous or {}).get("platforms", {})
     for platform, data in snapshot.get("platforms", {}).items():
+        rows, summary = trends.annotate(
+            data.get("rows", []),
+            previous_platforms.get(platform, {}).get("rows"),
+            key=lambda row: row.get("app_id"),
+            fields=[("rank_delta", lambda row: row.get("rank"))],
+            invert={"rank_delta"},
+        )
+        summary["previous_date"] = previous_date
         counts = {"direct": 0, "adjacent": 0, "other": 0}
-        for row in data.get("rows", []):
+        for row in rows:
             group = classify(row)
             counts[group] += 1
             games.append({
@@ -158,14 +168,17 @@ def build_pack(snapshot, content):
                 "feedback": {"rank": row["rank"], "rank_change": row.get("change", "")},
                 "evidence": [row["url"]],
                 "confidence": "public_rank_snapshot",
+                "change": row.get("change", {}),
+                "is_new": bool(row.get("is_new")),
             })
-        platforms[platform] = {"label": data.get("label", platform), "counts": counts, "genre_counts": data.get("genre_counts", [])}
+        platforms[platform] = {"label": data.get("label", platform), "counts": counts, "genre_counts": data.get("genre_counts", []), "trend": summary}
     return {
         "schema_version": 1,
         "track": "minigame-match3",
         "title": "小程序三消 / 二合",
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "snapshot_date": snapshot.get("date"),
+        "trend": {"previous_date": previous_date, "available": previous is not None},
         "market": "minigame",
         "platforms": platforms,
         "games": games,
@@ -231,8 +244,11 @@ def build_markdown(pack):
             "",
             f"## {meta['label']} · 消除/二合 Top {min(len(rows),30)}",
             "",
-            table(["榜位", "游戏", "品类", "厂商", "变化"],
-                  [[str(g["rank"]), safe(g["name"]), safe(g["genre"]), safe(g["publisher"]), safe(g["rank_change"])] for g in rows[:30]]),
+            trends.describe(meta.get("trend")),
+            "",
+            table(["榜位", "游戏", "品类", "厂商", "变化", "较上期"],
+                  [[str(g["rank"]), safe(g["name"]), safe(g["genre"]), safe(g["publisher"]), safe(g["rank_change"]),
+                    trends.fmt_rank((g.get("change") or {}).get("rank_delta"))] for g in rows[:30]]),
         ]
         counts = "、".join(f"{g['genre']} {g['count']}" for g in meta["genre_counts"][:8])
         lines += ["", f"品类分布：{counts}"]
@@ -258,7 +274,8 @@ def main():
     else:
         snapshot = collect(args.date)
         save_snapshot(ROOT, snapshot)
-    pack = build_pack(snapshot, load_content(ROOT))
+    previous_date, previous = trends.load_previous(ROOT / "data/research/minigame", snapshot["date"])
+    pack = build_pack(snapshot, load_content(ROOT), previous, previous_date)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     json_path = args.output_dir / "minigame-match3.json"
     md_path = args.output_dir / "minigame-match3.md"

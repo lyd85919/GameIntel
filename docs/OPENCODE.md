@@ -23,6 +23,18 @@ git pull
 | `reports/minigame-match3-YYYY-MM-DD.md` | 云端生成的小程序榜位简报 |
 | `reports/steam-casual-YYYY-MM-DD.md` | 云端生成的 Steam 休闲品类简报 |
 
+## 变化字段
+
+研究包里的每款游戏都有 `change` 和 `is_new`：
+
+- `change.rank_delta`：正数表示名次上升（5 → 3 记作 +2）；没有上期数据时为 `null`
+- `change.reviews_delta`：累计评价数的差；只在上期和本期都有数字时计算
+- `change.ccu_delta`：两次抓取时刻的在线差，受时段影响，不等于趋势
+- `is_new`：上期不存在、本期新进榜
+- 包级 `trend.previous_date` 是用于对比的快照日期；首期快照没有对比，全部为 `null`
+
+不要用 `ccu_delta` 推断日活，也不要把首期的 `null` 当成 0。
+
 ## 分析规则
 
 1. **只用包内字段**：游戏数字必须来自 `games[].feedback`；内容必须来自 `content[]`。

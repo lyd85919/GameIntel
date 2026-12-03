@@ -2,9 +2,16 @@
   "schema_version": 1,
   "track": "steam-strategy",
   "title": "Steam 卡牌 / 构筑 / 策略",
-  "generated_at": "2026-12-02T13:46:32+00:00",
+  "generated_at": "2026-12-03T05:30:40+00:00",
   "source_snapshot": "data/research/steam/2026-12-02.json",
   "snapshot_date": "2026-12-02",
+  "trend": {
+    "available": false,
+    "new": 0,
+    "dropped": 0,
+    "dropped_keys": [],
+    "previous_date": null
+  },
   "scope": {
     "market": "steam",
     "included": [
@@ -70,7 +77,12 @@
       "evidence": [
         "https://store.steampowered.com/app/601840/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:646570",
@@ -114,7 +126,12 @@
       "evidence": [
         "https://store.steampowered.com/app/646570/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:861540",
@@ -158,7 +175,12 @@
       "evidence": [
         "https://store.steampowered.com/app/861540/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:998740",
@@ -203,7 +225,12 @@
       "evidence": [
         "https://store.steampowered.com/app/998740/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:1092790",
@@ -248,7 +275,12 @@
       "evidence": [
         "https://store.steampowered.com/app/1092790/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:1102190",
@@ -291,7 +323,12 @@
       "evidence": [
         "https://store.steampowered.com/app/1102190/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:1404850",
@@ -336,7 +373,12 @@
       "evidence": [
         "https://store.steampowered.com/app/1404850/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:1811990",
@@ -381,7 +423,12 @@
       "evidence": [
         "https://store.steampowered.com/app/1811990/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:1970580",
@@ -430,7 +477,12 @@
       "evidence": [
         "https://store.steampowered.com/app/1970580/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:2379780",
@@ -475,7 +527,12 @@
       "evidence": [
         "https://store.steampowered.com/app/2379780/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:3991790",
@@ -520,7 +577,12 @@
       "evidence": [
         "https://store.steampowered.com/app/3991790/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:4084400",
@@ -564,7 +626,12 @@
       "evidence": [
         "https://store.steampowered.com/app/4084400/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:4192180",
@@ -616,7 +683,12 @@
       "evidence": [
         "https://store.steampowered.com/app/4192180/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:4679490",
@@ -669,7 +741,12 @@
       "evidence": [
         "https://store.steampowered.com/app/4679490/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:4706050",
@@ -721,7 +798,12 @@
       "evidence": [
         "https://store.steampowered.com/app/4706050/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:4735720",
@@ -775,7 +857,12 @@
       "evidence": [
         "https://store.steampowered.com/app/4735720/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:5321090",
@@ -822,7 +909,12 @@
       "evidence": [
         "https://store.steampowered.com/app/5321090/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     },
     {
       "id": "steam:5356700",
@@ -874,10 +966,47 @@
       "evidence": [
         "https://store.steampowered.com/app/5356700/"
       ],
-      "confidence": "public_snapshot"
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": false
     }
   ],
   "content": [
+    {
+      "id": "micro-generals-launch-20261202",
+      "title": "Micro Generals采用单线推进的横版即时战术",
+      "summary": "十二月二日发行的这款单人游戏将战场压缩至一条横向战线，玩家购买部队、争夺补给点并建设防御设施。六个阵营拥有各自的单位与升级树，战役胜利可获得用于解锁强化的经验。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/5262660/Micro_Generals/",
+      "date": "2026-12-03",
+      "type": "新品发行",
+      "tags": [
+        "轻战术",
+        "横版",
+        "即时战略"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "indie-mobile-port-revenue-analysis-20261202",
+      "title": "独立构筑游戏移动移植收入获得新估算",
+      "summary": "十二月二日Mobilegamer依据AppMagic数据分析独立游戏移动版表现，其中Balatro累计商店收入估算为2220万美元，Slay the Spire为1250万美元。统计不包含订阅服务等渠道收入。",
+      "source": "Mobilegamer.biz",
+      "url": "https://mobilegamer.biz/the-indie-games-quietly-making-millions-on-mobile/",
+      "date": "2026-12-03",
+      "type": "市场数据",
+      "tags": [
+        "构筑",
+        "移植",
+        "商店收入"
+      ],
+      "market": "casual_mobile",
+      "origin": "daily"
+    },
     {
       "id": "unchess-launch-20261201",
       "title": "unchess将国际象棋扩展为规则变体对战",

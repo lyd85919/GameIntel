@@ -126,6 +126,9 @@ function renderProductPage(p){
 }
 function researchNumber(v){return typeof v==="number"?v.toLocaleString("en-US"):"—"}
 function researchPct(v){return typeof v==="number"?v+"%":"—"}
+function researchDelta(v){return typeof v==="number"?(v>0?"+":"")+v:"—"}
+function researchRank(v){if(typeof v!=="number")return "—";if(v===0)return "0";return (v>0?"▲":"▼")+Math.abs(v)}
+function researchTrend(t){if(!t||!t.available)return "首期快照，暂无对比；下次采集后开始计算变化。";return "对比 "+t.previous_date+"：新进 "+(t.new||0)+"，掉榜 "+(t.dropped||0)}
 function researchLink(url,label){const a=safeLink(url,label);if(a.tagName==="A")a.className="research-link";return a}
 function researchTable(headers,rows){
  const wrap=el("div",undefined,"table-scroll"),table=el("table",undefined,"research-table");
@@ -147,8 +150,9 @@ function renderResearch(){
   casual.genres.forEach((g,i)=>{
    const d=el("details",undefined,"research-genre");if(i===0)d.open=true;
    d.append(el("summary",g.label+" · "+g.game_count+" 款"));
-   d.append(researchTable(["名次","游戏","发行","价格","评价","好评率","在线","标签"],
-    g.games.map(x=>[researchNumber(x.rank),researchLink(x.store_url,x.name),x.release_date||"—",x.price||"—",researchNumber(x.feedback?.total_reviews),researchPct(x.feedback?.positive_pct),researchNumber(x.feedback?.ccu),(x.tags||[]).slice(0,3).join(", ")||"—"])));
+   d.append(el("p",researchTrend(g.trend),"research-meta"));
+   d.append(researchTable(["名次","游戏","发行","价格","评价","好评率","在线","较上期","标签"],
+    g.games.map(x=>[researchNumber(x.rank),researchLink(x.store_url,x.name),x.release_date||"—",x.price||"—",researchNumber(x.feedback?.total_reviews),researchPct(x.feedback?.positive_pct),researchNumber(x.feedback?.ccu),x.is_new?"新":researchRank(x.change?.rank_delta),(x.tags||[]).slice(0,3).join(", ")||"—"])));
    block.append(d)
   });
   $("brief-list").append(block)
@@ -160,8 +164,9 @@ function renderResearch(){
    const rows=(mini.games||[]).filter(x=>x.platform===key&&x.classification?.group==="direct").slice(0,20);
    const d=el("details",undefined,"research-genre");if(i===0)d.open=true;
    d.append(el("summary",meta.label+" · 消除/二合 "+rows.length+" 款"));
-   d.append(researchTable(["榜位","游戏","品类","厂商","变化"],
-    rows.map(x=>[researchNumber(x.rank),researchLink(x.url,x.name),x.genre||"—",x.publisher||"—",x.rank_change||"—"])));
+   d.append(el("p",researchTrend(meta.trend),"research-meta"));
+   d.append(researchTable(["榜位","游戏","品类","厂商","变化","较上期"],
+    rows.map(x=>[researchNumber(x.rank),researchLink(x.url,x.name),x.genre||"—",x.publisher||"—",x.rank_change||"—",x.is_new?"新":researchRank(x.change?.rank_delta)])));
    block.append(d)
   });
   $("brief-list").append(block)
@@ -170,8 +175,9 @@ function renderResearch(){
   const rows=[...(strategy.games||[])].sort((a,b)=>(b.feedback?.total_reviews??-1)-(a.feedback?.total_reviews??-1)).slice(0,20);
   const block=el("section",undefined,"research-block");
   block.append(el("h3","Steam 卡牌 / 构筑 / 策略","research-title"));
-  block.append(researchTable(["游戏","发行","评价","好评率","在线","标签"],
-   rows.map(x=>[researchLink(x.store_url||("https://store.steampowered.com/app/"+x.app_id+"/"),x.name),x.release_date||"—",researchNumber(x.feedback?.total_reviews),researchPct(x.feedback?.positive_pct),researchNumber(x.feedback?.ccu),(x.tags||[]).slice(0,3).join(", ")||"—"])));
+  block.append(el("p",researchTrend(strategy.trend),"research-meta"));
+  block.append(researchTable(["游戏","发行","评价","好评率","在线","评价增量","标签"],
+   rows.map(x=>[researchLink(x.store_url||("https://store.steampowered.com/app/"+x.app_id+"/"),x.name),x.release_date||"—",researchNumber(x.feedback?.total_reviews),researchPct(x.feedback?.positive_pct),researchNumber(x.feedback?.ccu),researchDelta(x.change?.reviews_delta),(x.tags||[]).slice(0,3).join(", ")||"—"])));
   $("brief-list").append(block)
  }
 }

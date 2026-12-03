@@ -33,4 +33,4 @@ make casual       # Steam 休闲/三消/二合/模拟经营
 
 生成 `exports/steam-strategy.json`、`exports/minigame-match3.json` 和 `exports/steam-casual.json`（以及同名 `.md`）。本地 `git pull` 后交给 OpenCode 分析，规则见 [docs/OPENCODE.md](docs/OPENCODE.md)。
 
-站点「品类榜」栏目直接读取这些研究包，每天随研究任务更新。
+站点「品类榜」栏目直接读取这些研究包，每天随研究任务更新；从第二份快照开始会显示榜位和评价变化。
