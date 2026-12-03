@@ -2,7 +2,7 @@
   "schema_version": 1,
   "track": "steam-casual",
   "title": "Steam 休闲 / 三消 / 二合 / 模拟经营",
-  "generated_at": "2026-12-03T05:29:34+00:00",
+  "generated_at": "2026-12-03T13:45:20+00:00",
   "snapshot_date": "2026-12-03",
   "market": "steam",
   "genres": [
@@ -12,11 +12,11 @@
       "source": "valve_tag_top_sellers",
       "tag_id": 1665,
       "total_count": 1752,
-      "game_count": 15,
+      "game_count": 14,
       "medians": {
-        "total_reviews": 1128,
+        "total_reviews": 1337,
         "positive_pct": 93,
-        "ccu": 73
+        "ccu": 75
       },
       "games": [
         {
@@ -149,52 +149,6 @@
           },
           "evidence": [
             "https://store.steampowered.com/app/1946560/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:2113350",
-          "app_id": 2113350,
-          "name": "Heartspell: Horizon Academy",
-          "rank": 4,
-          "release_date": "Nov 21, 2025",
-          "price": "$9.99",
-          "developers": [
-            "Dire Kitten Games"
-          ],
-          "publishers": [
-            "Dire Kitten Games"
-          ],
-          "tags": [
-            "Story Rich",
-            "Visual Novel",
-            "Dating Sim",
-            "Romance",
-            "Choices Matter",
-            "Interactive Fiction",
-            "Cute",
-            "Funny",
-            "Magic",
-            "Casual",
-            "Match 3",
-            "LGBTQ+"
-          ],
-          "store_url": "https://store.steampowered.com/app/2113350/",
-          "feedback": {
-            "rank": 4,
-            "total_reviews": 129,
-            "positive_pct": 96,
-            "recent_reviews": null,
-            "recent_positive_pct": null,
-            "ccu": 5
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/2113350/"
           ],
           "change": {
             "rank_delta": null,
@@ -680,7 +634,16 @@
         "dropped": 0,
         "dropped_keys": [],
         "previous_date": null
-      }
+      },
+      "excluded": [
+        {
+          "app_id": 2113350,
+          "name": "Heartspell: Horizon Academy",
+          "reason": "标签：Dating Sim、Visual Novel",
+          "url": "https://store.steampowered.com/app/2113350/"
+        }
+      ],
+      "excluded_count": 1
     },
     {
       "key": "cozy",
@@ -1311,7 +1274,9 @@
         "dropped": 0,
         "dropped_keys": [],
         "previous_date": null
-      }
+      },
+      "excluded": [],
+      "excluded_count": 0
     },
     {
       "key": "management",
@@ -1319,11 +1284,11 @@
       "source": "valve_tag_top_sellers",
       "tag_id": 12472,
       "total_count": 15047,
-      "game_count": 15,
+      "game_count": 11,
       "medians": {
-        "total_reviews": 22342,
-        "positive_pct": 95,
-        "ccu": 7168
+        "total_reviews": 10817,
+        "positive_pct": 96,
+        "ccu": 5168
       },
       "games": [
         {
@@ -1358,52 +1323,6 @@
           },
           "evidence": [
             "https://store.steampowered.com/app/602960/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:3224770",
-          "app_id": 3224770,
-          "name": "Umamusume: Pretty Derby",
-          "rank": 2,
-          "release_date": "Jun 24, 2025",
-          "price": "免费",
-          "developers": [
-            "Cygames, Inc."
-          ],
-          "publishers": [
-            "Cygames, Inc."
-          ],
-          "tags": [
-            "Anime",
-            "Horses",
-            "Cute",
-            "Free to Play",
-            "Gambling",
-            "Racing",
-            "Roguelite",
-            "Sports",
-            "Management",
-            "Simulation",
-            "Roguelike",
-            "Funny"
-          ],
-          "store_url": "https://store.steampowered.com/app/3224770/",
-          "feedback": {
-            "rank": 2,
-            "total_reviews": 43845,
-            "positive_pct": 93,
-            "recent_reviews": 1843,
-            "recent_positive_pct": 96,
-            "ccu": 12833
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/3224770/"
           ],
           "change": {
             "rank_delta": null,
@@ -1453,52 +1372,6 @@
           "is_new": false
         },
         {
-          "id": "steam:4356430",
-          "app_id": 4356430,
-          "name": "NBA 2K27",
-          "rank": 4,
-          "release_date": "Sep 3, 2026",
-          "price": "$31.50",
-          "developers": [
-            "Visual Concepts"
-          ],
-          "publishers": [
-            "2K"
-          ],
-          "tags": [
-            "Sports",
-            "Simulation",
-            "3D",
-            "Basketball",
-            "Gambling",
-            "PvP",
-            "Character Customization",
-            "Co-op",
-            "Multiplayer",
-            "Singleplayer",
-            "Local Co-Op",
-            "Local Multiplayer"
-          ],
-          "store_url": "https://store.steampowered.com/app/4356430/",
-          "feedback": {
-            "rank": 4,
-            "total_reviews": 2033,
-            "positive_pct": 55,
-            "recent_reviews": 1045,
-            "recent_positive_pct": 53,
-            "ccu": 8059
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/4356430/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": false
-        },
-        {
           "id": "steam:4019220",
           "app_id": 4019220,
           "name": "Dressmaker",
@@ -1529,45 +1402,6 @@
           },
           "evidence": [
             "https://store.steampowered.com/app/4019220/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:281990",
-          "app_id": 281990,
-          "name": "Stellaris",
-          "rank": 6,
-          "release_date": "May 9, 2016",
-          "price": "$14.99",
-          "developers": [
-            "Paradox Development Studio"
-          ],
-          "publishers": [
-            "Paradox Interactive"
-          ],
-          "tags": [
-            "Space",
-            "Strategy",
-            "Grand Strategy",
-            "Sci-fi",
-            "4X"
-          ],
-          "store_url": "https://store.steampowered.com/app/281990/",
-          "feedback": {
-            "rank": 6,
-            "total_reviews": 77249,
-            "positive_pct": 85,
-            "recent_reviews": 679,
-            "recent_positive_pct": 71,
-            "ccu": 9550
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/281990/"
           ],
           "change": {
             "rank_delta": null,
@@ -1646,45 +1480,6 @@
           },
           "evidence": [
             "https://store.steampowered.com/app/294100/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:1158310",
-          "app_id": 1158310,
-          "name": "Crusader Kings III",
-          "rank": 9,
-          "release_date": "Sep 1, 2020",
-          "price": "$49.99",
-          "developers": [
-            "Paradox Development Studio"
-          ],
-          "publishers": [
-            "Paradox Interactive"
-          ],
-          "tags": [
-            "Strategy",
-            "Medieval",
-            "Grand Strategy",
-            "Simulation",
-            "RPG"
-          ],
-          "store_url": "https://store.steampowered.com/app/1158310/",
-          "feedback": {
-            "rank": 9,
-            "total_reviews": 51242,
-            "positive_pct": 90,
-            "recent_reviews": 1830,
-            "recent_positive_pct": 83,
-            "ccu": 13583
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/1158310/"
           ],
           "change": {
             "rank_delta": null,
@@ -1949,7 +1744,34 @@
         "dropped": 0,
         "dropped_keys": [],
         "previous_date": null
-      }
+      },
+      "excluded": [
+        {
+          "app_id": 3224770,
+          "name": "Umamusume: Pretty Derby",
+          "reason": "标签：Sports",
+          "url": "https://store.steampowered.com/app/3224770/"
+        },
+        {
+          "app_id": 4356430,
+          "name": "NBA 2K27",
+          "reason": "标签：Sports",
+          "url": "https://store.steampowered.com/app/4356430/"
+        },
+        {
+          "app_id": 281990,
+          "name": "Stellaris",
+          "reason": "标签：Grand Strategy",
+          "url": "https://store.steampowered.com/app/281990/"
+        },
+        {
+          "app_id": 1158310,
+          "name": "Crusader Kings III",
+          "reason": "标签：Grand Strategy",
+          "url": "https://store.steampowered.com/app/1158310/"
+        }
+      ],
+      "excluded_count": 4
     },
     {
       "key": "merge",
@@ -2308,7 +2130,9 @@
         "dropped": 0,
         "dropped_keys": [],
         "previous_date": null
-      }
+      },
+      "excluded": [],
+      "excluded_count": 0
     }
   ],
   "scope": {

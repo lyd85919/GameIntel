@@ -151,6 +151,7 @@ function renderResearch(){
    const d=el("details",undefined,"research-genre");if(i===0)d.open=true;
    d.append(el("summary",g.label+" · "+g.game_count+" 款"));
    d.append(el("p",researchTrend(g.trend),"research-meta"));
+   if(g.excluded_count)d.append(el("p","已排除 "+g.excluded_count+" 款标签噪声："+g.excluded.map(e=>e.name).join("、"),"research-meta"));
    d.append(researchTable(["名次","游戏","发行","价格","评价","好评率","在线","较上期","标签"],
     g.games.map(x=>[researchNumber(x.rank),researchLink(x.store_url,x.name),x.release_date||"—",x.price||"—",researchNumber(x.feedback?.total_reviews),researchPct(x.feedback?.positive_pct),researchNumber(x.feedback?.ccu),x.is_new?"新":researchRank(x.change?.rank_delta),(x.tags||[]).slice(0,3).join(", ")||"—"])));
    block.append(d)

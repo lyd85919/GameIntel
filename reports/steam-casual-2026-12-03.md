@@ -1,6 +1,6 @@
 # Steam 休闲 / 三消 / 二合 / 模拟经营 — 本地分析包
 
-- 生成：2026-12-03T05:29:34+00:00
+- 生成：2026-12-03T13:45:20+00:00
 - 快照日期：2026-12-03
 - 品类：4 个
 
@@ -26,22 +26,22 @@ git pull
 
 | 品类 | 口径 | 样本 | 品类总量 | 评价中位数 | 好评率中位数 | 在线中位数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 三消 / Match 3 | Valve Top Sellers | 15 | 1,752 | 1,128 | 93% | 73 |
+| 三消 / Match 3 | Valve Top Sellers | 14 | 1,752 | 1,337 | 93% | 75 |
 | Cozy / 放松 | Valve Top Sellers | 15 | 7,828 | 2,122 | 95% | 1,131 |
-| 模拟经营 / Management | Valve Top Sellers | 15 | 15,047 | 22,342 | 95% | 7,168 |
+| 模拟经营 / Management | Valve Top Sellers | 11 | 15,047 | 10,817 | 96% | 5,168 |
 | 二合 / Merge（人工种子） | 人工种子 | 8 | — | 85 | 83% | 5 |
 
 ## 三消 / Match 3
 
-Valve 标签 Top Sellers 前 15 名；该标签全量 1,752 款。
+Valve 标签 Top Sellers 前 14 名；该标签全量 1,752 款。
 首期快照，暂无对比；下次采集后开始计算变化。
+已排除 1 款标签噪声，原始快照未删除：Heartspell: Horizon Academy（标签：Dating Sim、Visual Novel）
 
 | 名次 | 游戏 | 发行 | 价格 | 评价 | 好评率 | 在线 | 较上期 | 标签 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Gems of War - Puzzle RPG | Nov 20, 2014 | 免费 | 4,889 | 75% | 583 | — | Free to Play, Match 3, Puzzle, Card Game |
 | 2 | Puzzle Quest: Immortal Edition | Sep 18, 2025 | $11.99 | 537 | 77% | 19 | — | Casual, Action, Puzzle, Match 3 |
 | 3 | sobosuba | Aug 14, 2026 | $3.99 | 905 | 98% | 230 | — | Falling Blocks, Physics, Match 3, Puzzle |
-| 4 | Heartspell: Horizon Academy | Nov 21, 2025 | $9.99 | 129 | 96% | 5 | — | Story Rich, Visual Novel, Dating Sim, Romance |
 | 5 | MARVEL Puzzle Quest | Dec 5, 2013 | 免费 | 2,742 | 62% | 292 | — | Puzzle, Match 3, Free to Play, Superhero |
 | 6 | Titanium Court | Apr 23, 2026 | $14.99 | 1,337 | 94% | 44 | — | Surreal, Funny, Match 3, Tower Defense |
 | 7 | Zuma Deluxe | Aug 30, 2006 | $0.99 | 2,844 | 95% | 586 | — | Match 3, Puzzle, Arcade, 2D |
@@ -79,20 +79,17 @@ Valve 标签 Top Sellers 前 15 名；该标签全量 7,828 款。
 
 ## 模拟经营 / Management
 
-Valve 标签 Top Sellers 前 15 名；该标签全量 15,047 款。
+Valve 标签 Top Sellers 前 11 名；该标签全量 15,047 款。
 首期快照，暂无对比；下次采集后开始计算变化。
+已排除 4 款标签噪声，原始快照未删除：Umamusume: Pretty Derby（标签：Sports）；NBA 2K27（标签：Sports）；Stellaris（标签：Grand Strategy）；Crusader Kings III（标签：Grand Strategy）
 
 | 名次 | 游戏 | 发行 | 价格 | 评价 | 好评率 | 在线 | 较上期 | 标签 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Barotrauma | Mar 13, 2023 | $17.49 | 29,289 | 95% | 7,168 | — | Co-op, Multiplayer, Survival, Submarine |
-| 2 | Umamusume: Pretty Derby | Jun 24, 2025 | 免费 | 43,845 | 93% | 12,833 | — | Anime, Horses, Cute, Free to Play |
 | 3 | Cities: Skylines II | Oct 24, 2023 | $49.99 | 35,463 | 58% | 5,168 | — | City Builder, Simulation, Building, Sandbox |
-| 4 | NBA 2K27 | Sep 3, 2026 | $31.50 | 2,033 | 55% | 8,059 | — | Sports, Simulation, 3D, Basketball |
 | 5 | Dressmaker | Sep 21, 2026 | $11.99 | 22,342 | 99% | 11,861 | — | Crafting, Design & Illustration, Cozy, Job Simulator |
-| 6 | Stellaris | May 9, 2016 | $14.99 | 77,249 | 85% | 9,550 | — | Space, Strategy, Grand Strategy, Sci-fi |
 | 7 | Zombies Aren't Real | Nov 13, 2026 | $9.99 | 3,309 | 95% | 3,611 | — | Strategy, Tower Defense, Outbreak Sim, Zombies |
 | 8 | RimWorld | Oct 17, 2018 | $27.99 | 121,056 | 97% | 18,773 | — | Colony Sim, Base Building, Survival, Strategy |
-| 9 | Crusader Kings III | Sep 1, 2020 | $49.99 | 51,242 | 90% | 13,583 | — | Strategy, Medieval, Grand Strategy, Simulation |
 | 10 | Planet Zoo 2 | Oct 13, 2026 | $49.99 | 4,550 | 67% | 3,246 | — | Simulation, Strategy, Sandbox, Casual |
 | 11 | The Last Caretaker | Nov 6, 2025 | $27.99 | 9,665 | 86% | 2,789 | — | Early Access, Survival, Crafting, Base Building |
 | 12 | Hotel Architect | May 14, 2026 | $20.99 | 991 | 96% | 958 | — | Simulation, Management, Building, City Builder |

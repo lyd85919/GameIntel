@@ -72,12 +72,34 @@ class SteamCasualTests(unittest.TestCase):
 
     def test_pack_trend_uses_previous(self):
         previous = {"genres": {"match3": {"rows": [game(100, "Bejeweled & Friends", 3, 3900, 95, 350)]}}}
-        pack = build_pack(SNAPSHOT, previous, "2026-12-02")
+        pack = build_pack(SNAPSHOT, previous=previous, previous_date="2026-12-02")
         genre = pack["genres"][0]
         self.assertTrue(genre["trend"]["available"])
         self.assertEqual(genre["trend"]["previous_date"], "2026-12-02")
         self.assertEqual(genre["games"][0]["change"]["rank_delta"], 2)
         self.assertEqual(genre["games"][0]["change"]["reviews_delta"], 100)
+
+    def test_exclude_rules_keep_raw_snapshot(self):
+        snapshot = {
+            "date": "2026-12-03",
+            "genres": {
+                "match3": {
+                    "key": "match3", "label": "三消 / Match 3", "source": "valve_tag_top_sellers",
+                    "tag_id": 1665, "total_count": 100,
+                    "rows": [
+                        game(1, "Pure Match", 1, 500, 90, 50),
+                        {**game(2, "Dating Match", 2, 100, 80, 10), "tags": ["Match 3", "Dating Sim"]},
+                    ],
+                }
+            },
+        }
+        config = {"genres": [{"key": "match3", "exclude_any": ["Dating Sim"], "exclude_note": "test"}]}
+        pack = build_pack(snapshot, config=config)
+        genre = pack["genres"][0]
+        self.assertEqual([g["name"] for g in genre["games"]], ["Pure Match"])
+        self.assertEqual(genre["excluded_count"], 1)
+        self.assertIn("Dating Sim", genre["excluded"][0]["reason"])
+        self.assertEqual(len(snapshot["genres"]["match3"]["rows"]), 2)
 
     def test_site_build_exposes_research_packs(self):
         from gameintel.site_build import build

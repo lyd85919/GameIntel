@@ -7,7 +7,9 @@
       "key": "match3",
       "label": "三消 / Match 3",
       "tag_id": 1665,
-      "limit": 15
+      "limit": 15,
+      "exclude_any": ["Dating Sim", "Visual Novel"],
+      "exclude_note": "排除以恋爱/视觉小说为主、只是附带三消的作品"
     },
     {
       "key": "cozy",
@@ -19,7 +21,9 @@
       "key": "management",
       "label": "模拟经营 / Management",
       "tag_id": 12472,
-      "limit": 15
+      "limit": 15,
+      "exclude_any": ["Sports", "Grand Strategy"],
+      "exclude_note": "排除体育模拟和大战略；它们不是休闲经营"
     },
     {
       "key": "merge",

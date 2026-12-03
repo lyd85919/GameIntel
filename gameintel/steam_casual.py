@@ -154,13 +154,39 @@ def median(values):
     return int(statistics.median(values)) if values else None
 
 
-def build_pack(snapshot, previous=None, previous_date=None):
+def apply_rules(rows, genre):
+    """Split rows into kept/excluded using the genre's exclude_any tags."""
+    manual = {int(app_id) for app_id in genre.get("exclude_app_ids", [])}
+    exclude_any = [tag.lower() for tag in genre.get("exclude_any", [])]
+    kept, excluded = [], []
+    for row in rows:
+        tags = [tag.lower() for tag in row.get("tags", [])]
+        hit = [tag for tag in genre.get("exclude_any", []) if tag.lower() in tags]
+        if int(row.get("app_id", 0)) in manual:
+            reason = "人工排除"
+        elif hit:
+            reason = "标签：" + "、".join(hit)
+        else:
+            kept.append(row)
+            continue
+        excluded.append({
+            "app_id": row.get("app_id"),
+            "name": row.get("name", ""),
+            "reason": reason,
+            "url": row.get("store_url", ""),
+        })
+    return kept, excluded
+
+
+def build_pack(snapshot, config=None, previous=None, previous_date=None):
+    rules = {genre.get("key"): genre for genre in (config or {}).get("genres", [])}
     previous_genres = (previous or {}).get("genres", {})
     genres = []
     for key, data in snapshot.get("genres", {}).items():
+        kept, excluded = apply_rules(data.get("rows", []), rules.get(key, {}))
         previous_rows = previous_genres.get(key, {}).get("rows")
         rows, summary = trends.annotate(
-            data.get("rows", []),
+            kept,
             previous_rows,
             key=lambda row: row.get("app_id"),
             fields=[
@@ -210,6 +236,8 @@ def build_pack(snapshot, previous=None, previous_date=None):
             },
             "games": games,
             "trend": summary,
+            "excluded": excluded,
+            "excluded_count": len(excluded),
         })
     return {
         "schema_version": 1,
@@ -323,6 +351,9 @@ def build_markdown(pack):
         else:
             lines.append(f"人工种子 {genre['game_count']} 款；Steam 没有稳定的二合标签，不能代表全市场。")
         lines.append(trends.describe(genre.get("trend")))
+        if genre.get("excluded"):
+            names = "；".join(f"{safe(item['name'])}（{item['reason']}）" for item in genre["excluded"])
+            lines.append(f"已排除 {len(genre['excluded'])} 款标签噪声，原始快照未删除：{names}")
         lines += [
             "",
             table(
@@ -352,13 +383,14 @@ def main():
     p.add_argument("--genres", help="逗号分隔，只跑这些品类")
     p.add_argument("--output-dir", type=Path, default=ROOT / "exports")
     args = p.parse_args()
+    config = load_track(ROOT)
     if args.offline:
         path = snapshot_path(ROOT, args.date) if args.date else None
         snapshot = load_snapshot(path) if path and path.exists() else latest_snapshot(ROOT)
         if not snapshot:
             raise SystemExit("没有可用快照；先运行一次不带 --offline 的命令")
     else:
-        snapshot = collect(load_track(ROOT), [k for k in (args.genres or "").split(",") if k] or None)
+        snapshot = collect(config, [k for k in (args.genres or "").split(",") if k] or None)
         path = snapshot_path(ROOT, snapshot["date"])
         if path.exists():
             try:
@@ -367,7 +399,8 @@ def main():
             except ValueError:
                 pass
         save_snapshot(ROOT, snapshot)
-    pack = build_pack(snapshot, *reversed(trends.load_previous(ROOT / "data/research/steam-casual", snapshot["date"])))
+    previous_date, previous = trends.load_previous(ROOT / "data/research/steam-casual", snapshot["date"])
+    pack = build_pack(snapshot, config, previous, previous_date)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     json_path = args.output_dir / "steam-casual.json"
     md_path = args.output_dir / "steam-casual.md"
