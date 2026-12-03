@@ -2,9 +2,52 @@
   "schema_version": 1,
   "track": "steam-casual",
   "title": "Steam 休闲 / 三消 / 二合 / 模拟经营",
-  "generated_at": "2026-12-03T13:45:20+00:00",
+  "generated_at": "2026-12-03T14:04:00+00:00",
   "snapshot_date": "2026-12-03",
   "market": "steam",
+  "collection": {
+    "fetched_at": "2026-12-03T00:51:31+00:00",
+    "errors": []
+  },
+  "failed_samples": [
+    {
+      "tracks": [
+        "steam",
+        "steam-strategy"
+      ],
+      "outcome": "停止开发",
+      "ended": "2021",
+      "source": "https://en.wikipedia.org/wiki/Artifact_(video_game)",
+      "verification": "manual_unverified",
+      "note": "Valve 卡牌；2021 年停止开发，用于对照买断制卡牌的失败路径。",
+      "id": "steam:583420",
+      "name": "Artifact"
+    },
+    {
+      "tracks": [
+        "steam"
+      ],
+      "outcome": "停运",
+      "ended": "2020",
+      "source": "https://en.wikipedia.org/wiki/Crucible_(video_game)",
+      "verification": "manual_unverified",
+      "note": "Amazon 射击；发行后回炉封闭测试，随后停运。",
+      "id": "steam:1057240",
+      "name": "Crucible"
+    },
+    {
+      "tracks": [
+        "steam"
+      ],
+      "outcome": "服务器关闭",
+      "ended": "2021",
+      "source": "https://en.wikipedia.org/wiki/Battleborn",
+      "verification": "manual_unverified",
+      "note": "Gearbox 射击；2021 年关闭服务器。",
+      "id": "steam:394230",
+      "name": "Battleborn"
+    }
+  ],
   "genres": [
     {
       "key": "match3",

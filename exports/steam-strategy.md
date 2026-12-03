@@ -1,6 +1,6 @@
 # Steam 卡牌 / 构筑 / 策略 — 本地分析包
 
-- 生成：2026-12-03T05:30:40+00:00
+- 生成：2026-12-03T14:04:00+00:00
 - 快照：`data/research/steam/2026-12-02.json`（2026-12-02）
 - 游戏：18 款；相关内容：24 条
 
@@ -22,6 +22,16 @@ git pull
 - 价格按 Steam 美区美元显示。
 
 首期快照，暂无对比；下次采集后开始计算变化。
+
+## 失败 / 停用样本（人工录入，待复核）
+
+| 游戏 | 结局 | 时间 | 证据 |
+| --- | --- | --- | --- |
+| Artifact | 停止开发 | 2021 | [来源](https://en.wikipedia.org/wiki/Artifact_(video_game)) |
+| Crucible | 停运 | 2020 | [来源](https://en.wikipedia.org/wiki/Crucible_(video_game)) |
+| Battleborn | 服务器关闭 | 2021 | [来源](https://en.wikipedia.org/wiki/Battleborn) |
+
+这些是人工样本，不是市场统计；引用前先核对来源。
 
 ## 游戏
 

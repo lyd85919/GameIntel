@@ -11,7 +11,7 @@ from gameintel.briefs import load_issues
 from gameintel.radar import load_radar
 from gameintel.research import classify, latest_snapshot, load_track, safe, table
 from gameintel.steam_metrics import load_snapshot
-from gameintel import trends
+from gameintel import trends, failures
 
 ROOT = Path(__file__).resolve().parents[1]
 TERMS = re.compile(r"卡牌|构筑|牌组|策略|战术|战棋|肉鸽|骰子|deck|card|tactic|strategy|rogue|dice", re.I)
@@ -49,7 +49,7 @@ def load_content(root=ROOT):
     return sorted(out, key=lambda x: (x["date"], x["id"]), reverse=True)[:80]
 
 
-def build_pack(snapshot, config, content, snapshot_path, previous=None, previous_date=None):
+def build_pack(snapshot, config, content, snapshot_path, previous=None, previous_date=None, failed_samples=None):
     rows, summary = trends.annotate(
         snapshot.get("games", []),
         (previous or {}).get("games", []),
@@ -95,6 +95,8 @@ def build_pack(snapshot, config, content, snapshot_path, previous=None, previous
         "source_snapshot": str(snapshot_path),
         "snapshot_date": snapshot.get("date"),
         "trend": summary,
+        "collection": {"fetched_at": snapshot.get("fetched_at"), "errors": snapshot.get("errors", [])},
+        "failed_samples": failed_samples or [],
         "scope": {
             "market": "steam",
             "included": ["Card Game", "Deckbuilding", "Card Battler", "Strategy", "Tactics", "Roguelike"],
@@ -163,6 +165,21 @@ def build_markdown(pack):
     lines += [
         "",
         trends.describe(pack.get("trend")),
+    ]
+    if pack.get("failed_samples"):
+        lines += [
+            "",
+            "## 失败 / 停用样本（人工录入，待复核）",
+            "",
+            table(
+                ["游戏", "结局", "时间", "证据"],
+                [[safe(s["name"]), safe(s["outcome"]), safe(s["ended"]), f"[来源]({s['source']})" if s.get("source") else "—"]
+                 for s in pack["failed_samples"]],
+            ),
+            "",
+            "这些是人工样本，不是市场统计；引用前先核对来源。",
+        ]
+    lines += [
         "",
         "## 游戏",
         "",
@@ -190,7 +207,11 @@ def main():
     snapshot_path = args.snapshot or sorted((ROOT / "data/research/steam").glob("????-??-??.json"))[-1]
     snapshot = load_snapshot(snapshot_path)
     previous_date, previous = trends.load_previous(ROOT / "data/research/steam", snapshot.get("date"))
-    pack = build_pack(snapshot, config, load_content(ROOT), snapshot_path.relative_to(ROOT), previous, previous_date)
+    pack = build_pack(
+        snapshot, config, load_content(ROOT), snapshot_path.relative_to(ROOT),
+        previous, previous_date,
+        failures.by_track(failures.load(ROOT), ["steam", "steam-strategy"]),
+    )
     args.output_dir.mkdir(parents=True, exist_ok=True)
     json_path = args.output_dir / "steam-strategy.json"
     md_path = args.output_dir / "steam-strategy.md"

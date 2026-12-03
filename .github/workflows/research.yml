@@ -43,3 +43,5 @@ jobs:
             git commit -m "data: refresh Steam research snapshot and export"
             git push origin HEAD:main
           fi
+      - name: Fail loudly when snapshots are stale
+        run: python -m gameintel.freshness --max-age 2

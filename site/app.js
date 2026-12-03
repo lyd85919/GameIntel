@@ -129,6 +129,7 @@ function researchPct(v){return typeof v==="number"?v+"%":"—"}
 function researchDelta(v){return typeof v==="number"?(v>0?"+":"")+v:"—"}
 function researchRank(v){if(typeof v!=="number")return "—";if(v===0)return "0";return (v>0?"▲":"▼")+Math.abs(v)}
 function researchTrend(t){if(!t||!t.available)return "首期快照，暂无对比；下次采集后开始计算变化。";return "对比 "+t.previous_date+"：新进 "+(t.new||0)+"，掉榜 "+(t.dropped||0)}
+function researchAge(day){if(!day)return null;const t=Date.parse(day+"T00:00:00Z");return Number.isFinite(t)?Math.floor((Date.now()-t)/86400000):null}
 function researchLink(url,label){const a=safeLink(url,label);if(a.tagName==="A")a.className="research-link";return a}
 function researchTable(headers,rows){
  const wrap=el("div",undefined,"table-scroll"),table=el("table",undefined,"research-table");
@@ -141,6 +142,10 @@ function renderResearch(){
  const packs=state.data.research||{},casual=packs.steam_casual,mini=packs.minigame,strategy=packs.steam_strategy;
  $("heading").append(el("h2","品类榜"),el("span",(casual?.snapshot_date||mini?.snapshot_date||"最新")+" 快照"));
  $("coverage").append(el("p","Steam 名次来自 Valve 该标签的 Top Sellers 顺序，只有名次、没有金额；评价数、好评率、当前在线是公开代理指标。本页不提供销量、收入、愿望单或留存。","radar-notice"));
+ const stale=[["Steam 休闲",casual],["小程序",mini],["Steam 策略",strategy]].map(([name,p])=>[name,researchAge(p?.snapshot_date)]).filter(([,age])=>age!==null&&age>2);
+ if(stale.length)$("coverage").append(el("p","数据过期："+stale.map(([n,a])=>n+" 已 "+a+" 天未更新").join("；")+"。","research-warn"));
+ const errorCount=[casual,mini,strategy].reduce((n,p)=>n+((p?.collection?.errors||[]).length),0);
+ if(errorCount)$("coverage").append(el("p","本次采集有 "+errorCount+" 个错误，缺失字段按空值处理。","research-warn"));
  if(!casual&&!mini&&!strategy){$("empty").textContent="研究包尚未生成。运行 make casual 后重新构建站点。";$("empty").hidden=false;return}
  if(casual){
   const block=el("section",undefined,"research-block");
@@ -166,6 +171,7 @@ function renderResearch(){
    const d=el("details",undefined,"research-genre");if(i===0)d.open=true;
    d.append(el("summary",meta.label+" · 消除/二合 "+rows.length+" 款"));
    d.append(el("p",researchTrend(meta.trend),"research-meta"));
+   if(meta.publishers?.length)d.append(el("p","厂商集中度（消除/二合）："+meta.publishers.slice(0,5).map(p=>p.label+" "+p.count+" 款").join("、"),"research-meta"));
    d.append(researchTable(["榜位","游戏","品类","厂商","变化","较上期"],
     rows.map(x=>[researchNumber(x.rank),researchLink(x.url,x.name),x.genre||"—",x.publisher||"—",x.rank_change||"—",x.is_new?"新":researchRank(x.change?.rank_delta)])));
    block.append(d)
@@ -179,6 +185,15 @@ function renderResearch(){
   block.append(el("p",researchTrend(strategy.trend),"research-meta"));
   block.append(researchTable(["游戏","发行","评价","好评率","在线","评价增量","标签"],
    rows.map(x=>[researchLink(x.store_url||("https://store.steampowered.com/app/"+x.app_id+"/"),x.name),x.release_date||"—",researchNumber(x.feedback?.total_reviews),researchPct(x.feedback?.positive_pct),researchNumber(x.feedback?.ccu),researchDelta(x.change?.reviews_delta),(x.tags||[]).slice(0,3).join(", ")||"—"])));
+  $("brief-list").append(block)
+ }
+ const failed=[];const seenFailed=new Set();
+ for(const pack of [strategy,casual])for(const s of pack?.failed_samples||[]){if(!seenFailed.has(s.id)){seenFailed.add(s.id);failed.push(s)}}
+ if(failed.length){
+  const block=el("section",undefined,"research-block");
+  block.append(el("h3","失败 / 停用样本（人工录入，待复核）","research-title"));
+  block.append(el("p","这些是人工样本，不是市场统计；引用前先核对来源。","research-meta"));
+  block.append(researchTable(["游戏","结局","时间","证据"],failed.map(s=>[s.name,s.outcome||"—",s.ended||"—",researchLink(s.source,"来源")])));
   $("brief-list").append(block)
  }
 }

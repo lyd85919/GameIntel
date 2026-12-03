@@ -11,7 +11,7 @@ from pathlib import Path
 
 from gameintel.briefs import load_issues
 from gameintel.radar import load_radar
-from gameintel import trends
+from gameintel import trends, publishers
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "GameIntel/0.1 (public research)"
@@ -148,9 +148,12 @@ def build_pack(snapshot, content, previous=None, previous_date=None):
         )
         summary["previous_date"] = previous_date
         counts = {"direct": 0, "adjacent": 0, "other": 0}
+        direct_rows = []
         for row in rows:
             group = classify(row)
             counts[group] += 1
+            if group == "direct":
+                direct_rows.append(row)
             games.append({
                 "id": f"minigame:{platform}:{row['app_id']}",
                 "name": row["title"],
@@ -163,6 +166,7 @@ def build_pack(snapshot, content, previous=None, previous_date=None):
                 "genre": row.get("genre", ""),
                 "tags": row.get("tags", []),
                 "publisher": row.get("publisher", ""),
+                "publisher_key": publishers.normalize(row.get("publisher", "")),
                 "url": row["url"],
                 "classification": {"group": group},
                 "feedback": {"rank": row["rank"], "rank_change": row.get("change", "")},
@@ -171,7 +175,7 @@ def build_pack(snapshot, content, previous=None, previous_date=None):
                 "change": row.get("change", {}),
                 "is_new": bool(row.get("is_new")),
             })
-        platforms[platform] = {"label": data.get("label", platform), "counts": counts, "genre_counts": data.get("genre_counts", []), "trend": summary}
+        platforms[platform] = {"label": data.get("label", platform), "counts": counts, "genre_counts": data.get("genre_counts", []), "trend": summary, "publishers": publishers.summarize(direct_rows)}
     return {
         "schema_version": 1,
         "track": "minigame-match3",
@@ -179,6 +183,7 @@ def build_pack(snapshot, content, previous=None, previous_date=None):
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "snapshot_date": snapshot.get("date"),
         "trend": {"previous_date": previous_date, "available": previous is not None},
+        "collection": {"fetched_at": snapshot.get("fetched_at"), "errors": snapshot.get("errors", [])},
         "market": "minigame",
         "platforms": platforms,
         "games": games,
@@ -251,6 +256,13 @@ def build_markdown(pack):
                     trends.fmt_rank((g.get("change") or {}).get("rank_delta"))] for g in rows[:30]]),
         ]
         counts = "、".join(f"{g['genre']} {g['count']}" for g in meta["genre_counts"][:8])
+        lines += [""]
+        if meta.get("publishers"):
+            top = "、".join(
+                f"{p['label']} {p['count']} 款（{len(p['variants'])} 个写法）" if len(p["variants"]) > 1 else f"{p['label']} {p['count']} 款"
+                for p in meta["publishers"][:6]
+            )
+            lines.append(f"厂商集中度（消除/二合）：{top}")
         lines += ["", f"品类分布：{counts}"]
     lines += ["", "## 相关内容", ""]
     for item in pack["content"][:30]:

@@ -1,6 +1,6 @@
 # Steam 休闲 / 三消 / 二合 / 模拟经营 — 本地分析包
 
-- 生成：2026-12-03T13:45:20+00:00
+- 生成：2026-12-03T14:04:00+00:00
 - 快照日期：2026-12-03
 - 品类：4 个
 
@@ -112,6 +112,16 @@ Valve 标签 Top Sellers 前 11 名；该标签全量 15,047 款。
 | 6 | Merge Castle: Mansion Puzzles | Dec 9, 2025 | 免费 | 15 | 66% | 8 | — | Casual, Adventure, Puzzle, Exploration |
 | 7 | Fortress Merge | Sep 4, 2026 | 免费 | 37 | 48% | 1 | — | Roguelite, Tower Defense, Auto Battler, Strategy |
 | 8 | Merge Together : Multiplayer Suika Game | Nov 8, 2024 | $0.99 | 27 | 92% | 0 | — | Racing, PvE, Incremental, Puzzle |
+
+## 失败 / 停用样本（人工录入，待复核）
+
+| 游戏 | 结局 | 时间 | 证据 |
+| --- | --- | --- | --- |
+| Artifact | 停止开发 | 2021 | [来源](https://en.wikipedia.org/wiki/Artifact_(video_game)) |
+| Crucible | 停运 | 2020 | [来源](https://en.wikipedia.org/wiki/Crucible_(video_game)) |
+| Battleborn | 服务器关闭 | 2021 | [来源](https://en.wikipedia.org/wiki/Battleborn) |
+
+这些是人工样本，不是市场统计；引用前先核对来源。
 
 ## 建议追问
 

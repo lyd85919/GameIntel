@@ -49,6 +49,9 @@ git pull
 7. **小程序榜位**：榜位是代理指标，不是收入/DAU/留存；微信和抖音口径不同，分开分析；Top N 之外不可见。
 8. **Steam 品类榜**：名次是 Valve 该标签的 Top Sellers 顺序，只有名次没有金额；标签是玩家投票，会混入相邻品类；二合样本是人工种子，不是全市场。
 9. **排除名单**：休闲包按 `exclude_any` 规则排除标签噪声，被排除的游戏写在 `genres[].excluded` 里，原始快照保留，不要当作市场不存在。
+10. **失败样本**：`failed_samples` 是人工录入、待复核的案例，不是市场统计；引用前先核对 `source`。
+11. **厂商归一**：小程序包有 `publisher_key`；原始 `publisher` 保留，集中度按 `publisher_key` 统计，跨平台不能直接合并。
+12. **数据新鲜度**：看 `collection.fetched_at` 和 `snapshot_date`；超过 2 天视为过期，站点和 CI 会标记。
 
 ## 建议输出结构
 

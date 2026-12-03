@@ -15,7 +15,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 from gameintel.steam_metrics import collect as collect_games
-from gameintel import trends
+from gameintel import trends, failures
 
 ROOT = Path(__file__).resolve().parents[1]
 USER_AGENT = "GameIntel/0.1 (public research)"
@@ -178,7 +178,7 @@ def apply_rules(rows, genre):
     return kept, excluded
 
 
-def build_pack(snapshot, config=None, previous=None, previous_date=None):
+def build_pack(snapshot, config=None, previous=None, previous_date=None, failed_samples=None):
     rules = {genre.get("key"): genre for genre in (config or {}).get("genres", [])}
     previous_genres = (previous or {}).get("genres", {})
     genres = []
@@ -246,6 +246,8 @@ def build_pack(snapshot, config=None, previous=None, previous_date=None):
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "snapshot_date": snapshot.get("date"),
         "market": "steam",
+        "collection": {"fetched_at": snapshot.get("fetched_at"), "errors": snapshot.get("errors", [])},
+        "failed_samples": failed_samples or [],
         "genres": genres,
         "scope": {
             "included": ["Match 3 标签", "Cozy 标签", "Management 标签", "二合人工种子"],
@@ -371,6 +373,19 @@ def build_markdown(pack):
                 ] for g in genre["games"]],
             ),
         ]
+    if pack.get("failed_samples"):
+        lines += [
+            "",
+            "## 失败 / 停用样本（人工录入，待复核）",
+            "",
+            table(
+                ["游戏", "结局", "时间", "证据"],
+                [[safe(s["name"]), safe(s["outcome"]), safe(s["ended"]), f"[来源]({s['source']})" if s.get("source") else "—"]
+                 for s in pack["failed_samples"]],
+            ),
+            "",
+            "这些是人工样本，不是市场统计；引用前先核对来源。",
+        ]
     lines += ["", "## 建议追问", ""] + [f"- {q}" for q in pack["questions"]]
     lines += ["", "## 已知缺口", ""] + [f"- {g}" for g in pack["gaps"]]
     return "\n".join(lines) + "\n"
@@ -400,7 +415,8 @@ def main():
                 pass
         save_snapshot(ROOT, snapshot)
     previous_date, previous = trends.load_previous(ROOT / "data/research/steam-casual", snapshot["date"])
-    pack = build_pack(snapshot, config, previous, previous_date)
+    pack = build_pack(snapshot, config, previous, previous_date,
+                      failures.by_track(failures.load(ROOT), ["steam", "steam-casual"]))
     args.output_dir.mkdir(parents=True, exist_ok=True)
     json_path = args.output_dir / "steam-casual.json"
     md_path = args.output_dir / "steam-casual.md"
