@@ -1,5 +1,7 @@
 import json
+import tempfile
 import unittest
+from pathlib import Path
 
 from gameintel.steam_casual import build_markdown, build_pack, parse_search
 
@@ -66,6 +68,15 @@ class SteamCasualTests(unittest.TestCase):
         self.assertIn("人工种子", text)
         self.assertIn("不是收入", text)
         self.assertIn("品类概览", text)
+
+
+    def test_site_build_exposes_research_packs(self):
+        from gameintel.site_build import build
+        with tempfile.TemporaryDirectory() as tmp:
+            build(tmp)
+            doc = json.loads((Path(tmp) / "data.json").read_text(encoding="utf-8"))
+        self.assertIn("steam_casual", doc["research"])
+        self.assertEqual(doc["research"]["steam_casual"]["track"], "steam-casual")
 
 
 if __name__ == "__main__":

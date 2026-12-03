@@ -22,6 +22,22 @@ def load_rows(kind):
         rows.extend(doc["rows"])
     return sorted(rows,key=lambda row: row.get("collected_at",""),reverse=True)
 
+def load_research():
+    packs = {}
+    for key, filename in (
+        ("steam_casual", "steam-casual.json"),
+        ("steam_strategy", "steam-strategy.json"),
+        ("minigame", "minigame-match3.json"),
+    ):
+        path = ROOT / "exports" / filename
+        if not path.exists():
+            continue
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        if doc.get("schema_version") == 1 and doc.get("track"):
+            packs[key] = doc
+    return packs
+
+
 def build(out):
     out = Path(out)
     out.mkdir(parents=True,exist_ok=True)
@@ -47,7 +63,7 @@ def build(out):
     products,product_links=build_products(radar,daily+legacy,media,load_product_config(ROOT))
     data={"schema_version":2,"built_at":datetime.now(timezone.utc).isoformat(timespec="seconds"),
           "editorial":sorted(daily+legacy,key=lambda x:x["date"],reverse=True),
-          "issues":issues,"radar":radar,"products":products,"product_links":product_links,"radar_scope":json.loads((ROOT/"config/radar_scope.json").read_text(encoding="utf-8")),"media":media,"news":[],"snapshots":load_rows("snapshots"),"sources":public_sources}
+          "issues":issues,"radar":radar,"products":products,"product_links":product_links,"radar_scope":json.loads((ROOT/"config/radar_scope.json").read_text(encoding="utf-8")),"media":media,"news":[],"snapshots":load_rows("snapshots"),"sources":public_sources,"research":load_research()}
     (out/"data.json").write_text(json.dumps(data,ensure_ascii=False,allow_nan=False),encoding="utf-8")
     html = (out/"index.html").read_text(encoding="utf-8")
     for name in ("app.js","style.css"):

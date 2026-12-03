@@ -5,9 +5,8 @@ on:
     paths-ignore:
       - 'data/research/**'
       - 'reports/**'
-      - 'exports/**'
   workflow_run:
-    workflows: ["Collect public game intelligence"]
+    workflows: ["Collect public game intelligence", "Build Steam research pack"]
     types: [completed]
     branches: [main]
   workflow_dispatch:
