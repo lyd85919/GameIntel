@@ -16,7 +16,7 @@ jobs:
   research:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -31,6 +31,9 @@ jobs:
       - name: Refresh mini-game rank snapshot and export
         continue-on-error: true
         run: python -m gameintel.minigame
+      - name: Refresh Steam casual genre leaderboards
+        continue-on-error: true
+        run: python -m gameintel.steam_casual
       - name: Persist research artifacts
         run: |
           git config user.name "github-actions[bot]"

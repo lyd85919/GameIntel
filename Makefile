@@ -5,7 +5,7 @@ PYTHON ?= python3
 PORT ?= 8000
 SITE_DIR := .local/site
 
-.PHONY: help test build serve check clean collect media candidates research export minigame
+.PHONY: help test build serve check clean collect media candidates research export minigame casual
 
 help:
 	@echo "make test       运行全部单元测试"
@@ -18,6 +18,7 @@ help:
 	@echo "make research   生成 Steam 卡牌/构筑/策略市场简报（写入 reports/）"
 	@echo "make export     生成 Steam 研究包给 OpenCode（写入 exports/）"
 	@echo "make minigame   生成小程序三消/二合研究包给 OpenCode（写入 exports/）"
+	@echo "make casual     生成 Steam 休闲/三消/二合/模拟经营榜位包（写入 exports/）"
 	@echo "make clean      删除构建产物和 __pycache__"
 
 test:
@@ -52,6 +53,9 @@ export:
 
 minigame:
 	$(PYTHON) -m gameintel.minigame
+
+casual:
+	$(PYTHON) -m gameintel.steam_casual
 
 clean:
 	rm -rf $(SITE_DIR)

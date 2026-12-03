@@ -22,6 +22,7 @@ make candidates  # 收集 PocketGamer / MobileGamer 待审图片候选，写入 
 make research    # 生成 Steam 卡牌/构筑/策略市场简报，写入 reports/
 make export      # 生成 Steam 研究包给 OpenCode，写入 exports/
 make minigame    # 生成小程序三消/二合研究包给 OpenCode，写入 exports/
+make casual      # 生成 Steam 休闲/三消/二合/模拟经营榜位包，写入 exports/
 make clean    # 清理构建产物和 __pycache__
 ```
 

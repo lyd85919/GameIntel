@@ -17,8 +17,11 @@ git pull
 | `exports/steam-strategy.md` | 同一份数据的可读版 |
 | `exports/minigame-match3.json` | 小程序三消/二合榜位包：微信/抖音、榜位、品类、厂商、变化 |
 | `exports/minigame-match3.md` | 同一份数据的可读版 |
+| `exports/steam-casual.json` | Steam 休闲包：三消/Cozy/模拟经营/二合的品类榜位、评价、在线 |
+| `exports/steam-casual.md` | 同一份数据的可读版 |
 | `reports/steam-strategy-YYYY-MM-DD.md` | 云端生成的 Steam 市场简报 |
 | `reports/minigame-match3-YYYY-MM-DD.md` | 云端生成的小程序榜位简报 |
+| `reports/steam-casual-YYYY-MM-DD.md` | 云端生成的 Steam 休闲品类简报 |
 
 ## 分析规则
 
@@ -32,6 +35,7 @@ git pull
 5. **每条结论带证据**：引用 `game.id`、`store_url` 或 `content[].url`。
 6. **样本偏差要写出来**：种子偏知名作品 + 本地新品，不代表全市场。
 7. **小程序榜位**：榜位是代理指标，不是收入/DAU/留存；微信和抖音口径不同，分开分析；Top N 之外不可见。
+8. **Steam 品类榜**：名次是 Valve 该标签的 Top Sellers 顺序，只有名次没有金额；标签是玩家投票，会混入相邻品类；二合样本是人工种子，不是全市场。
 
 ## 建议输出结构
 
@@ -87,4 +91,18 @@ git pull
 5) 每条结论引用 game.id 或 content.url；
 6) 单独列出数据缺口（榜位不是收入/DAU）。
 不要编造下载、收入、留存或买量数据。
+```
+
+## Steam 休闲品类提示词
+
+```text
+读 exports/steam-casual.json 和 docs/OPENCODE.md。
+围绕 Steam 的休闲品类做一份分析：
+1) 三消、Cozy、模拟经营、二合分开看，不要合并成一个“休闲市场”；
+2) 每个品类内，老游戏和新游戏的名次、评价数、在线差多少；
+3) 品类之间的重叠（同一游戏出现在多个品类）说明什么；
+4) 机会、风险和反例；
+5) 每条结论引用 game.id 和品类 key；
+6) 单独列出数据缺口：名次不是营收，标签会混入相邻品类，二合是人工种子。
+不要用评价数推算销量，也不要编造收入、愿望单或留存。
 ```

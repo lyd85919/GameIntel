@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "track": "steam-casual",
+  "title": "Steam 休闲 / 三消 / 二合 / 模拟经营",
+  "genres": [
+    {
+      "key": "match3",
+      "label": "三消 / Match 3",
+      "tag_id": 1665,
+      "limit": 15
+    },
+    {
+      "key": "cozy",
+      "label": "Cozy / 放松",
+      "tag_id": 97376,
+      "limit": 15
+    },
+    {
+      "key": "management",
+      "label": "模拟经营 / Management",
+      "tag_id": 12472,
+      "limit": 15
+    },
+    {
+      "key": "merge",
+      "label": "二合 / Merge（人工种子）",
+      "tag_id": null,
+      "app_ids": [
+        1446930,
+        4572790,
+        3519530,
+        2671970,
+        3114470,
+        4126660,
+        4636030,
+        3239840
+      ]
+    }
+  ]
+}

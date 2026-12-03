@@ -28,6 +28,7 @@ make research
 ```sh
 make export       # Steam 卡牌/构筑/策略
 make minigame     # 小程序三消/二合
+make casual       # Steam 休闲/三消/二合/模拟经营
 ```
 
-生成 `exports/steam-strategy.json` 和 `exports/minigame-match3.json`（以及同名 `.md`）。本地 `git pull` 后交给 OpenCode 分析，规则见 [docs/OPENCODE.md](docs/OPENCODE.md)。
+生成 `exports/steam-strategy.json`、`exports/minigame-match3.json` 和 `exports/steam-casual.json`（以及同名 `.md`）。本地 `git pull` 后交给 OpenCode 分析，规则见 [docs/OPENCODE.md](docs/OPENCODE.md)。

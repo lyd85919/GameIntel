@@ -1,0 +1,2232 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-03T00:51:31+00:00",
+  "genres": {
+    "match3": {
+      "key": "match3",
+      "label": "三消 / Match 3",
+      "tag_id": 1665,
+      "source": "valve_tag_top_sellers",
+      "total_count": 1752,
+      "rows": [
+        {
+          "app_id": 329110,
+          "name": "Gems of War - Puzzle RPG",
+          "type": "game",
+          "release_date": "Nov 20, 2014",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "Infinity Plus 2"
+          ],
+          "publishers": [
+            "505 Games"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Casual",
+            "RPG",
+            "Strategy",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Gems of War is a Match-3 RPG from the original creators of Puzzle Quest! Start your RPG journey and fight puzzle battles through hundreds of quests, or build your army of troops and go to war in strategic PVP match-3 combat!",
+          "store_url": "https://store.steampowered.com/app/329110/",
+          "ccu": 583,
+          "tags": [
+            "Free to Play",
+            "Match 3",
+            "Puzzle",
+            "Card Game",
+            "PvE",
+            "Strategy RPG",
+            "PvP",
+            "Turn-Based Strategy",
+            "RPG",
+            "Strategy",
+            "2D",
+            "Turn-Based Combat"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 75,
+          "total_reviews": 4889,
+          "recent_positive_pct": 81,
+          "recent_reviews": 48,
+          "rank": 1
+        },
+        {
+          "app_id": 3236710,
+          "name": "Puzzle Quest: Immortal Edition",
+          "type": "game",
+          "release_date": "Sep 18, 2025",
+          "coming_soon": false,
+          "price": "$11.99",
+          "developers": [
+            "Infinity Plus 2"
+          ],
+          "publishers": [
+            "505 Games"
+          ],
+          "genres": [
+            "Action",
+            "Casual",
+            "RPG"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Puzzle Quest: Immortal Edition combines the classic match 3 puzzle game with deep level role playing. Match 3 or more gems in a row to gain mana used to cast spells, battle opponents, collect items and rewards, and advance in the quests collected from nearly 20 years!",
+          "store_url": "https://store.steampowered.com/app/3236710/",
+          "ccu": 19,
+          "tags": [
+            "Casual",
+            "Action",
+            "Puzzle",
+            "Match 3",
+            "RPG",
+            "Medieval",
+            "2D",
+            "Colorful",
+            "Hand-drawn",
+            "Fantasy",
+            "Singleplayer",
+            "Class-Based"
+          ],
+          "review_score": "Mostly Positive",
+          "positive_pct": 77,
+          "total_reviews": 537,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 2
+        },
+        {
+          "app_id": 1946560,
+          "name": "sobosuba",
+          "type": "game",
+          "release_date": "Aug 14, 2026",
+          "coming_soon": false,
+          "price": "$3.99",
+          "developers": [
+            "keepeetron"
+          ],
+          "publishers": [
+            "keepeetron"
+          ],
+          "genres": [
+            "Casual",
+            "Indie"
+          ],
+          "platforms": [
+            "Windows",
+            "Linux"
+          ],
+          "short_description": "sobosuba is a merge game with ultra-squishy soft-body physics. Satisfying and relaxing -but strategy, tricks, and skill matter for chasing high scores.",
+          "store_url": "https://store.steampowered.com/app/1946560/",
+          "ccu": 230,
+          "tags": [
+            "Falling Blocks",
+            "Physics",
+            "Match 3",
+            "Puzzle",
+            "Arcade",
+            "Relaxing",
+            "2D",
+            "Score Attack",
+            "Casual",
+            "Colorful",
+            "Stylized",
+            "Minimalist"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 98,
+          "total_reviews": 905,
+          "recent_positive_pct": 98,
+          "recent_reviews": 510,
+          "rank": 3
+        },
+        {
+          "app_id": 2113350,
+          "name": "Heartspell: Horizon Academy",
+          "type": "game",
+          "release_date": "Nov 21, 2025",
+          "coming_soon": false,
+          "price": "$9.99",
+          "developers": [
+            "Dire Kitten Games"
+          ],
+          "publishers": [
+            "Dire Kitten Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Date wizards, match gems, and level up in this match-3 visual novel with a lot of heart and a little spice. Form deep relationships with faeries, sirens and werewolves, each with their own endearing personalities and challenges. Make choices that affect your relationships, and their destinies.",
+          "store_url": "https://store.steampowered.com/app/2113350/",
+          "ccu": 5,
+          "tags": [
+            "Story Rich",
+            "Visual Novel",
+            "Dating Sim",
+            "Romance",
+            "Choices Matter",
+            "Interactive Fiction",
+            "Cute",
+            "Funny",
+            "Magic",
+            "Casual",
+            "Match 3",
+            "LGBTQ+"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 96,
+          "total_reviews": 129,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 4
+        },
+        {
+          "app_id": 234330,
+          "name": "MARVEL Puzzle Quest",
+          "type": "game",
+          "release_date": "Dec 5, 2013",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            " Infinity Plus 2"
+          ],
+          "publishers": [
+            "505 Go Inc",
+            "505 Games"
+          ],
+          "genres": [
+            "Casual",
+            "RPG",
+            "Strategy",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Collect Marvel characters and upgrade your unstoppable squad in this epic Super Hero Puzzle RPG! Fight on the tactical Match-3 board where every move is crucial, and master head-to-head PvP tournaments alongside high-stakes events all year round!",
+          "store_url": "https://store.steampowered.com/app/234330/",
+          "ccu": 292,
+          "tags": [
+            "Puzzle",
+            "Match 3",
+            "Free to Play",
+            "Superhero",
+            "RPG",
+            "Turn-Based",
+            "2D",
+            "Turn-Based Combat",
+            "Collectathon",
+            "PvE",
+            "Casual",
+            "Asynchronous Multiplayer"
+          ],
+          "review_score": "Mixed",
+          "positive_pct": 62,
+          "total_reviews": 2742,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 5
+        },
+        {
+          "app_id": 2364580,
+          "name": "Titanium Court",
+          "type": "game",
+          "release_date": "Apr 23, 2026",
+          "coming_soon": false,
+          "price": "$14.99",
+          "developers": [
+            "AP Thomson"
+          ],
+          "publishers": [
+            "Fellow Traveller"
+          ],
+          "genres": [
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "A critically-acclaimed surreal masterpiece. This is how AP Thomson would describe Titanium Court if not for the curse he bears as punishment for his hubris. Instead he can only use the crudest of terms and so he describes Titanium Court as &quot;a clever ploy to trick gamers into reading my book.&quot; Yuck!",
+          "store_url": "https://store.steampowered.com/app/2364580/",
+          "ccu": 44,
+          "tags": [
+            "Surreal",
+            "Funny",
+            "Match 3",
+            "Tower Defense",
+            "Strategy"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 94,
+          "total_reviews": 1337,
+          "recent_positive_pct": 93,
+          "recent_reviews": 135,
+          "rank": 6
+        },
+        {
+          "app_id": 3330,
+          "name": "Zuma Deluxe",
+          "type": "game",
+          "release_date": "Aug 30, 2006",
+          "coming_soon": false,
+          "price": "$0.99",
+          "developers": [
+            "PopCap Games, Inc."
+          ],
+          "publishers": [
+            "PopCap Games, Inc.",
+            "Electronic Arts"
+          ],
+          "genres": [
+            "Casual"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Deep in the jungle lie hidden temples bursting with traps and trickery, and it's up to you to uncover their treasures. Fire magical balls from your stone frog idol to make matches of three or more and clear the deadly chain before it reaches the golden skull.",
+          "store_url": "https://store.steampowered.com/app/3330/",
+          "ccu": 586,
+          "tags": [
+            "Match 3",
+            "Puzzle",
+            "Arcade",
+            "2D",
+            "Strategy"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 95,
+          "total_reviews": 2844,
+          "recent_positive_pct": 92,
+          "recent_reviews": 104,
+          "rank": 7
+        },
+        {
+          "app_id": 78000,
+          "name": "Bejeweled® 3",
+          "type": "game",
+          "release_date": "Dec 7, 2010",
+          "coming_soon": false,
+          "price": "$0.99",
+          "developers": [
+            "PopCap Games, Inc."
+          ],
+          "publishers": [
+            "PopCap Games, Inc.",
+            "Electronic Arts"
+          ],
+          "genres": [
+            "Casual",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "The biggest, brightest Bejeweled ever! Discover all-new ways to play the world’s #1 puzzle game. Find your perfect match with 8 breathtaking game modes that meet all your moods.",
+          "store_url": "https://store.steampowered.com/app/78000/",
+          "ccu": 421,
+          "tags": [
+            "Puzzle",
+            "Casual",
+            "Match 3",
+            "Singleplayer",
+            "Strategy"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 95,
+          "total_reviews": 4036,
+          "recent_positive_pct": 92,
+          "recent_reviews": 57,
+          "rank": 8
+        },
+        {
+          "app_id": 1380410,
+          "name": "Puzzle Quest 3",
+          "type": "game",
+          "release_date": "May 30, 2023",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "Infinity Plus 2"
+          ],
+          "publishers": [
+            "505 Games"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Casual",
+            "RPG",
+            "Strategy",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "The original Match-3 RPG returns with an all-new adventure, bringing the classic combination of strategic puzzle battles with epic monsters, unique hero classes, and rich fantasy stories.",
+          "store_url": "https://store.steampowered.com/app/1380410/",
+          "ccu": 45,
+          "tags": [
+            "RPG",
+            "Match 3",
+            "Strategy",
+            "Puzzle",
+            "Turn-Based Tactics",
+            "Free to Play",
+            "Casual",
+            "Cartoony",
+            "Loot",
+            "Adventure",
+            "Turn-Based Strategy",
+            "3D"
+          ],
+          "review_score": "Mixed",
+          "positive_pct": 53,
+          "total_reviews": 920,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 9
+        },
+        {
+          "app_id": 2370000,
+          "name": "Lumines Arise",
+          "type": "game",
+          "release_date": "Nov 11, 2025",
+          "coming_soon": false,
+          "price": "$27.99",
+          "developers": [
+            "Enhance",
+            "Monstars Inc."
+          ],
+          "publishers": [
+            "Enhance"
+          ],
+          "genres": [
+            "Action",
+            "Casual",
+            "Indie"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "A mind-blowing, fiendishly addictive reinvention of the puzzle classic Lumines from the creators of Tetris® Effect: Connected, where sound pulses through your body, mind, and every block you place, triggering dazzling visuals synched to the driving beat of an infectious, eclectic soundtrack.",
+          "store_url": "https://store.steampowered.com/app/2370000/",
+          "ccu": 13,
+          "tags": [
+            "Puzzle",
+            "Falling Blocks",
+            "Emotional",
+            "Singleplayer",
+            "Multiplayer"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 93,
+          "total_reviews": 877,
+          "recent_positive_pct": 84,
+          "recent_reviews": 13,
+          "rank": 10
+        },
+        {
+          "app_id": 3310,
+          "name": "Chuzzle Deluxe",
+          "type": "game",
+          "release_date": "Aug 30, 2006",
+          "coming_soon": false,
+          "price": "$0.99",
+          "developers": [
+            "PopCap Games, Inc."
+          ],
+          "publishers": [
+            "PopCap Games, Inc.",
+            "Electronic Arts"
+          ],
+          "genres": [
+            "Casual"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Drag the rows of fuzzy Chuzzles up and down, left and right, to match colors, and they'll pop and return to their test-tube home. Choose from four play modes and two difficulty levels.",
+          "store_url": "https://store.steampowered.com/app/3310/",
+          "ccu": 73,
+          "tags": [
+            "Casual",
+            "Puzzle",
+            "Match 3",
+            "Cute",
+            "Singleplayer"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 93,
+          "total_reviews": 1512,
+          "recent_positive_pct": 84,
+          "recent_reviews": 19,
+          "rank": 11
+        },
+        {
+          "app_id": 4561890,
+          "name": "Pastry Pile Up",
+          "type": "game",
+          "release_date": "Nov 30, 2026",
+          "coming_soon": false,
+          "price": "$6.79",
+          "developers": [
+            "RAF Games"
+          ],
+          "publishers": [
+            "RAF Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Drop and merge pastries to create bigger, more delicious treats! Serve your sweet creations to adorable cat customers to earn coins. Use your coins to fully customize your cozy bakery, and compete on the global leaderboard to achieve the highest score.",
+          "store_url": "https://store.steampowered.com/app/4561890/",
+          "ccu": 6,
+          "tags": [
+            "Decorating",
+            "Match 3",
+            "Shop Keeper",
+            "Puzzle",
+            "Point & Click"
+          ],
+          "review_score": "Positive",
+          "positive_pct": 100,
+          "total_reviews": 13,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 12
+        },
+        {
+          "app_id": 5565180,
+          "name": "Jixo 7: Furry Friends Collector's Edition",
+          "type": "game",
+          "release_date": "Dec 2, 2026",
+          "coming_soon": false,
+          "price": "$7.99",
+          "developers": [
+            "MixoGames Ltd."
+          ],
+          "publishers": [
+            "MixoGames Ltd."
+          ],
+          "genres": [
+            "Casual"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Meet adorable animals through jigsaws, hidden-object scenes, logic challenges, and picture puzzles.",
+          "store_url": "https://store.steampowered.com/app/5565180/",
+          "ccu": 4,
+          "tags": [
+            "Casual",
+            "Point &amp; Click",
+            "Puzzle",
+            "Hidden Object",
+            "Mahjong",
+            "Match 3",
+            "2D",
+            "Colorful",
+            "Realistic",
+            "Family Friendly",
+            "Logic",
+            "Nature"
+          ],
+          "review_score": "1 user reviews",
+          "positive_pct": null,
+          "total_reviews": null,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 13
+        },
+        {
+          "app_id": 3620,
+          "name": "Zuma's Revenge!",
+          "type": "game",
+          "release_date": "Sep 15, 2009",
+          "coming_soon": false,
+          "price": "$0.99",
+          "developers": [
+            "PopCap Games, Inc."
+          ],
+          "publishers": [
+            "PopCap Games, Inc.",
+            "Electronic Arts"
+          ],
+          "genres": [
+            "Action",
+            "Casual"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "An irresistible force has taken our fearless frog to an island where the puzzle-action of Zuma has evolved in amazing ways… but evil spirits and tenacious tiki bosses rule the land! Survive by firing stone spheres to destroy the deadly stream of balls. Conquer over 60 levels!",
+          "store_url": "https://store.steampowered.com/app/3620/",
+          "ccu": 194,
+          "tags": [
+            "Casual",
+            "Action",
+            "Singleplayer",
+            "Puzzle",
+            "Match 3",
+            "Classic",
+            "Arcade",
+            "Family Friendly",
+            "Difficult",
+            "Addictive",
+            "Indie",
+            "2D"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 94,
+          "total_reviews": 1561,
+          "recent_positive_pct": 91,
+          "recent_reviews": 37,
+          "rank": 14
+        },
+        {
+          "app_id": 3760230,
+          "name": "Sherlock: Hidden Object & Match-3 Mystery",
+          "type": "game",
+          "release_date": "Jul 28, 2025",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "G5 Entertainment AB"
+          ],
+          "publishers": [
+            "G5 Entertainment AB"
+          ],
+          "genres": [
+            "Casual",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Explore familiar stories with Sherlock Holmes! Solve mysteries, find hidden objects, and play match-3 puzzles to restore classic tales. Join clans, take part in events, and uncover secrets across hundreds of detailed levels — the magnifying glass is in your hands!",
+          "store_url": "https://store.steampowered.com/app/3760230/",
+          "ccu": 78,
+          "tags": [
+            "Casual",
+            "Puzzle",
+            "Hidden Object",
+            "Match 3",
+            "Detective",
+            "Mystery",
+            "Story Rich",
+            "Adventure",
+            "2D",
+            "Colorful",
+            "Atmospheric",
+            "Historical"
+          ],
+          "review_score": "Mostly Positive",
+          "positive_pct": 66,
+          "total_reviews": 360,
+          "recent_positive_pct": 75,
+          "recent_reviews": 28,
+          "rank": 15
+        }
+      ]
+    },
+    "cozy": {
+      "key": "cozy",
+      "label": "Cozy / 放松",
+      "tag_id": 97376,
+      "source": "valve_tag_top_sellers",
+      "total_count": 7828,
+      "rows": [
+        {
+          "app_id": 4019220,
+          "name": "Dressmaker",
+          "type": "game",
+          "release_date": "Sep 21, 2026",
+          "coming_soon": false,
+          "price": "$11.99",
+          "developers": [
+            "Cozy Lives"
+          ],
+          "publishers": [
+            "Free Lives"
+          ],
+          "genres": [
+            "Casual",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Become a dressmaker! Choose fabric, cut out pattern pieces and sew them all together to make the dresses of your dreams - in this cozy crafting game, inspired by real dressmaking.",
+          "store_url": "https://store.steampowered.com/app/4019220/",
+          "ccu": 11861,
+          "tags": [
+            "Crafting",
+            "Design & Illustration",
+            "Cozy",
+            "Job Simulator",
+            "Simulation"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 99,
+          "total_reviews": 22335,
+          "recent_positive_pct": 99,
+          "recent_reviews": 11324,
+          "rank": 1
+        },
+        {
+          "app_id": 5472080,
+          "name": "SHRED A BILLION",
+          "type": "game",
+          "release_date": "Nov 24, 2026",
+          "coming_soon": false,
+          "price": "$5.59",
+          "developers": [
+            "ImSoTiredStudio"
+          ],
+          "publishers": [
+            "LightTriadGames"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "SHRED A BILLION is a first-person incremental game about a mountain of money! Grab bills by hand, scoop them with a bucket, level up and feed a billion dollars to the shredder. Only 999,999,999 bills left to go!",
+          "store_url": "https://store.steampowered.com/app/5472080/",
+          "ccu": 1866,
+          "tags": [
+            "Casual",
+            "Incremental",
+            "Idler",
+            "Co-op",
+            "First-Person"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 96,
+          "total_reviews": 2288,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 2
+        },
+        {
+          "app_id": 4414620,
+          "name": "Book Nook",
+          "type": "game",
+          "release_date": "Dec 1, 2026",
+          "coming_soon": false,
+          "price": "$7.99",
+          "developers": [
+            "Malapata Studio"
+          ],
+          "publishers": [
+            "Malapata Studio",
+            "Wings"
+          ],
+          "genres": [
+            "Casual"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Build miniature diorama scenes, piece by piece. Complete beautiful book nooks as you place furniture, decorations, and small details. Relax and enjoy the peaceful satisfaction of every detail falling into place, as you discover more about each moment in time.",
+          "store_url": "https://store.steampowered.com/app/4414620/",
+          "ccu": 285,
+          "tags": [
+            "Casual",
+            "Puzzle",
+            "3D",
+            "Colorful",
+            "Cute"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 92,
+          "total_reviews": 122,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 3
+        },
+        {
+          "app_id": 2495100,
+          "name": "Hello Kitty Island Adventure",
+          "type": "game",
+          "release_date": "Jan 30, 2025",
+          "coming_soon": false,
+          "price": "$19.99",
+          "developers": [
+            "Sunblink"
+          ],
+          "publishers": [
+            "Sunblink"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Casual",
+            "Indie",
+            "RPG",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Embark on a cozy, open-world adventure with Hello Kitty and Friends. Befriend beloved characters as you explore and restore a mysterious island, solve ancient puzzles, cook delicious dishes, customize yourself and your cabins, and so much more.",
+          "store_url": "https://store.steampowered.com/app/2495100/",
+          "ccu": 1217,
+          "tags": [
+            "Cozy",
+            "Open World",
+            "Cute",
+            "Adventure",
+            "Simulation"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 93,
+          "total_reviews": 6555,
+          "recent_positive_pct": 97,
+          "recent_reviews": 384,
+          "rank": 4
+        },
+        {
+          "app_id": 4253570,
+          "name": "Reshine",
+          "type": "game",
+          "release_date": "Nov 26, 2026",
+          "coming_soon": false,
+          "price": "$7.99",
+          "developers": [
+            "Quite OK Games"
+          ],
+          "publishers": [
+            "Quite OK Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Gently restore old objects by cleaning away layers of dust, rust, and time. Reshine is a minimalistic, relaxing experience: use a range of tools to watch years of grime disappear before your eyes. No management, no pressure - just you and the satisfaction of bringing vintage treasures back to life.",
+          "store_url": "https://store.steampowered.com/app/4253570/",
+          "ccu": null,
+          "tags": [
+            "Cleaning",
+            "Relaxing",
+            "Casual",
+            "Atmospheric",
+            "Cozy"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 95,
+          "total_reviews": 1600,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 5
+        },
+        {
+          "app_id": 4110770,
+          "name": "Apple Crumble",
+          "type": "game",
+          "release_date": "Dec 2, 2026",
+          "coming_soon": false,
+          "price": "$8.99",
+          "developers": [
+            "Happy Broccoli Games"
+          ],
+          "publishers": [
+            "Happy Broccoli Games"
+          ],
+          "genres": [
+            "Adventure",
+            "Casual",
+            "Indie"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ],
+          "short_description": "It’s your grandma’s 84th birthday and no one in your family wants to celebrate. It’s up to you to make it her best birthday yet, don’t worry about the strange man in your bedroom. A new creepy-cozy mystery thriller from the creators of Duck Detective.",
+          "store_url": "https://store.steampowered.com/app/4110770/",
+          "ccu": 106,
+          "tags": [
+            "Adventure",
+            "Story Rich",
+            "Mystery",
+            "Walking Simulator",
+            "Indie"
+          ],
+          "review_score": "Mixed",
+          "positive_pct": 69,
+          "total_reviews": 46,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 6
+        },
+        {
+          "app_id": 4264000,
+          "name": "Orion Blue",
+          "type": "game",
+          "release_date": "Nov 29, 2026",
+          "coming_soon": false,
+          "price": "$15.29",
+          "developers": [
+            "EXLIX"
+          ],
+          "publishers": [
+            "EXLIX"
+          ],
+          "genres": [
+            "Adventure",
+            "Casual",
+            "Indie",
+            "RPG",
+            "Simulation",
+            "Sports"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Orion Blue is a cozy fishing life game set on a beautiful ocean planet. Catch fish, turn your catch into furniture and tools, and make friends with the locals. Fish by hand, or relax and let the game progress with Idle Mode. Build a life of your own on this peaceful planet.",
+          "store_url": "https://store.steampowered.com/app/4264000/",
+          "ccu": 556,
+          "tags": [
+            "Cozy",
+            "Life Sim",
+            "Pixel Graphics",
+            "Fishing",
+            "Crafting",
+            "Relaxing",
+            "Idler",
+            "Farming Sim",
+            "Cute",
+            "Decorating",
+            "Romance",
+            "Desktop Companion"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 80,
+          "total_reviews": 125,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 7
+        },
+        {
+          "app_id": 4493130,
+          "name": "Ski-E-O! Ski Resort Tycoon",
+          "type": "game",
+          "release_date": "Nov 12, 2026",
+          "coming_soon": false,
+          "price": "$19.99",
+          "developers": [
+            "Falling Damage Games"
+          ],
+          "publishers": [
+            "Falling Damage Games"
+          ],
+          "genres": [
+            "Simulation",
+            "Strategy",
+            "Early Access"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "You're the Ski-E-O - build the cozy ski resort of your dreams in this management tycoon game. Adapt to ever-changing weather, paint trails, build lifts, and place the lodges and après bars that keep thousands of skiers warm, fed, and happy.",
+          "store_url": "https://store.steampowered.com/app/4493130/",
+          "ccu": 924,
+          "tags": [
+            "Early Access",
+            "Management",
+            "Simulation",
+            "Building",
+            "Funny"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 97,
+          "total_reviews": 940,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 8
+        },
+        {
+          "app_id": 5228920,
+          "name": "Brick by Brick: Tidy Up the Small Town!",
+          "type": "game",
+          "release_date": "Oct 15, 2026",
+          "coming_soon": false,
+          "price": "$4.95",
+          "developers": [
+            "PaperPixel Games"
+          ],
+          "publishers": [
+            "PaperPixel Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Brick By Brick is a relaxing tidy-up game you can play solo or co-op with up to 5 players. Collect, sort, and place 18,490 bricks to rebuild a charming town. Unlock helpful abilities and watch scattered piles become finished buildings. One brick at a time!",
+          "store_url": "https://store.steampowered.com/app/5228920/",
+          "ccu": 2090,
+          "tags": [
+            "Casual",
+            "Simulation",
+            "Incremental",
+            "Online Co-Op",
+            "Organizing"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 90,
+          "total_reviews": 1903,
+          "recent_positive_pct": 92,
+          "recent_reviews": 1117,
+          "rank": 9
+        },
+        {
+          "app_id": 5061290,
+          "name": "Roll for Order: Sort Every Set!",
+          "type": "game",
+          "release_date": "Dec 1, 2026",
+          "coming_soon": false,
+          "price": "$5.39",
+          "developers": [
+            "Frost Luna Studio",
+            "Frost Earth Studio"
+          ],
+          "publishers": [
+            "Frost Luna Studio",
+            "Frost Earth Studio"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "A cozy first-person sorting game set in a cluttered 1980s basement. Find thousands of scattered dice, identify their sets and return each one to the correct display. Play solo or in co-op, choose a fantasy class and unlock magical powers that make sorting easier.",
+          "store_url": "https://store.steampowered.com/app/5061290/",
+          "ccu": 340,
+          "tags": [
+            "Organizing",
+            "Relaxing",
+            "Cozy",
+            "Casual",
+            "Dice"
+          ],
+          "review_score": "Positive",
+          "positive_pct": 100,
+          "total_reviews": 23,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 10
+        },
+        {
+          "app_id": 5133900,
+          "name": "Can 'Em All",
+          "type": "game",
+          "release_date": "Oct 30, 2026",
+          "coming_soon": false,
+          "price": "$6.99",
+          "developers": [
+            "LuisDev"
+          ],
+          "publishers": [
+            "LuisDev"
+          ],
+          "genres": [
+            "Action",
+            "Indie",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "A juicy first-person incremental game about turning cute creatures into cans. Kill them, collect their bodies, can them, and sell them. Make money, upgrade your weapons and machines, and produce more and more.",
+          "store_url": "https://store.steampowered.com/app/5133900/",
+          "ccu": 1111,
+          "tags": [
+            "Simulation",
+            "Incremental",
+            "Action",
+            "Strategy",
+            "Gore"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 97,
+          "total_reviews": 3130,
+          "recent_positive_pct": 97,
+          "recent_reviews": 3868,
+          "rank": 11
+        },
+        {
+          "app_id": 4025700,
+          "name": "Heartopia",
+          "type": "game",
+          "release_date": "Jan 16, 2026",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "XD"
+          ],
+          "publishers": [
+            "XD"
+          ],
+          "genres": [
+            "Casual",
+            "Simulation",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Welcome to Heartopia, a multiplayer life simulation game crafted for creativity, freedom, and peace. Build your dream home, explore a wide range of hobbies, and forge warm connections with friends in a town full of endless possibilities.",
+          "store_url": "https://store.steampowered.com/app/4025700/",
+          "ccu": 5159,
+          "tags": [
+            "Free to Play",
+            "Life Sim",
+            "Multiplayer",
+            "Cute",
+            "Artificial Intelligence",
+            "Casual",
+            "Relaxing",
+            "Character Customization",
+            "Simulation",
+            "City Builder",
+            "Cozy",
+            "Cartoony"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 62,
+          "total_reviews": 8922,
+          "recent_positive_pct": 90,
+          "recent_reviews": 2370,
+          "rank": 12
+        },
+        {
+          "app_id": 2707930,
+          "name": "Palia",
+          "type": "game",
+          "release_date": "Mar 25, 2024",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "Singularity 6 Corporation"
+          ],
+          "publishers": [
+            "Singularity 6 Corporation"
+          ],
+          "genres": [
+            "Adventure",
+            "Casual",
+            "Indie",
+            "RPG",
+            "Simulation",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Discover a welcoming world in Palia, a free-to-play fantasy life sim adventure where you can craft, explore, and create the life and home of your dreams. With nearly endless ways to make Palia your home, you’ll find relaxation and joy in every corner of this vibrant, heartwarming world.",
+          "store_url": "https://store.steampowered.com/app/2707930/",
+          "ccu": 3289,
+          "tags": [
+            "Free to Play",
+            "Multiplayer",
+            "Life Sim",
+            "Cozy",
+            "Farming Sim",
+            "Exploration",
+            "Building",
+            "Crafting",
+            "Relaxing",
+            "Online Co-Op",
+            "Casual",
+            "Cute"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 88,
+          "total_reviews": 28017,
+          "recent_positive_pct": 88,
+          "recent_reviews": 611,
+          "rank": 13
+        },
+        {
+          "app_id": 3687090,
+          "name": "Dice Hoarder",
+          "type": "game",
+          "release_date": "Nov 13, 2026",
+          "coming_soon": false,
+          "price": "$5.99",
+          "developers": [
+            "DieCorp Games"
+          ],
+          "publishers": [
+            "DieCorp Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Dice Hoarder is a cozy organizing game where you restock a mysterious dice shop. Sort every die in the shop, match them into complete seven-piece sets, and uncover what is hidden behind your new job.",
+          "store_url": "https://store.steampowered.com/app/3687090/",
+          "ccu": 1152,
+          "tags": [
+            "Casual",
+            "Organizing",
+            "Relaxing",
+            "Collectathon",
+            "Cozy"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 97,
+          "total_reviews": 2122,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 14
+        },
+        {
+          "app_id": 3812600,
+          "name": "ReStory: Chill Electronics Repairs",
+          "type": "game",
+          "release_date": "Aug 6, 2026",
+          "coming_soon": false,
+          "price": "$19.99",
+          "developers": [
+            "Mandragora"
+          ],
+          "publishers": [
+            "tinyBuild"
+          ],
+          "genres": [
+            "Indie",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Run a quaint electronics repair shop in mid-2000s Tokyo. Grow your business by carefully restoring iconic video game consoles, cell phones, music players, and other nostalgic devices. Talk to customers, hear their stories, and see how your decisions impact both their lives and your shop.",
+          "store_url": "https://store.steampowered.com/app/3812600/",
+          "ccu": 858,
+          "tags": [
+            "Job Simulator",
+            "Cozy",
+            "Management",
+            "Singleplayer",
+            "Economy"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 95,
+          "total_reviews": 8619,
+          "recent_positive_pct": 98,
+          "recent_reviews": 6260,
+          "rank": 15
+        }
+      ]
+    },
+    "management": {
+      "key": "management",
+      "label": "模拟经营 / Management",
+      "tag_id": 12472,
+      "source": "valve_tag_top_sellers",
+      "total_count": 15047,
+      "rows": [
+        {
+          "app_id": 602960,
+          "name": "Barotrauma",
+          "type": "game",
+          "release_date": "Mar 13, 2023",
+          "coming_soon": false,
+          "price": "$17.49",
+          "developers": [
+            "FakeFish",
+            "Undertow Games"
+          ],
+          "publishers": [
+            "Daedalic Entertainment"
+          ],
+          "genres": [
+            "Action",
+            "Indie",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ],
+          "short_description": "Barotrauma is a 2D co-op submarine simulator – in space, with survival horror and RPG elements. Steer your submarine, complete missions, fight monsters, fix leaks, operate machinery, man the guns and craft items, and stay alert: danger in Barotrauma doesn’t announce itself!",
+          "store_url": "https://store.steampowered.com/app/602960/",
+          "ccu": 7168,
+          "tags": [
+            "Co-op",
+            "Multiplayer",
+            "Survival",
+            "Submarine",
+            "Survival Horror"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 95,
+          "total_reviews": 29289,
+          "recent_positive_pct": 91,
+          "recent_reviews": 1076,
+          "rank": 1
+        },
+        {
+          "app_id": 3224770,
+          "name": "Umamusume: Pretty Derby",
+          "type": "game",
+          "release_date": "Jun 24, 2025",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "Cygames, Inc."
+          ],
+          "publishers": [
+            "Cygames, Inc."
+          ],
+          "genres": [
+            "Simulation",
+            "Sports",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Umamusume: Pretty Derby, winner of Best Mobile Game at The Game Awards 2025, is ready to race! Scout featured trainees and supporters as you navigate the immersive sports life simulation through the game's in-depth training system and top-of-the-line 3D graphics!",
+          "store_url": "https://store.steampowered.com/app/3224770/",
+          "ccu": 12833,
+          "tags": [
+            "Anime",
+            "Horses",
+            "Cute",
+            "Free to Play",
+            "Gambling",
+            "Racing",
+            "Roguelite",
+            "Sports",
+            "Management",
+            "Simulation",
+            "Roguelike",
+            "Funny"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 93,
+          "total_reviews": 43845,
+          "recent_positive_pct": 96,
+          "recent_reviews": 1843,
+          "rank": 2
+        },
+        {
+          "app_id": 949230,
+          "name": "Cities: Skylines II",
+          "type": "game",
+          "release_date": "Oct 24, 2023",
+          "coming_soon": false,
+          "price": "$49.99",
+          "developers": [
+            "Iceflake Studios",
+            "Colossal Order"
+          ],
+          "publishers": [
+            "Paradox Interactive"
+          ],
+          "genres": [
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Raise a city from the ground up and transform it into a thriving metropolis. Push your creativity and problem-solving with deep simulation and a living economy: there’s a map waiting for you in Cities: Skylines II. If you can dream it, you can build it.",
+          "store_url": "https://store.steampowered.com/app/949230/",
+          "ccu": 5168,
+          "tags": [
+            "City Builder",
+            "Simulation",
+            "Building",
+            "Sandbox",
+            "Management"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 58,
+          "total_reviews": 35463,
+          "recent_positive_pct": 80,
+          "recent_reviews": 927,
+          "rank": 3
+        },
+        {
+          "app_id": 4356430,
+          "name": "NBA 2K27",
+          "type": "game",
+          "release_date": "Sep 3, 2026",
+          "coming_soon": false,
+          "price": "$31.50",
+          "developers": [
+            "Visual Concepts"
+          ],
+          "publishers": [
+            "2K"
+          ],
+          "genres": [
+            "Sports"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "The hustle doesn’t stop and the run never ends in NBA 2K27. Chase greatness around the clock in MyCAREER, MyTEAM, and MyNBA, and make your hoop dreams a reality.",
+          "store_url": "https://store.steampowered.com/app/4356430/",
+          "ccu": 8059,
+          "tags": [
+            "Sports",
+            "Simulation",
+            "3D",
+            "Basketball",
+            "Gambling",
+            "PvP",
+            "Character Customization",
+            "Co-op",
+            "Multiplayer",
+            "Singleplayer",
+            "Local Co-Op",
+            "Local Multiplayer"
+          ],
+          "review_score": "Mixed",
+          "positive_pct": 55,
+          "total_reviews": 2033,
+          "recent_positive_pct": 53,
+          "recent_reviews": 1045,
+          "rank": 4
+        },
+        {
+          "app_id": 4019220,
+          "name": "Dressmaker",
+          "type": "game",
+          "release_date": "Sep 21, 2026",
+          "coming_soon": false,
+          "price": "$11.99",
+          "developers": [
+            "Cozy Lives"
+          ],
+          "publishers": [
+            "Free Lives"
+          ],
+          "genres": [
+            "Casual",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Become a dressmaker! Choose fabric, cut out pattern pieces and sew them all together to make the dresses of your dreams - in this cozy crafting game, inspired by real dressmaking.",
+          "store_url": "https://store.steampowered.com/app/4019220/",
+          "ccu": 11861,
+          "tags": [
+            "Crafting",
+            "Design & Illustration",
+            "Cozy",
+            "Job Simulator",
+            "Simulation"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 99,
+          "total_reviews": 22342,
+          "recent_positive_pct": 99,
+          "recent_reviews": 11324,
+          "rank": 5
+        },
+        {
+          "app_id": 281990,
+          "name": "Stellaris",
+          "type": "game",
+          "release_date": "May 9, 2016",
+          "coming_soon": false,
+          "price": "$14.99",
+          "developers": [
+            "Paradox Development Studio"
+          ],
+          "publishers": [
+            "Paradox Interactive"
+          ],
+          "genres": [
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ],
+          "short_description": "Explore a galaxy full of wonders in this sci-fi grand strategy game from Paradox Development Studios. Interact with diverse alien races, discover strange new worlds with unexpected events and expand the reach of your empire. Each new adventure holds almost limitless possibilities.",
+          "store_url": "https://store.steampowered.com/app/281990/",
+          "ccu": 9550,
+          "tags": [
+            "Space",
+            "Strategy",
+            "Grand Strategy",
+            "Sci-fi",
+            "4X"
+          ],
+          "review_score": "Mostly Positive",
+          "positive_pct": 85,
+          "total_reviews": 77249,
+          "recent_positive_pct": 71,
+          "recent_reviews": 679,
+          "rank": 6
+        },
+        {
+          "app_id": 5185890,
+          "name": "Zombies Aren't Real",
+          "type": "game",
+          "release_date": "Nov 13, 2026",
+          "coming_soon": false,
+          "price": "$9.99",
+          "developers": [
+            "Jogamedev"
+          ],
+          "publishers": [
+            "Jogamedev"
+          ],
+          "genres": [
+            "Strategy",
+            "Early Access"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Zombies Aren't Real is a horde-defense, strategy game where you deploy military forces in an attempt to quell a quick-spreading zombie infection and save as many civilians as you can!",
+          "store_url": "https://store.steampowered.com/app/5185890/",
+          "ccu": 3611,
+          "tags": [
+            "Strategy",
+            "Tower Defense",
+            "Outbreak Sim",
+            "Zombies",
+            "Top-Down"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 95,
+          "total_reviews": 3309,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 7
+        },
+        {
+          "app_id": 294100,
+          "name": "RimWorld",
+          "type": "game",
+          "release_date": "Oct 17, 2018",
+          "coming_soon": false,
+          "price": "$27.99",
+          "developers": [
+            "Ludeon Studios"
+          ],
+          "publishers": [
+            "Ludeon Studios"
+          ],
+          "genres": [
+            "Indie",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ],
+          "short_description": "A sci-fi colony sim driven by an intelligent AI storyteller. Generates stories by simulating psychology, ecology, gunplay, melee combat, climate, biomes, diplomacy, interpersonal relationships, art, medicine, trade, and more.",
+          "store_url": "https://store.steampowered.com/app/294100/",
+          "ccu": 18773,
+          "tags": [
+            "Colony Sim",
+            "Base Building",
+            "Survival",
+            "Strategy",
+            "Sandbox"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 97,
+          "total_reviews": 121056,
+          "recent_positive_pct": 98,
+          "recent_reviews": 1811,
+          "rank": 8
+        },
+        {
+          "app_id": 1158310,
+          "name": "Crusader Kings III",
+          "type": "game",
+          "release_date": "Sep 1, 2020",
+          "coming_soon": false,
+          "price": "$49.99",
+          "developers": [
+            "Paradox Development Studio"
+          ],
+          "publishers": [
+            "Paradox Interactive"
+          ],
+          "genres": [
+            "RPG",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ],
+          "short_description": "Love, fight, scheme, and claim greatness. Determine your noble house’s legacy in the sprawling grand strategy of Crusader Kings III. Death is only the beginning as you guide your dynasty’s bloodline in the rich and larger-than-life simulation of the Middle Ages.",
+          "store_url": "https://store.steampowered.com/app/1158310/",
+          "ccu": 13583,
+          "tags": [
+            "Strategy",
+            "Medieval",
+            "Grand Strategy",
+            "Simulation",
+            "RPG"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 90,
+          "total_reviews": 51242,
+          "recent_positive_pct": 83,
+          "recent_reviews": 1830,
+          "rank": 9
+        },
+        {
+          "app_id": 3219030,
+          "name": "Planet Zoo 2",
+          "type": "game",
+          "release_date": "Oct 13, 2026",
+          "coming_soon": false,
+          "price": "$49.99",
+          "developers": [
+            "Frontier Developments"
+          ],
+          "publishers": [
+            "Frontier Developments"
+          ],
+          "genres": [
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Build a wilder world in Planet Zoo 2. Create distinctive zoos around the globe filled with awe-inspiring animals, including fully aquatic and flying species, before taking your experience beyond the zoo to release your animals into expansive Wildlife Reserves.",
+          "store_url": "https://store.steampowered.com/app/3219030/",
+          "ccu": 3246,
+          "tags": [
+            "Simulation",
+            "Strategy",
+            "Sandbox",
+            "Casual",
+            "Zoo",
+            "City Builder",
+            "Animals",
+            "Building",
+            "Management",
+            "Cute",
+            "Realistic",
+            "Economy"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 67,
+          "total_reviews": 4550,
+          "recent_positive_pct": 84,
+          "recent_reviews": 1670,
+          "rank": 10
+        },
+        {
+          "app_id": 1783560,
+          "name": "The Last Caretaker",
+          "type": "game",
+          "release_date": "Nov 6, 2025",
+          "coming_soon": false,
+          "price": "$27.99",
+          "developers": [
+            "Channel37 Ltd"
+          ],
+          "publishers": [
+            "Channel37 Ltd"
+          ],
+          "genres": [
+            "Action",
+            "Adventure",
+            "Indie",
+            "Simulation",
+            "Early Access"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Explore a drowned Earth, restore lost systems, and raise the last human seeds in this first-person survival-crafting adventure. Build, scavenge, defend, and launch humanity back to the stars.",
+          "store_url": "https://store.steampowered.com/app/1783560/",
+          "ccu": 2789,
+          "tags": [
+            "Early Access",
+            "Survival",
+            "Crafting",
+            "Base Building",
+            "Open World"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 86,
+          "total_reviews": 9665,
+          "recent_positive_pct": 89,
+          "recent_reviews": 656,
+          "rank": 11
+        },
+        {
+          "app_id": 1602000,
+          "name": "Hotel Architect",
+          "type": "game",
+          "release_date": "May 14, 2026",
+          "coming_soon": false,
+          "price": "$20.99",
+          "developers": [
+            "Pathos Interactive"
+          ],
+          "publishers": [
+            "Wired Productions",
+            "Gamersky Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Step into the shoes of a hotel owner as you design, build, and manage grand hotels around the world. Juggle demanding guests, frantic logistics, and plenty of unexpected surprises in Hotel Architect; the ultimate hotel construction and tycoon management game!",
+          "store_url": "https://store.steampowered.com/app/1602000/",
+          "ccu": 958,
+          "tags": [
+            "Simulation",
+            "Management",
+            "Building",
+            "City Builder",
+            "Casual"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 96,
+          "total_reviews": 991,
+          "recent_positive_pct": 97,
+          "recent_reviews": 282,
+          "rank": 12
+        },
+        {
+          "app_id": 4348910,
+          "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+          "type": "game",
+          "release_date": "Oct 28, 2026",
+          "coming_soon": false,
+          "price": "$19.99",
+          "developers": [
+            "Questing Goose Studio"
+          ],
+          "publishers": [
+            "tinyBuild"
+          ],
+          "genres": [
+            "Indie",
+            "RPG",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Probably Stolen is a cyberpunk shopkeeping simulator set in a dystopian space station. Craft, trade, and smuggle goods of questionable origin, navigate faction loyalties, and decide how far you’re willing to go to stay afloat. Earn enough to buy out your shop before rising rent forces your hand.",
+          "store_url": "https://store.steampowered.com/app/4348910/",
+          "ccu": 15363,
+          "tags": [
+            "Shop Keeper",
+            "Simulation",
+            "Trading",
+            "Cyberpunk",
+            "Management"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 97,
+          "total_reviews": 10273,
+          "recent_positive_pct": 88,
+          "recent_reviews": 38199,
+          "rank": 13
+        },
+        {
+          "app_id": 3164500,
+          "name": "Schedule I",
+          "type": "game",
+          "release_date": "Mar 24, 2025",
+          "coming_soon": false,
+          "price": "$19.99",
+          "developers": [
+            "TVGS"
+          ],
+          "publishers": [
+            "TVGS"
+          ],
+          "genres": [
+            "Action",
+            "Indie",
+            "Simulation",
+            "Strategy",
+            "Early Access"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "From small-time dope pusher to kingpin - manufacture and distribute a range of drugs throughout the grungy city of Hyland Point. Expand your empire with properties, businesses, employees and more.",
+          "store_url": "https://store.steampowered.com/app/3164500/",
+          "ccu": 6384,
+          "tags": [
+            "Simulation",
+            "Crime",
+            "Co-op",
+            "Management",
+            "Multiplayer",
+            "Open World",
+            "First-Person",
+            "Crafting",
+            "Automation",
+            "Base Building",
+            "Action",
+            "Building"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 97,
+          "total_reviews": 206067,
+          "recent_positive_pct": 97,
+          "recent_reviews": 2727,
+          "rank": 14
+        },
+        {
+          "app_id": 3293260,
+          "name": "Waterpark Simulator",
+          "type": "game",
+          "release_date": "Jul 31, 2026",
+          "coming_soon": false,
+          "price": "$9.87",
+          "developers": [
+            "CayPlay"
+          ],
+          "publishers": [
+            "CayPlay"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Simulation"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Build and run your own waterpark solo or with friends. Design slides, send guests flying with ragdoll physics, manage staff, and fully customize your park. Turn total madness into a diamond five-star empire in this first-person management simulator!",
+          "store_url": "https://store.steampowered.com/app/3293260/",
+          "ccu": 1631,
+          "tags": [
+            "Simulation",
+            "Multiplayer",
+            "Management",
+            "Co-op",
+            "Singleplayer"
+          ],
+          "review_score": "Overwhelmingly Positive",
+          "positive_pct": 96,
+          "total_reviews": 10817,
+          "recent_positive_pct": 98,
+          "recent_reviews": 1018,
+          "rank": 15
+        }
+      ]
+    },
+    "merge": {
+      "key": "merge",
+      "label": "二合 / Merge（人工种子）",
+      "tag_id": null,
+      "source": "curated_seed",
+      "total_count": null,
+      "rows": [
+        {
+          "app_id": 1446930,
+          "name": "Merge & Blade",
+          "type": "game",
+          "release_date": "Feb 27, 2023",
+          "coming_soon": false,
+          "price": "$9.99",
+          "developers": [
+            "Magic Cube"
+          ],
+          "publishers": [
+            "Magic Cube"
+          ],
+          "genres": [
+            "Adventure",
+            "Casual",
+            "Indie",
+            "RPG",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Experience an addictive puzzle and a massive auto-battler in one game. The world's first puzzle auto-battler game! Only your brain can save the world.",
+          "store_url": "https://store.steampowered.com/app/1446930/",
+          "ccu": 1,
+          "tags": [
+            "Strategy",
+            "Puzzle",
+            "Match 3",
+            "2D",
+            "Pixel Graphics",
+            "Auto Battler",
+            "Roguelite",
+            "Turn-Based Tactics",
+            "Old School",
+            "Roguelike",
+            "Turn-Based Strategy",
+            "Singleplayer"
+          ],
+          "review_score": "Mostly Positive",
+          "positive_pct": 76,
+          "total_reviews": 122,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 1
+        },
+        {
+          "app_id": 4572790,
+          "name": "Suika Game",
+          "type": "game",
+          "release_date": "Jul 26, 2026",
+          "coming_soon": false,
+          "price": "$2.99",
+          "developers": [
+            "Aladdin X Inc."
+          ],
+          "publishers": [
+            "Aladdin X Inc."
+          ],
+          "genres": [
+            "Casual"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "The original version of the hit puzzle game with over 13 million downloads worldwide!",
+          "store_url": "https://store.steampowered.com/app/4572790/",
+          "ccu": 19,
+          "tags": [
+            "Casual",
+            "Party Game",
+            "Puzzle",
+            "Falling Blocks",
+            "2D"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 90,
+          "total_reviews": 168,
+          "recent_positive_pct": 92,
+          "recent_reviews": 75,
+          "rank": 2
+        },
+        {
+          "app_id": 3519530,
+          "name": "Merge Maestro",
+          "type": "game",
+          "release_date": "Jun 19, 2025",
+          "coming_soon": false,
+          "price": "$3.99",
+          "developers": [
+            "Stingless"
+          ],
+          "publishers": [
+            "Stingless"
+          ],
+          "genres": [
+            "Indie",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS"
+          ],
+          "short_description": "Combine 100's of unique emoji based tokens in this roguelike merge-builder! Find ever more creative combinations of Tokens and Powers to fuse unique strategies and beat this ever more challenging twist on rogue-likes, puzzlers and arcadey games!",
+          "store_url": "https://store.steampowered.com/app/3519530/",
+          "ccu": 3,
+          "tags": [
+            "Roguelike Deckbuilder",
+            "Strategy",
+            "Roguelike",
+            "Arcade",
+            "Deckbuilding"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 93,
+          "total_reviews": 388,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 3
+        },
+        {
+          "app_id": 2671970,
+          "name": "‎My Suika – Kyo’s Fruit Merge",
+          "type": "game",
+          "release_date": "Nov 29, 2023",
+          "coming_soon": false,
+          "price": "$0.99",
+          "developers": [
+            "Watashi Games"
+          ],
+          "publishers": [
+            "Watashi Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Simulation",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "A fun watermelon merge puzzle game! Combine various matching fruits to help Kyo gather watermelons in four different game modes!",
+          "store_url": "https://store.steampowered.com/app/2671970/",
+          "ccu": 7,
+          "tags": [
+            "Casual",
+            "Simulation",
+            "Strategy",
+            "Puzzle",
+            "Physics"
+          ],
+          "review_score": "Very Positive",
+          "positive_pct": 92,
+          "total_reviews": 1749,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 4
+        },
+        {
+          "app_id": 3114470,
+          "name": "Merge Donut",
+          "type": "game",
+          "release_date": "Aug 7, 2024",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "Jejko"
+          ],
+          "publishers": [
+            "Jejko"
+          ],
+          "genres": [
+            "Indie",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Merge Donut is a delightful clicker game where you click on Donuts! Every 3 and 18 hours, receive a surprise Donut to grow your vibrant collection. Can you gather them all?",
+          "store_url": "https://store.steampowered.com/app/3114470/",
+          "ccu": 109,
+          "tags": [
+            "Simulation",
+            "Incremental",
+            "Hidden Object",
+            "2D",
+            "Crafting",
+            "Singleplayer",
+            "Free to Play",
+            "Indie"
+          ],
+          "review_score": "Mixed",
+          "positive_pct": 47,
+          "total_reviews": 48,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 5
+        },
+        {
+          "app_id": 4126660,
+          "name": "Merge Castle: Mansion Puzzles",
+          "type": "game",
+          "release_date": "Dec 9, 2025",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "Neverest Games"
+          ],
+          "publishers": [
+            "Neverest Games"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows",
+            "macOS",
+            "Linux"
+          ],
+          "short_description": "Merge to solve magic puzzles by playing merge games",
+          "store_url": "https://store.steampowered.com/app/4126660/",
+          "ccu": 8,
+          "tags": [
+            "Casual",
+            "Adventure",
+            "Puzzle",
+            "Exploration",
+            "2D",
+            "Cartoon",
+            "Cartoony",
+            "Colorful",
+            "Cute",
+            "Isometric",
+            "Atmospheric",
+            "Dragons"
+          ],
+          "review_score": "Mixed",
+          "positive_pct": 66,
+          "total_reviews": 15,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 6
+        },
+        {
+          "app_id": 4636030,
+          "name": "Fortress Merge",
+          "type": "game",
+          "release_date": "Sep 4, 2026",
+          "coming_soon": false,
+          "price": "免费",
+          "developers": [
+            "TapNation",
+            "Tartatin"
+          ],
+          "publishers": [
+            "QubicGames"
+          ],
+          "genres": [
+            "Casual",
+            "RPG",
+            "Strategy",
+            "Free To Play"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Merge buildings, upgrade your defenses, and protect your fortress from endless waves of zombies. Plan each move carefully, adapt your strategy, and survive as long as you can.",
+          "store_url": "https://store.steampowered.com/app/4636030/",
+          "ccu": 1,
+          "tags": [
+            "Roguelite",
+            "Tower Defense",
+            "Auto Battler",
+            "Strategy",
+            "Casual",
+            "Tactical RPG",
+            "RPG",
+            "Fantasy",
+            "Roguelike",
+            "2D",
+            "Colorful",
+            "Cute"
+          ],
+          "review_score": "Mixed",
+          "positive_pct": 48,
+          "total_reviews": 37,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 7
+        },
+        {
+          "app_id": 3239840,
+          "name": "Merge Together : Multiplayer Suika Game",
+          "type": "game",
+          "release_date": "Nov 8, 2024",
+          "coming_soon": false,
+          "price": "$0.99",
+          "developers": [
+            "Logobojo"
+          ],
+          "publishers": [
+            "Logobojo"
+          ],
+          "genres": [
+            "Casual",
+            "Indie",
+            "Racing",
+            "Strategy"
+          ],
+          "platforms": [
+            "Windows"
+          ],
+          "short_description": "Merge Together is a relaxing two-player puzzle game where strategic thinking, harmony, and teamwork are key. Players aim to combine sweet fruits, level by level, to achieve larger fruits and ultimately reach the final goal: the watermelon.",
+          "store_url": "https://store.steampowered.com/app/3239840/",
+          "ccu": 0,
+          "tags": [
+            "Racing",
+            "PvE",
+            "Incremental",
+            "Puzzle",
+            "Funny"
+          ],
+          "review_score": "Positive",
+          "positive_pct": 92,
+          "total_reviews": 27,
+          "recent_positive_pct": null,
+          "recent_reviews": null,
+          "rank": 8
+        }
+      ]
+    }
+  },
+  "errors": []
+}
