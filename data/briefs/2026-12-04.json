@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-12-04",
+  "coverage": {
+    "mini_game": "检索国内小游戏及十二月三日微信、抖音榜单，固定日期原文访问失败，未获得可独立核实的新事件。",
+    "casual_mobile": "核实海外广告优化政策及三款移动产品的公开商店信息；软启动目录用于发现，不将地区可用性视为市场验证。",
+    "steam": "核实十二月三日发行的三款独立策略及休闲游戏的官方商店信息。"
+  },
+  "items": [
+    {
+      "id": "meta-d28-iap-optimisation-20261202",
+      "market": "casual_mobile",
+      "type": "商业化",
+      "title": "Meta将内购价值优化窗口延长至28天",
+      "summary": "据十二月二日报道，Meta允许应用广告主采用二十八天内购价值优化窗口，原七天选项继续保留。平台称安卓测试的广告支出回报率提高近百分之五，苹果系统仍处于测试阶段。",
+      "source": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/",
+      "published_at": "2026-12-02",
+      "tags": [
+        "IAP",
+        "买量"
+      ]
+    },
+    {
+      "id": "twinwatch-ios-launch-20261203",
+      "market": "casual_mobile",
+      "type": "新品发行",
+      "title": "Twinwatch采用双世界联动塔防",
+      "summary": "十二月三日发现的这款塔防手游将地图分为昼夜两个世界，各自拥有货币和防御塔，一侧建造的塔会在另一侧形成削弱版投影。前五关免费，完整内容通过一次内购解锁，不含广告。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/twinwatch-tower-defense/id6840858531",
+      "published_at": null,
+      "tags": [
+        "塔防",
+        "规则联动",
+        "IAP",
+        "海外新品雷达"
+      ]
+    },
+    {
+      "id": "paw-fort-ios-launch-20261202",
+      "market": "casual_mobile",
+      "type": "新品发行",
+      "title": "Paw Fort融合二合塔防与波次构筑",
+      "summary": "十二月二日发现的这款动物塔防手游允许拖动相同单位合成升级，相邻英雄可以形成增益，每波还可选择技能卡。装备支持三件合成，战役每关包含二十波敌人，并提供无尽模式。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/paw-fort-merge-defense/id6836167607",
+      "published_at": null,
+      "tags": [
+        "二合",
+        "塔防",
+        "技能构筑",
+        "海外新品雷达"
+      ]
+    },
+    {
+      "id": "dot-dot-flow-store-update-20261202",
+      "market": "casual_mobile",
+      "type": "新品观察",
+      "title": "Tripledot推出同色连线益智产品",
+      "summary": "谷歌商店显示该产品于十二月二日更新，玩家需要连接同色端点，同时避免不同路径相交。关卡逐步增加规划难度，提供提示和撤销功能，商店标注含广告，尚无可靠市场表现数据。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?gl=ie&hl=en&id=com.tripledot.dotdotflow",
+      "published_at": null,
+      "tags": [
+        "益智",
+        "连线",
+        "IAA",
+        "海外新品雷达"
+      ]
+    },
+    {
+      "id": "possessed-kingdom-launch-20261203",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Possessed Kingdom融合卡牌经济与战术路线",
+      "summary": "十二月三日发行的独立策略游戏以回合制卡牌管理经济、防御和军队。玩家可以规划部队进攻路线，决定继续投资还是发起攻击，并通过刷新寻找适合自身构筑的卡牌及对手，胜利后可夺取卡牌。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4254920/Possessed_Kingdom/",
+      "published_at": null,
+      "tags": [
+        "卡牌构筑",
+        "轻战术",
+        "经济"
+      ]
+    },
+    {
+      "id": "plink-lab-launch-20261203",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Plink Lab将弹珠碰撞转化为增量经济",
+      "summary": "十二月三日发行的独立休闲游戏以投放弹珠式单位、碰撞清除障碍并赚取货币为核心，玩家通过科技树扩展成长能力。游戏支持简体中文及单人游玩，形成物理碰撞与经济增长结合的循环。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4614970/Plink_Lab/",
+      "published_at": null,
+      "tags": [
+        "物理休闲",
+        "增量游戏",
+        "经济"
+      ]
+    },
+    {
+      "id": "noblefold-launch-20261203",
+      "market": "steam",
+      "type": "新品发行",
+      "title": "Noblefold将二十一点规则与王国经营结合",
+      "summary": "十二月三日发行的独立策略游戏以二十一点为基础，玩家可升级附加牌型收益，并利用王冠卡改变抽牌过程，但会增加被发现的风险。王国资产也参与局内经济，形成卡牌决策与领地经营的关联。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4546890/Noblefold_Kingdoms_of_Chance/",
+      "published_at": null,
+      "tags": [
+        "卡牌构筑",
+        "经营",
+        "风险决策"
+      ]
+    }
+  ]
+}
