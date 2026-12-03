@@ -5,7 +5,7 @@ PYTHON ?= python3
 PORT ?= 8000
 SITE_DIR := .local/site
 
-.PHONY: help test build serve check clean collect media candidates research export minigame casual
+.PHONY: help test build serve check clean collect media candidates research export minigame casual daily install-daily
 
 help:
 	@echo "make test       运行全部单元测试"
@@ -19,6 +19,8 @@ help:
 	@echo "make export     生成 Steam 研究包给 OpenCode（写入 exports/）"
 	@echo "make minigame   生成小程序三消/二合研究包给 OpenCode（写入 exports/）"
 	@echo "make casual     生成 Steam 休闲/三消/二合/模拟经营榜位包（写入 exports/）"
+	@echo "make daily      生成今日一份日报（数据部分，写入 reports/）"
+	@echo "make install-daily 安装 09:00 的每日报告 timer"
 	@echo "make clean      删除构建产物和 __pycache__"
 
 test:
@@ -56,6 +58,15 @@ minigame:
 
 casual:
 	$(PYTHON) -m gameintel.steam_casual
+
+daily:
+	$(PYTHON) -m gameintel.daily
+
+install-daily:
+	mkdir -p ~/.config/systemd/user
+	cp deploy/systemd/gameintel-daily.* ~/.config/systemd/user/
+	systemctl --user daemon-reload
+	systemctl --user enable --now gameintel-daily.timer
 
 clean:
 	rm -rf $(SITE_DIR)

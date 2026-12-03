@@ -1,0 +1,11 @@
+[Unit]
+Description=GameIntel daily report
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Work/GameIntel-cloud
+Environment=PATH=%h/.local/share/mise/shims:%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+Environment=MISE_OFFLINE=1
+ExecStart=%h/Work/GameIntel-cloud/bin/daily-report
+TimeoutStartSec=20min

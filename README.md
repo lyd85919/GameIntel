@@ -36,3 +36,21 @@ make casual       # Steam 休闲/三消/二合/模拟经营
 站点「品类榜」栏目直接读取这些研究包，每天随研究任务更新；从第二份快照开始会显示榜位和评价变化。
 
 研究包还包含人工维护的失败样本和采集时间；快照超过 2 天未更新时，CI 会失败提醒，站点会标记数据过期。
+
+## 每日一份报告
+
+```sh
+bin/daily-report          # git pull → 数据 → 本地 OpenCode 写分析
+bin/daily-report --no-ai  # 只生成数据部分
+```
+
+产出 `reports/daily-YYYY-MM-DD.md`：今日新增情报、三条赛道的榜位/评价变化、小程序厂商集中度、失败样本、数据缺口，最后一段是 AI 分析。数字来自研究包，AI 只写解释。
+
+安装每天 09:00 的定时任务：
+
+```sh
+make install-daily
+systemctl --user list-timers gameintel-daily.timer
+```
+
+跑完会弹桌面通知；日志在 `reports/daily-run.log`。

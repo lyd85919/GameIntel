@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+# 生成每日一份报告：git pull → 数据部分 → 本地 OpenCode 写分析 → 桌面通知
+set -euo pipefail
+cd "$(dirname "$(readlink -f "$0")")/.."
+LOG="reports/daily-run.log"
+mkdir -p reports
+echo "== $(date -Is)" >>"$LOG"
+git pull --rebase --autostash >>"$LOG" 2>&1 || echo "git pull failed, using local data" >>"$LOG"
+python3 -m gameintel.daily >>"$LOG" 2>&1
+
+day="$(date +%F)"
+report="reports/daily-$day.md"
+prompt="reports/daily-$day.prompt.md"
+
+if [[ "${1:-}" != "--no-ai" ]]; then
+  raw="$(mktemp)"
+  analysis="$(mktemp)"
+  if timeout 900 opencode run "$(cat "$prompt")" --auto --archived --format json >"$raw" 2>>"$LOG"; then
+    python3 -m gameintel.daily --extract "$raw" >"$analysis" 2>>"$LOG" || true
+    if [[ -s "$analysis" ]]; then
+      python3 -m gameintel.daily --attach "$analysis" >>"$LOG" 2>&1 || echo "attach failed" >>"$LOG"
+    else
+      echo "empty analysis, report keeps the marker" >>"$LOG"
+    fi
+  else
+    echo "opencode run failed" >>"$LOG"
+  fi
+  rm -f "$raw" "$analysis"
+fi
+
+if command -v notify-send >/dev/null 2>&1; then
+  notify-send "GameIntel 日报" "$PWD/$report" || true
+fi
+echo "$PWD/$report"
