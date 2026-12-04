@@ -81,6 +81,33 @@
       "credit": "Mobilegamer.biz · Candy Crush Saga has passed $15bn in lifetime IAP revenue, says Sensor Tower",
       "status": "pending_review",
       "captured_on": "2026-12-03"
+    },
+    {
+      "brief_id": "room-sort-download-trend-20261129",
+      "source_id": "mobilegamer",
+      "source_url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/",
+      "image_url": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/data-digest.png?fit=1200%2C553&ssl=1",
+      "credit": "Mobilegamer.biz · Data digest: GTA VI dents downloads, AppLovin dominates in-app ads, Sled Surfers",
+      "status": "pending_review",
+      "captured_on": "2026-12-04"
+    },
+    {
+      "brief_id": "sled-surfers-downloads-20261129",
+      "source_id": "mobilegamer",
+      "source_url": "https://mobilegamer.biz/data-digest-gta-vi-dents-downloads-applovin-dominates-in-app-ads-sled-surfers-stats-more/",
+      "image_url": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/data-digest.png?fit=1200%2C553&ssl=1",
+      "credit": "Mobilegamer.biz · Data digest: GTA VI dents downloads, AppLovin dominates in-app ads, Sled Surfers",
+      "status": "pending_review",
+      "captured_on": "2026-12-04"
+    },
+    {
+      "brief_id": "meta-d28-iap-optimisation-20261202",
+      "source_id": "pocketgamer",
+      "source_url": "https://www.pocketgamer.biz/meta-extends-in-app-purchase-value-optimisation-window-to-28-days/",
+      "image_url": "https://media.pocketgamer.biz/images/138513/90400/meta_l660.jpg",
+      "credit": "PocketGamer.biz",
+      "status": "pending_review",
+      "captured_on": "2026-12-04"
     }
   ]
 }

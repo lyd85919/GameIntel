@@ -130,6 +130,46 @@
       "display": "editorial_preview",
       "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
       "reviewed_on": "2026-12-03"
+    },
+    {
+      "brief_id": "dot-dot-flow-store-update-20261202",
+      "product_id": "android:com.tripledot.dotdotflow",
+      "image_url": "https://play-lh.googleusercontent.com/FTVCPQX6cuwJS9VT0C30ucyZ46LmP71y1UGVB200htkyoyNnVK5Y11-p10OsN9HCTpa61aNA_RxSv1G4nCjX7cc=s0-br30",
+      "source_url": "https://play.google.com/store/apps/details?id=com.tripledot.dotdotflow",
+      "credit": "Google Play 商店 · Dot Dot Flow",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "brief_id": "possessed-kingdom-launch-20261203",
+      "product_id": "steam:4254920",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4254920/247f90474f8bfbc2846721fe418d0caf14b57cda/header.jpg?t=1796295645",
+      "source_url": "https://store.steampowered.com/app/4254920/",
+      "credit": "Steam 商店 · Possessed Kingdom",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "brief_id": "plink-lab-launch-20261203",
+      "product_id": "steam:4614970",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4614970/1ed78187155ec5067d5b24eeb10616e534f9b486/header_alt_assets_0_schinese.jpg?t=1796285040",
+      "source_url": "https://store.steampowered.com/app/4614970/",
+      "credit": "Steam 商店 · 暴富弹球",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-04"
+    },
+    {
+      "brief_id": "noblefold-launch-20261203",
+      "product_id": "steam:4546890",
+      "image_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4546890/6090bed31e6705facf0cc32146ba4ab732a04eb5/header.jpg?t=1796295809",
+      "source_url": "https://store.steampowered.com/app/4546890/",
+      "credit": "Steam 商店 · Noblefold: Kingdoms of Chance",
+      "display": "editorial_preview",
+      "rights_note": "官方商店宣传图有限编辑性外链预览；独立转载许可未确认，不下载、不镜像，可移除。",
+      "reviewed_on": "2026-12-04"
     }
   ]
 }
