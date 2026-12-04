@@ -1,0 +1,4188 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-04T01:59:01+00:00",
+  "platforms": {
+    "wx_minigame": {
+      "platform": "wx_minigame",
+      "label": "微信小游戏",
+      "date": "2026-12-03",
+      "rows": [
+        {
+          "app_id": "34966933",
+          "rank": 1,
+          "title": "捞火锅啊",
+          "genre": "益智",
+          "publisher": "武汉市多比特信息科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "益智 · 1名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966933?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592327",
+          "rank": 2,
+          "title": "羊了个羊：星球",
+          "genre": "休闲益智",
+          "publisher": "简游科技",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "休闲益智 · 1名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592327?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966879",
+          "rank": 3,
+          "title": "沉浸式清洁达人",
+          "genre": "其他",
+          "publisher": "深圳市时间坊贸易有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "其他 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966879?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592326",
+          "rank": 4,
+          "title": "腾讯欢乐斗地主",
+          "genre": "斗地主",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "斗地主 · 1名",
+            "棋牌"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592326?platform=wx_minigame"
+        },
+        {
+          "app_id": "34892765",
+          "rank": 5,
+          "title": "QQ经典农场",
+          "genre": "女性经营",
+          "publisher": "腾讯（自研）",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "女性经营 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892765?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965446",
+          "rank": 6,
+          "title": "甄嬛传：归来",
+          "genre": "益智",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 2名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965446?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966159",
+          "rank": 7,
+          "title": "疯狂收杂物",
+          "genre": "消除",
+          "publisher": "广州尊悦文化发展有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966159?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592325",
+          "rank": 8,
+          "title": "抓大鹅",
+          "genre": "消除",
+          "publisher": "青岛蓝飞",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592325?platform=wx_minigame"
+        },
+        {
+          "app_id": "34882438",
+          "rank": 9,
+          "title": "一箭又一箭",
+          "genre": "消除",
+          "publisher": "广州畅想",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 3名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34882438?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967116",
+          "rank": 10,
+          "title": "老司机花式停车",
+          "genre": "消除",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 4名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967116?platform=wx_minigame"
+        },
+        {
+          "app_id": "34762384",
+          "rank": 11,
+          "title": "开心消消乐",
+          "genre": "消除",
+          "publisher": "北京乐元素",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 5名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34762384?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966932",
+          "rank": 12,
+          "title": "拼图我最行",
+          "genre": "益智",
+          "publisher": "武汉多比特",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 3名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966932?platform=wx_minigame"
+        },
+        {
+          "app_id": "34963367",
+          "rank": 13,
+          "title": "向末日开炮",
+          "genre": "策略",
+          "publisher": "大梦龙途",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "策略 · 1名",
+            "末日"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963367?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965900",
+          "rank": 14,
+          "title": "不停找找找",
+          "genre": "益智",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 4名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965900?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592332",
+          "rank": 15,
+          "title": "欢乐麻将",
+          "genre": "麻将",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "麻将 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592332?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592337",
+          "rank": 16,
+          "title": "天天斗地主真人版",
+          "genre": "斗地主",
+          "publisher": "深圳市禅游科技股份有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "斗地主 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592337?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592345",
+          "rank": 17,
+          "title": "天天象棋",
+          "genre": "棋类",
+          "publisher": "深圳市腾讯天游科技有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "棋类 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592345?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592350",
+          "rank": 18,
+          "title": "砖了个砖",
+          "genre": "休闲益智",
+          "publisher": "简游科技",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "休闲益智 · 2名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592350?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592341",
+          "rank": 19,
+          "title": "跳一跳",
+          "genre": "休闲",
+          "publisher": "北京比特漫步科技有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592341?platform=wx_minigame"
+        },
+        {
+          "app_id": "34953115",
+          "rank": 20,
+          "title": "赵云与阿斗",
+          "genre": "塔防",
+          "publisher": "北京蜜獾",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "塔防 · 1名",
+            "三国"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34953115?platform=wx_minigame"
+        },
+        {
+          "app_id": "34722331",
+          "rank": 21,
+          "title": "打个螺丝",
+          "genre": "螺丝",
+          "publisher": "广州尊悦",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "螺丝 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34722331?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967145",
+          "rank": 22,
+          "title": "碰碰对对消",
+          "genre": "益智",
+          "publisher": "厦门市宙火科技有限公司",
+          "change": "▲32",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 5名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967145?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966877",
+          "rank": 23,
+          "title": "几何大作战",
+          "genre": "消除",
+          "publisher": "厦门好鸟科技有限公司",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 6名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966877?platform=wx_minigame"
+        },
+        {
+          "app_id": "34842350",
+          "rank": 24,
+          "title": "疯狂水世界",
+          "genre": "策略",
+          "publisher": "益世界",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "策略 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34842350?platform=wx_minigame"
+        },
+        {
+          "app_id": "34902347",
+          "rank": 25,
+          "title": "肥鹅美食街",
+          "genre": "二合",
+          "publisher": "豪腾嘉科",
+          "change": "▲7",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 1名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34902347?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592329",
+          "rank": 26,
+          "title": "浪漫餐厅",
+          "genre": "二合",
+          "publisher": "柠檬微趣",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "二合 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592329?platform=wx_minigame"
+        },
+        {
+          "app_id": "34820282",
+          "rank": 27,
+          "title": "向往的生活",
+          "genre": "二合",
+          "publisher": "深圳必凡",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "二合 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34820282?platform=wx_minigame"
+        },
+        {
+          "app_id": "34964764",
+          "rank": 28,
+          "title": "上个了车",
+          "genre": "益智",
+          "publisher": "广州指望科技有限公司",
+          "change": "▲18",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 6名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964764?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592330",
+          "rank": 29,
+          "title": "向僵尸开炮",
+          "genre": "塔防",
+          "publisher": "大梦龙途",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "塔防 · 2名",
+            "末日"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592330?platform=wx_minigame"
+        },
+        {
+          "app_id": "34963907",
+          "rank": 30,
+          "title": "工匠小能手",
+          "genre": "二合",
+          "publisher": "深圳动能无线",
+          "change": "▲18",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963907?platform=wx_minigame"
+        },
+        {
+          "app_id": "34819273",
+          "rank": 31,
+          "title": "我的花园世界",
+          "genre": "女性经营",
+          "publisher": "厦门摩多",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "女性经营 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34819273?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592483",
+          "rank": 32,
+          "title": "掼蛋",
+          "genre": "扑克",
+          "publisher": "杭州边锋网络技术有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "扑克 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592483?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966930",
+          "rank": 33,
+          "title": "我在古代有座城",
+          "genre": "经营",
+          "publisher": "海南臻友网络科技有限公司",
+          "change": "▼8",
+          "change_dir": "down",
+          "tags": [
+            "经营 · 1名",
+            "武侠"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966930?platform=wx_minigame"
+        },
+        {
+          "app_id": "34818118",
+          "rank": 34,
+          "title": "奔奔王国",
+          "genre": "策略",
+          "publisher": "点点互动",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "策略 · 3名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34818118?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592481",
+          "rank": 35,
+          "title": "JJ象棋",
+          "genre": "棋类",
+          "publisher": "竞技世界（成都）网络技术有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "棋类 · 2名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592481?platform=wx_minigame"
+        },
+        {
+          "app_id": "34922892",
+          "rank": 36,
+          "title": "消消水果",
+          "genre": "消除",
+          "publisher": "海南米柚网络科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 7名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34922892?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966412",
+          "rank": 37,
+          "title": "消了个球",
+          "genre": "消除",
+          "publisher": "广州卓白科技有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 8名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966412?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592338",
+          "rank": 38,
+          "title": "贪吃蛇大作战",
+          "genre": "IO",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "IO · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592338?platform=wx_minigame"
+        },
+        {
+          "app_id": "34817273",
+          "rank": 39,
+          "title": "梦幻消除战",
+          "genre": "二合",
+          "publisher": "喜扑游戏",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 5名",
+            "武侠"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817273?platform=wx_minigame"
+        },
+        {
+          "app_id": "34742328",
+          "rank": 40,
+          "title": "猪了个猪",
+          "genre": "消除",
+          "publisher": "杭州同趣",
+          "change": "▲2",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 9名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34742328?platform=wx_minigame"
+        },
+        {
+          "app_id": "34814636",
+          "rank": 41,
+          "title": "中国象棋大师",
+          "genre": "棋类",
+          "publisher": "上海序言泽网络科技有限公司",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "棋类 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34814636?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592558",
+          "rank": 42,
+          "title": "大掼蛋（腾讯）",
+          "genre": "扑克",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "扑克 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592558?platform=wx_minigame"
+        },
+        {
+          "app_id": "34642350",
+          "rank": 43,
+          "title": "五子棋",
+          "genre": "棋类",
+          "publisher": "武汉市多比特信息科技有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "棋类 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34642350?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965627",
+          "rank": 44,
+          "title": "益智闯一关",
+          "genre": "益智",
+          "publisher": "广州尊悦文化发展有限公司",
+          "change": "▼8",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 7名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965627?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592372",
+          "rank": 45,
+          "title": "猛鬼宿舍",
+          "genre": "塔防",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 3名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592372?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967044",
+          "rank": 46,
+          "title": "吸管吸干海水",
+          "genre": "益智",
+          "publisher": "北京易趣互娱科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 8名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967044?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592343",
+          "rank": 47,
+          "title": "躺平发育",
+          "genre": "塔防",
+          "publisher": "北京蜜獾",
+          "change": "▼6",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 4名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592343?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592353",
+          "rank": 48,
+          "title": "微乐四川麻将",
+          "genre": "麻将",
+          "publisher": "家乡互动(厦门)网络科技有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "麻将 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592353?platform=wx_minigame"
+        },
+        {
+          "app_id": "34702348",
+          "rank": 49,
+          "title": "俄罗斯方块拼图",
+          "genre": "消除",
+          "publisher": "广州京游",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 10名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34702348?platform=wx_minigame"
+        },
+        {
+          "app_id": "34963755",
+          "rank": 50,
+          "title": "看谁先上车",
+          "genre": "消除",
+          "publisher": "长沙四五互娱网络科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 11名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963755?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967147",
+          "rank": 51,
+          "title": "最强解环王",
+          "genre": "消除",
+          "publisher": "杭州小每科技有限公司",
+          "change": "▲47",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 12名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967147?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592348",
+          "rank": 52,
+          "title": "微乐捉鸡麻将",
+          "genre": "麻将",
+          "publisher": "家乡互动(厦门)网络科技有限公司",
+          "change": "▲5",
+          "change_dir": "up",
+          "tags": [
+            "麻将 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592348?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592356",
+          "rank": 53,
+          "title": "腾讯桌球",
+          "genre": "休闲",
+          "publisher": "深圳市腾讯计算机系统有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 2名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592356?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965272",
+          "rank": 54,
+          "title": "指尖快消",
+          "genre": "消除",
+          "publisher": "厦门营火科技有限公司",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 13名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965272?platform=wx_minigame"
+        },
+        {
+          "app_id": "34963436",
+          "rank": 55,
+          "title": "解压闯一关",
+          "genre": "消除",
+          "publisher": "广州尊悦",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "消除 · 14名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963436?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967181",
+          "rank": 56,
+          "title": "镇魂街：破晓",
+          "genre": "回合",
+          "publisher": "浙江争游网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "回合 · 1名",
+            "角色"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967181?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592363",
+          "rank": 57,
+          "title": "雀神广东麻将",
+          "genre": "麻将",
+          "publisher": "上海锋兮网络科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "麻将 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592363?platform=wx_minigame"
+        },
+        {
+          "app_id": "34932345",
+          "rank": 58,
+          "title": "一找一个准",
+          "genre": "益智",
+          "publisher": "长沙指米网络科技有限公司",
+          "change": "▲6",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 9名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34932345?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966270",
+          "rank": 59,
+          "title": "的确很烧脑",
+          "genre": "消除",
+          "publisher": "福州中恒乐游网络科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 15名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966270?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965814",
+          "rank": 60,
+          "title": "解压超给力",
+          "genre": "消除",
+          "publisher": "深圳市乐游戏科技有限公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 16名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965814?platform=wx_minigame"
+        },
+        {
+          "app_id": "34632349",
+          "rank": 61,
+          "title": "无尽冬日",
+          "genre": "策略",
+          "publisher": "点点互动",
+          "change": "▲7",
+          "change_dir": "up",
+          "tags": [
+            "策略 · 4名",
+            "末日"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34632349?platform=wx_minigame"
+        },
+        {
+          "app_id": "34822878",
+          "rank": 62,
+          "title": "疯狂的俄罗斯方块",
+          "genre": "消除",
+          "publisher": "长沙探娱",
+          "change": "▲8",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 17名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822878?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967095",
+          "rank": 63,
+          "title": "疯狂解个压",
+          "genre": "益智",
+          "publisher": "",
+          "change": "▲6",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 10名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967095?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967075",
+          "rank": 64,
+          "title": "解局达人",
+          "genre": "益智",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "▼6",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 11名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967075?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966855",
+          "rank": 65,
+          "title": "解压超解压",
+          "genre": "休闲",
+          "publisher": "广州小贝科技有限公司",
+          "change": "▼37",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966855?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592357",
+          "rank": 66,
+          "title": "微乐斗地主",
+          "genre": "斗地主",
+          "publisher": "家乡互动(厦门)网络科技有限公司",
+          "change": "▲5",
+          "change_dir": "up",
+          "tags": [
+            "斗地主 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592357?platform=wx_minigame"
+        },
+        {
+          "app_id": "34692328",
+          "rank": 67,
+          "title": "三国：冰河时代",
+          "genre": "策略",
+          "publisher": "途游",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "策略 · 5名",
+            "三国"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34692328?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966824",
+          "rank": 68,
+          "title": "砸墙模拟器小游戏",
+          "genre": "休闲",
+          "publisher": "厦门市途华投资有限公司",
+          "change": "▼18",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966824?platform=wx_minigame"
+        },
+        {
+          "app_id": "34632401",
+          "rank": 69,
+          "title": "四季合合",
+          "genre": "二合",
+          "publisher": "青岛蓝飞",
+          "change": "▲5",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 6名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34632401?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592459",
+          "rank": 70,
+          "title": "JJ斗地主",
+          "genre": "斗地主",
+          "publisher": "竞技世界（北京）网络技术有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "斗地主 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592459?platform=wx_minigame"
+        },
+        {
+          "app_id": "34963517",
+          "rank": 71,
+          "title": "模拟城市：我是市长",
+          "genre": "经营",
+          "publisher": "广州岂动网络科技有限公司",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "经营 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963517?platform=wx_minigame"
+        },
+        {
+          "app_id": "34963971",
+          "rank": 72,
+          "title": "烧脑解压天才",
+          "genre": "消除",
+          "publisher": "北京泰格青川网络技术有限公司",
+          "change": "▲24",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 18名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963971?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966988",
+          "rank": 73,
+          "title": "勇闯千关",
+          "genre": "益智",
+          "publisher": "广州宝莉科技有限公司",
+          "change": "▼14",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 12名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966988?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965471",
+          "rank": 74,
+          "title": "叠叠乐消消",
+          "genre": "消除",
+          "publisher": "海南土狼网络科技有限公司",
+          "change": "▲18",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 19名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965471?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592340",
+          "rank": 75,
+          "title": "鱼吃鱼",
+          "genre": "IO",
+          "publisher": "广州德道",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "IO · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592340?platform=wx_minigame"
+        },
+        {
+          "app_id": "34922952",
+          "rank": 76,
+          "title": "空格之境",
+          "genre": "二合",
+          "publisher": "全民互动",
+          "change": "▲5",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 7名",
+            "宫廷"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34922952?platform=wx_minigame"
+        },
+        {
+          "app_id": "34602368",
+          "rank": 77,
+          "title": "汤姆猫跑酷",
+          "genre": "跑酷",
+          "publisher": "广州金科文化",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "跑酷 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34602368?platform=wx_minigame"
+        },
+        {
+          "app_id": "34964896",
+          "rank": 78,
+          "title": "盲盒搜打撤",
+          "genre": "射击",
+          "publisher": "深圳快乐游科技有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "射击 · 1名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964896?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592347",
+          "rank": 79,
+          "title": "微乐家乡麻将",
+          "genre": "麻将",
+          "publisher": "家乡互动(厦门)网络科技有限公司",
+          "change": "▲6",
+          "change_dir": "up",
+          "tags": [
+            "麻将 · 5名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592347?platform=wx_minigame"
+        },
+        {
+          "app_id": "34852729",
+          "rank": 80,
+          "title": "点点消不停",
+          "genre": "螺丝",
+          "publisher": "深圳猎游",
+          "change": "▲13",
+          "change_dir": "up",
+          "tags": [
+            "螺丝 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34852729?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966372",
+          "rank": 81,
+          "title": "整理师竞争",
+          "genre": "益智",
+          "publisher": "武汉多趣信息技术有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 13名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966372?platform=wx_minigame"
+        },
+        {
+          "app_id": "34602338",
+          "rank": 82,
+          "title": "天天台球",
+          "genre": "休闲",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 5名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34602338?platform=wx_minigame"
+        },
+        {
+          "app_id": "34772437",
+          "rank": 83,
+          "title": "密室出逃",
+          "genre": "消除",
+          "publisher": "上海止零",
+          "change": "▲6",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 20名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34772437?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966959",
+          "rank": 84,
+          "title": "撞鬼了",
+          "genre": "休闲",
+          "publisher": "南京四维象限网络科技有限公司",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 6名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966959?platform=wx_minigame"
+        },
+        {
+          "app_id": "34964179",
+          "rank": 85,
+          "title": "挪了个啥",
+          "genre": "益智",
+          "publisher": "",
+          "change": "▲5",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 14名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964179?platform=wx_minigame"
+        },
+        {
+          "app_id": "34952589",
+          "rank": 86,
+          "title": "眼力突围",
+          "genre": "益智",
+          "publisher": "长沙指创网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "益智 · 15名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34952589?platform=wx_minigame"
+        },
+        {
+          "app_id": "34815732",
+          "rank": 87,
+          "title": "倒水杯",
+          "genre": "益智",
+          "publisher": "广州尊悦",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 16名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34815732?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592478",
+          "rank": 88,
+          "title": "台球王者",
+          "genre": "休闲",
+          "publisher": "深圳市霖沐互娱科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 7名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592478?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965154",
+          "rank": 89,
+          "title": "你会找茬吗",
+          "genre": "益智",
+          "publisher": "成都池骋网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "益智 · 17名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965154?platform=wx_minigame"
+        },
+        {
+          "app_id": "34967018",
+          "rank": 90,
+          "title": "碰碰水果",
+          "genre": "益智",
+          "publisher": "深圳市多乐王国科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "益智 · 18名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967018?platform=wx_minigame"
+        },
+        {
+          "app_id": "34892825",
+          "rank": 91,
+          "title": "俄罗斯方块豪华版",
+          "genre": "消除",
+          "publisher": "厦门风领",
+          "change": "▼15",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 21名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892825?platform=wx_minigame"
+        },
+        {
+          "app_id": "34966931",
+          "rank": 92,
+          "title": "转盘拼豆",
+          "genre": "益智",
+          "publisher": "武汉昀路安洋信息技术有限公司",
+          "change": "▼14",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 19名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966931?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965519",
+          "rank": 93,
+          "title": "毛线通关",
+          "genre": "消除",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "消除 · 22名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965519?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965343",
+          "rank": 94,
+          "title": "精英军团",
+          "genre": "策略",
+          "publisher": "杭州叙炽网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "策略 · 6名",
+            "战争"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965343?platform=wx_minigame"
+        },
+        {
+          "app_id": "34592477",
+          "rank": 95,
+          "title": "天天爱掼蛋",
+          "genre": "扑克",
+          "publisher": "南京呆萌猫网络科技有限公司",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "扑克 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34592477?platform=wx_minigame"
+        },
+        {
+          "app_id": "34602377",
+          "rank": 96,
+          "title": "欢乐球球",
+          "genre": "休闲",
+          "publisher": "",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "休闲 · 8名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34602377?platform=wx_minigame"
+        },
+        {
+          "app_id": "34963496",
+          "rank": 97,
+          "title": "解压打毛线",
+          "genre": "消除",
+          "publisher": "广州池骋网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "消除 · 23名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963496?platform=wx_minigame"
+        },
+        {
+          "app_id": "34965364",
+          "rank": 98,
+          "title": "对子乐消消",
+          "genre": "消除",
+          "publisher": "厦门市宙火科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "消除 · 24名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965364?platform=wx_minigame"
+        },
+        {
+          "app_id": "34964412",
+          "rank": 99,
+          "title": "梦回甄嬛传",
+          "genre": "女性",
+          "publisher": "广州擎迅网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "女性 · 1名",
+            "宫廷"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964412?platform=wx_minigame"
+        },
+        {
+          "app_id": "34964864",
+          "rank": 100,
+          "title": "超级粉末模拟器",
+          "genre": "休闲",
+          "publisher": "河北不等式网络科技有限公司",
+          "change": "▼16",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 9名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964864?platform=wx_minigame"
+        }
+      ],
+      "genre_counts": [
+        {
+          "genre": "消除",
+          "count": 24
+        },
+        {
+          "genre": "益智",
+          "count": 19
+        },
+        {
+          "genre": "休闲",
+          "count": 9
+        },
+        {
+          "genre": "二合",
+          "count": 7
+        },
+        {
+          "genre": "策略",
+          "count": 6
+        },
+        {
+          "genre": "麻将",
+          "count": 5
+        },
+        {
+          "genre": "塔防",
+          "count": 4
+        },
+        {
+          "genre": "斗地主",
+          "count": 4
+        },
+        {
+          "genre": "棋类",
+          "count": 4
+        },
+        {
+          "genre": "扑克",
+          "count": 3
+        },
+        {
+          "genre": "IO",
+          "count": 2
+        },
+        {
+          "genre": "休闲益智",
+          "count": 2
+        },
+        {
+          "genre": "女性经营",
+          "count": 2
+        },
+        {
+          "genre": "经营",
+          "count": 2
+        },
+        {
+          "genre": "螺丝",
+          "count": 2
+        },
+        {
+          "genre": "其他",
+          "count": 1
+        },
+        {
+          "genre": "回合",
+          "count": 1
+        },
+        {
+          "genre": "女性",
+          "count": 1
+        },
+        {
+          "genre": "射击",
+          "count": 1
+        },
+        {
+          "genre": "跑酷",
+          "count": 1
+        }
+      ]
+    },
+    "dy_minigame": {
+      "platform": "dy_minigame",
+      "label": "抖音小游戏",
+      "date": "2026-12-03",
+      "rows": [
+        {
+          "app_id": "34812511",
+          "rank": 1,
+          "title": "羊了个羊：星球",
+          "genre": "休闲益智",
+          "publisher": "简游科技",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "休闲益智 · 1名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812511?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812404",
+          "rank": 2,
+          "title": "抓大鹅",
+          "genre": "消除",
+          "publisher": "青岛蓝飞",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "消除 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812404?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967176",
+          "rank": 3,
+          "title": "俺不是孬种",
+          "genre": "解谜",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "解谜 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967176?platform=dy_minigame"
+        },
+        {
+          "app_id": "34822487",
+          "rank": 4,
+          "title": "疯狂水世界",
+          "genre": "策略",
+          "publisher": "益世界",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "策略 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822487?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963677",
+          "rank": 5,
+          "title": "停不下来",
+          "genre": "休闲",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "休闲 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963677?platform=dy_minigame"
+        },
+        {
+          "app_id": "34922325",
+          "rank": 6,
+          "title": "肥鹅美食街",
+          "genre": "二合",
+          "publisher": "豪腾嘉科",
+          "change": "▲2",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 1名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34922325?platform=dy_minigame"
+        },
+        {
+          "app_id": "34822805",
+          "rank": 7,
+          "title": "多乐升级",
+          "genre": "斗地主",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "斗地主 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822805?platform=dy_minigame"
+        },
+        {
+          "app_id": "34952894",
+          "rank": 8,
+          "title": "赵云与阿斗",
+          "genre": "塔防",
+          "publisher": "北京蜜獾",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 1名",
+            "三国"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34952894?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967177",
+          "rank": 9,
+          "title": "碎片拼出魔幻名场面",
+          "genre": "超休闲",
+          "publisher": "成都之牧互动网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "超休闲 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967177?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965588",
+          "rank": 10,
+          "title": "甄嬛传：归来",
+          "genre": "",
+          "publisher": "深圳市拾光筑梦文化传媒有限公司",
+          "change": "▲2",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965588?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812506",
+          "rank": 11,
+          "title": "浪漫餐厅",
+          "genre": "二合",
+          "publisher": "柠檬微趣",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "二合 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812506?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966542",
+          "rank": 12,
+          "title": "全民飞车王",
+          "genre": "休闲",
+          "publisher": "深圳无界互娱网络有限公司",
+          "change": "▲84",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 2名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966542?platform=dy_minigame"
+        },
+        {
+          "app_id": "34816102",
+          "rank": 13,
+          "title": "指尖快消",
+          "genre": "寻物",
+          "publisher": "厦门营火科技有限公司",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "寻物 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34816102?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964499",
+          "rank": 14,
+          "title": "梦回甄嬛传",
+          "genre": "女性",
+          "publisher": "广州擎迅网络科技有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "女性 · 1名",
+            "宫廷"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964499?platform=dy_minigame"
+        },
+        {
+          "app_id": "34817758",
+          "rank": 15,
+          "title": "梦幻消除战",
+          "genre": "二合",
+          "publisher": "喜扑游戏",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "二合 · 3名",
+            "武侠"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817758?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965743",
+          "rank": 16,
+          "title": "吃碰大消除",
+          "genre": "消除",
+          "publisher": "厦门登游科技有限公司",
+          "change": "▼6",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965743?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965010",
+          "rank": 17,
+          "title": "超级王者",
+          "genre": "竞速",
+          "publisher": "上海咕灵游信息科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "竞速 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965010?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965666",
+          "rank": 18,
+          "title": "突破极限",
+          "genre": "",
+          "publisher": "重庆虚屿科技有限公司",
+          "change": "▲30",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965666?platform=dy_minigame"
+        },
+        {
+          "app_id": "34819237",
+          "rank": 19,
+          "title": "向往的生活",
+          "genre": "二合",
+          "publisher": "深圳必凡",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "二合 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34819237?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965157",
+          "rank": 20,
+          "title": "最后一个勇士",
+          "genre": "休闲",
+          "publisher": "邯郸太空船信息科技有限公司",
+          "change": "▼6",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965157?platform=dy_minigame"
+        },
+        {
+          "app_id": "34923088",
+          "rank": 21,
+          "title": "象棋达人",
+          "genre": "棋类",
+          "publisher": "深圳市一锋科技有限公司",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "棋类 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34923088?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966949",
+          "rank": 22,
+          "title": "万万没想到的线索",
+          "genre": "超休闲",
+          "publisher": "成都之牧互动网络科技有限公司",
+          "change": "▲96",
+          "change_dir": "up",
+          "tags": [
+            "超休闲 · 2名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966949?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812517",
+          "rank": 23,
+          "title": "躺平发育",
+          "genre": "塔防",
+          "publisher": "北京蜜獾",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 2名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812517?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967178",
+          "rank": 24,
+          "title": "我要成为冒险王",
+          "genre": "超休闲",
+          "publisher": "厦门泰酷文化科技有限公司",
+          "change": "▲175",
+          "change_dir": "up",
+          "tags": [
+            "超休闲 · 3名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967178?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812551",
+          "rank": 25,
+          "title": "天天台球",
+          "genre": "休闲",
+          "publisher": "北京豪腾创想科技有限公司",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 4名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812551?platform=dy_minigame"
+        },
+        {
+          "app_id": "34813690",
+          "rank": 26,
+          "title": "猛鬼宿舍",
+          "genre": "塔防",
+          "publisher": "北京蜜獾工坊娱乐文化有限公司",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 3名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34813690?platform=dy_minigame"
+        },
+        {
+          "app_id": "34818421",
+          "rank": 27,
+          "title": "奔奔王国",
+          "genre": "策略",
+          "publisher": "点点互动",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "策略 · 2名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34818421?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966774",
+          "rank": 28,
+          "title": "我在古代有座城",
+          "genre": "经营",
+          "publisher": "海南臻友网络科技有限公司",
+          "change": "▼6",
+          "change_dir": "down",
+          "tags": [
+            "经营 · 1名",
+            "武侠"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966774?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812516",
+          "rank": 29,
+          "title": "贪吃蛇大作战",
+          "genre": "IO",
+          "publisher": "武汉微派网络科技有限公司",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "IO · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812516?platform=dy_minigame"
+        },
+        {
+          "app_id": "34892752",
+          "rank": 30,
+          "title": "救救我鸭",
+          "genre": "螺丝",
+          "publisher": "北京途悦",
+          "change": "▼6",
+          "change_dir": "down",
+          "tags": [
+            "螺丝 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892752?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812812",
+          "rank": 31,
+          "title": "极速赛车向前冲",
+          "genre": "休闲",
+          "publisher": "深圳市益欣网络科技有限公司",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 5名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812812?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966582",
+          "rank": 32,
+          "title": "开心找不停",
+          "genre": "",
+          "publisher": "广州池骋网络科技有限公司",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966582?platform=dy_minigame"
+        },
+        {
+          "app_id": "34912410",
+          "rank": 33,
+          "title": "时尚百货城",
+          "genre": "女性经营",
+          "publisher": "爱的番茄",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "女性经营 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34912410?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966763",
+          "rank": 34,
+          "title": "暖伴时光",
+          "genre": "模拟经营",
+          "publisher": "成都布尔凯索科技有限公司",
+          "change": "▲11",
+          "change_dir": "up",
+          "tags": [
+            "模拟经营 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966763?platform=dy_minigame"
+        },
+        {
+          "app_id": "34816136",
+          "rank": 35,
+          "title": "三国杀",
+          "genre": "桌游",
+          "publisher": "杭州游卡",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "桌游 · 1名",
+            "三国"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34816136?platform=dy_minigame"
+        },
+        {
+          "app_id": "34822800",
+          "rank": 36,
+          "title": "掼蛋",
+          "genre": "扑克",
+          "publisher": "杭州边锋网络技术有限公司",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "扑克 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822800?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812508",
+          "rank": 37,
+          "title": "四季合合",
+          "genre": "二合",
+          "publisher": "青岛蓝飞",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "二合 · 5名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812508?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812557",
+          "rank": 38,
+          "title": "狙击外星人",
+          "genre": "射击",
+          "publisher": "厦门营火",
+          "change": "▲5",
+          "change_dir": "up",
+          "tags": [
+            "射击 · 1名",
+            "科幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812557?platform=dy_minigame"
+        },
+        {
+          "app_id": "34819038",
+          "rank": 39,
+          "title": "我的花园世界",
+          "genre": "女性经营",
+          "publisher": "厦门摩多",
+          "change": "▼9",
+          "change_dir": "down",
+          "tags": [
+            "女性经营 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34819038?platform=dy_minigame"
+        },
+        {
+          "app_id": "34902373",
+          "rank": 40,
+          "title": "佛系消消消",
+          "genre": "消除",
+          "publisher": "厦门行上网络",
+          "change": "▼9",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 3名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34902373?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965834",
+          "rank": 41,
+          "title": "悟空别走",
+          "genre": "",
+          "publisher": "湖南中昱智云物联科技有限公司",
+          "change": "▲5",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965834?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812528",
+          "rank": 42,
+          "title": "砖了个砖",
+          "genre": "休闲益智",
+          "publisher": "简游科技",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "休闲益智 · 2名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812528?platform=dy_minigame"
+        },
+        {
+          "app_id": "34816616",
+          "rank": 43,
+          "title": "爆裂守卫",
+          "genre": "对战",
+          "publisher": "邯郸空岛科技有限公司",
+          "change": "▲16",
+          "change_dir": "up",
+          "tags": [
+            "对战 · 1名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34816616?platform=dy_minigame"
+        },
+        {
+          "app_id": "34818110",
+          "rank": 44,
+          "title": "狱国争霸",
+          "genre": "策略",
+          "publisher": "北京豪腾",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "策略 · 3名",
+            "三国"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34818110?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812507",
+          "rank": 45,
+          "title": "向僵尸开炮",
+          "genre": "塔防",
+          "publisher": "大梦龙途",
+          "change": "▼7",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 4名",
+            "末日"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812507?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812568",
+          "rank": 46,
+          "title": "五子棋达人",
+          "genre": "棋类",
+          "publisher": "深圳市一锋科技有限公司",
+          "change": "▲8",
+          "change_dir": "up",
+          "tags": [
+            "棋类 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812568?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967142",
+          "rank": 47,
+          "title": "我还能再玩",
+          "genre": "模拟器",
+          "publisher": "厦门萌桉网络科技有限公司",
+          "change": "▲26",
+          "change_dir": "up",
+          "tags": [
+            "模拟器 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967142?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964127",
+          "rank": 48,
+          "title": "王牌射手",
+          "genre": "",
+          "publisher": "北京伟恩无限信息技术有限公司",
+          "change": "▼6",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964127?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967089",
+          "rank": 49,
+          "title": "休闲大闯关",
+          "genre": "超休闲",
+          "publisher": "重庆斐爵科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "超休闲 · 4名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967089?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812513",
+          "rank": 50,
+          "title": "JJ象棋",
+          "genre": "棋类",
+          "publisher": "竞技世界（成都）网络技术有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "棋类 · 3名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812513?platform=dy_minigame"
+        },
+        {
+          "app_id": "34817084",
+          "rank": 51,
+          "title": "蛋仔派对",
+          "genre": "休闲",
+          "publisher": "网易(杭州)网络有限公司",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 6名",
+            "二次元"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817084?platform=dy_minigame"
+        },
+        {
+          "app_id": "34820822",
+          "rank": 52,
+          "title": "欢喜斗地主",
+          "genre": "斗地主",
+          "publisher": "深圳市其乐游戏科技有限公司",
+          "change": "▲26",
+          "change_dir": "up",
+          "tags": [
+            "斗地主 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34820822?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965034",
+          "rank": 53,
+          "title": "这局有点秀",
+          "genre": "",
+          "publisher": "广州池骋网络科技有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965034?platform=dy_minigame"
+        },
+        {
+          "app_id": "34892815",
+          "rank": 54,
+          "title": "多乐掼蛋",
+          "genre": "扑克",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "▲1",
+          "change_dir": "up",
+          "tags": [
+            "扑克 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892815?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965500",
+          "rank": 55,
+          "title": "别拆我台",
+          "genre": "休闲",
+          "publisher": "青岛汇研互娱网络科技有限公司",
+          "change": "▼18",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 7名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965500?platform=dy_minigame"
+        },
+        {
+          "app_id": "34822599",
+          "rank": 56,
+          "title": "多乐中国象棋",
+          "genre": "棋类",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "棋类 · 4名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822599?platform=dy_minigame"
+        },
+        {
+          "app_id": "34953272",
+          "rank": 57,
+          "title": "勇者乱斗",
+          "genre": "自走棋",
+          "publisher": "杭州电魂",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "自走棋 · 1名",
+            "二次元"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34953272?platform=dy_minigame"
+        },
+        {
+          "app_id": "34813355",
+          "rank": 58,
+          "title": "黑洞入侵",
+          "genre": "休闲",
+          "publisher": "上海福渡网络科技有限公司",
+          "change": "▼8",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 8名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34813355?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966239",
+          "rank": 59,
+          "title": "就你眼神好",
+          "genre": "",
+          "publisher": "北京起跃文化有限公司",
+          "change": "▲6",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966239?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965858",
+          "rank": 60,
+          "title": "工匠小能手",
+          "genre": "二合",
+          "publisher": "深圳动能无线",
+          "change": "▲39",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 6名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965858?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967066",
+          "rank": 61,
+          "title": "藏挺深啊",
+          "genre": "解谜",
+          "publisher": "海南聚合网络科技有限公司",
+          "change": "▲20",
+          "change_dir": "up",
+          "tags": [
+            "解谜 · 2名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967066?platform=dy_minigame"
+        },
+        {
+          "app_id": "34852482",
+          "rank": 62,
+          "title": "染色迷宫",
+          "genre": "休闲",
+          "publisher": "天津能量工坊科技有限公司",
+          "change": "▼11",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 9名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34852482?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812405",
+          "rank": 63,
+          "title": "灵画师",
+          "genre": "开箱",
+          "publisher": "波克",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "开箱 · 1名",
+            "仙侠"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812405?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966957",
+          "rank": 64,
+          "title": "秀翻一切",
+          "genre": "解谜",
+          "publisher": "成都鱼游濠上科技有限公司",
+          "change": "▼51",
+          "change_dir": "down",
+          "tags": [
+            "解谜 · 3名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966957?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966714",
+          "rank": 65,
+          "title": "暴走植物园",
+          "genre": "塔防",
+          "publisher": "广州米娅",
+          "change": "▼7",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 5名",
+            "休闲"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966714?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966885",
+          "rank": 66,
+          "title": "盒子解谜",
+          "genre": "解谜",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "解谜 · 4名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966885?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963778",
+          "rank": 67,
+          "title": "小人大作战",
+          "genre": "休闲",
+          "publisher": "重庆云威科技有限公司",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 10名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963778?platform=dy_minigame"
+        },
+        {
+          "app_id": "34822808",
+          "rank": 68,
+          "title": "造化仙府",
+          "genre": "策略",
+          "publisher": "途游",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "策略 · 4名",
+            "仙侠"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822808?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965684",
+          "rank": 69,
+          "title": "再闯这一关",
+          "genre": "",
+          "publisher": "广州小贝科技有限公司",
+          "change": "▲2",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965684?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963810",
+          "rank": 70,
+          "title": "这关消一消",
+          "genre": "消除",
+          "publisher": "福州联创乐游网络科技有限公司",
+          "change": "▼8",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963810?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812505",
+          "rank": 71,
+          "title": "每天数独",
+          "genre": "休闲益智",
+          "publisher": "深圳三百斤",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "休闲益智 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812505?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964605",
+          "rank": 72,
+          "title": "看谁先上车",
+          "genre": "消除",
+          "publisher": "长沙四五互娱网络科技有限公司",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 5名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964605?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966466",
+          "rank": 73,
+          "title": "我要离开这",
+          "genre": "",
+          "publisher": "厦门市玩转地球科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966466?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964685",
+          "rank": 74,
+          "title": "小人上车",
+          "genre": "消除",
+          "publisher": "长沙指色科技有限公司",
+          "change": "▲11",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 6名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964685?platform=dy_minigame"
+        },
+        {
+          "app_id": "34819837",
+          "rank": 75,
+          "title": "不服来通关",
+          "genre": "塔防",
+          "publisher": "长沙游品",
+          "change": "▲9",
+          "change_dir": "up",
+          "tags": [
+            "塔防 · 6名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34819837?platform=dy_minigame"
+        },
+        {
+          "app_id": "34902328",
+          "rank": 76,
+          "title": "空格之境",
+          "genre": "二合",
+          "publisher": "全民互动",
+          "change": "▲10",
+          "change_dir": "up",
+          "tags": [
+            "二合 · 7名",
+            "宫廷"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34902328?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812533",
+          "rank": 77,
+          "title": "猪了个猪",
+          "genre": "消除",
+          "publisher": "杭州同趣",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 7名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812533?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965897",
+          "rank": 78,
+          "title": "这关超级消",
+          "genre": "消除",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 8名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965897?platform=dy_minigame"
+        },
+        {
+          "app_id": "34822340",
+          "rank": 79,
+          "title": "火柴人逆袭",
+          "genre": "休闲",
+          "publisher": "深圳市指天椒科技有限公司",
+          "change": "▲24",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 11名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822340?platform=dy_minigame"
+        },
+        {
+          "app_id": "34923270",
+          "rank": 80,
+          "title": "拼就完了",
+          "genre": "益智",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34923270?platform=dy_minigame"
+        },
+        {
+          "app_id": "34892625",
+          "rank": 81,
+          "title": "球球无限弹",
+          "genre": "休闲",
+          "publisher": "重庆希鲁鲁克科技有限公司",
+          "change": "▲91",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 12名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892625?platform=dy_minigame"
+        },
+        {
+          "app_id": "34815494",
+          "rank": 82,
+          "title": "超能下蛋鸭",
+          "genre": "卡牌",
+          "publisher": "波克",
+          "change": "▼10",
+          "change_dir": "down",
+          "tags": [
+            "卡牌 · 1名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34815494?platform=dy_minigame"
+        },
+        {
+          "app_id": "34952476",
+          "rank": 83,
+          "title": "开局躲起来",
+          "genre": "塔防",
+          "publisher": "成都初心",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 7名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34952476?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967179",
+          "rank": 84,
+          "title": "超强手速",
+          "genre": "冒险",
+          "publisher": "厦门做一些好玩的游戏有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "冒险 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967179?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964275",
+          "rank": 85,
+          "title": "跳跃高手",
+          "genre": "",
+          "publisher": "光山县新超凡网络科技有限公司",
+          "change": "▼32",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964275?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967180",
+          "rank": 86,
+          "title": "老司机花式停车",
+          "genre": "消除",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "▲59",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 9名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967180?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964064",
+          "rank": 87,
+          "title": "向末日开炮",
+          "genre": "策略",
+          "publisher": "大梦龙途",
+          "change": "▼17",
+          "change_dir": "down",
+          "tags": [
+            "策略 · 5名",
+            "末日"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964064?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966819",
+          "rank": 88,
+          "title": "脑力思维",
+          "genre": "超休闲",
+          "publisher": "厦门市玩转地球科技有限公司",
+          "change": "▼63",
+          "change_dir": "down",
+          "tags": [
+            "超休闲 · 5名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966819?platform=dy_minigame"
+        },
+        {
+          "app_id": "34962853",
+          "rank": 89,
+          "title": "解题超轻松",
+          "genre": "",
+          "publisher": "广州冰尔信息科技有限公司",
+          "change": "▼23",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34962853?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963808",
+          "rank": 90,
+          "title": "逃出生天2",
+          "genre": "",
+          "publisher": "杭州电鳐网络科技有限公司",
+          "change": "▲98",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963808?platform=dy_minigame"
+        },
+        {
+          "app_id": "34872370",
+          "rank": 91,
+          "title": "听说你很菜",
+          "genre": "益智",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "益智 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34872370?platform=dy_minigame"
+        },
+        {
+          "app_id": "34818957",
+          "rank": 92,
+          "title": "兵器王者",
+          "genre": "放置",
+          "publisher": "青岛蓝飞互娱科技股份有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "放置 · 1名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34818957?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965029",
+          "rank": 93,
+          "title": "喵骑战域",
+          "genre": "放置挂机",
+          "publisher": "北京优路互娱科技有限公司",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "放置挂机 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965029?platform=dy_minigame"
+        },
+        {
+          "app_id": "34817289",
+          "rank": 94,
+          "title": "难不倒你吧",
+          "genre": "益智",
+          "publisher": "一克科技（广州）有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 3名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817289?platform=dy_minigame"
+        },
+        {
+          "app_id": "34892707",
+          "rank": 95,
+          "title": "守了个桥",
+          "genre": "塔防",
+          "publisher": "长沙探娱",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "塔防 · 8名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892707?platform=dy_minigame"
+        },
+        {
+          "app_id": "34815530",
+          "rank": 96,
+          "title": "这关难不难",
+          "genre": "消除",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "▲71",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 10名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34815530?platform=dy_minigame"
+        },
+        {
+          "app_id": "34852513",
+          "rank": 97,
+          "title": "JJ麻将",
+          "genre": "麻将",
+          "publisher": "竞技世界（北京）网络技术有限公司",
+          "change": "▼20",
+          "change_dir": "down",
+          "tags": [
+            "麻将 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34852513?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964654",
+          "rank": 98,
+          "title": "超能大冒险",
+          "genre": "",
+          "publisher": "山西滑人科技有限公司",
+          "change": "▼29",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964654?platform=dy_minigame"
+        },
+        {
+          "app_id": "34852688",
+          "rank": 99,
+          "title": "喵喵喵",
+          "genre": "",
+          "publisher": "重庆很开心科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34852688?platform=dy_minigame"
+        },
+        {
+          "app_id": "34823083",
+          "rank": 100,
+          "title": "多乐够级",
+          "genre": "扑克",
+          "publisher": "北京蓝色创想网络科技有限责任公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "扑克 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34823083?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963075",
+          "rank": 101,
+          "title": "小样哪里躲",
+          "genre": "射击",
+          "publisher": "厦门营火科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "射击 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963075?platform=dy_minigame"
+        },
+        {
+          "app_id": "34815162",
+          "rank": 102,
+          "title": "音悦节奏球",
+          "genre": "音乐",
+          "publisher": "厦门真嘟假嘟",
+          "change": "▼11",
+          "change_dir": "down",
+          "tags": [
+            "音乐 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34815162?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963224",
+          "rank": 103,
+          "title": "谁是脑洞王",
+          "genre": "益智",
+          "publisher": "深圳市上玩游戏有限公司",
+          "change": "▲65",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963224?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963244",
+          "rank": 104,
+          "title": "俱乐大玩家",
+          "genre": "对战",
+          "publisher": "大梦龙途",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "对战 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963244?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966934",
+          "rank": 105,
+          "title": "涡轮螺旋桨飞行模拟",
+          "genre": "超休闲",
+          "publisher": "北京安思科技发展有限公司",
+          "change": "▼41",
+          "change_dir": "down",
+          "tags": [
+            "超休闲 · 6名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966934?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964597",
+          "rank": 106,
+          "title": "真消不过你",
+          "genre": "消除",
+          "publisher": "广州小贝科技有限公司",
+          "change": "▼1",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 11名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964597?platform=dy_minigame"
+        },
+        {
+          "app_id": "34823006",
+          "rank": 107,
+          "title": "脑洞玩梗赛",
+          "genre": "益智",
+          "publisher": "苏州橙美信息技术有限公司",
+          "change": "▲58",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 5名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34823006?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812543",
+          "rank": 108,
+          "title": "三国：冰河时代",
+          "genre": "策略",
+          "publisher": "途游",
+          "change": "▲9",
+          "change_dir": "up",
+          "tags": [
+            "策略 · 6名",
+            "三国"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812543?platform=dy_minigame"
+        },
+        {
+          "app_id": "34821103",
+          "rank": 109,
+          "title": "遗弃之地",
+          "genre": "塔防",
+          "publisher": "北京豪腾",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "塔防 · 9名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34821103?platform=dy_minigame"
+        },
+        {
+          "app_id": "34814993",
+          "rank": 110,
+          "title": "俄罗斯方块拼图",
+          "genre": "消除",
+          "publisher": "广州京游",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 12名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34814993?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963220",
+          "rank": 111,
+          "title": "超自然行动组",
+          "genre": "MMORPG",
+          "publisher": "巨人网络（自研）",
+          "change": "▼23",
+          "change_dir": "down",
+          "tags": [
+            "MMORPG · 1名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963220?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812548",
+          "rank": 112,
+          "title": "无尽冬日",
+          "genre": "策略",
+          "publisher": "点点互动",
+          "change": "▲4",
+          "change_dir": "up",
+          "tags": [
+            "策略 · 7名",
+            "末日"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812548?platform=dy_minigame"
+        },
+        {
+          "app_id": "34962897",
+          "rank": 113,
+          "title": "峰哥来解压",
+          "genre": "休闲",
+          "publisher": "长沙市优序科技有限公司",
+          "change": "▲21",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 13名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34962897?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963101",
+          "rank": 114,
+          "title": "阿皮大冒险",
+          "genre": "射击",
+          "publisher": "海南智游星空科技有限公司",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "射击 · 3名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963101?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967092",
+          "rank": 115,
+          "title": "找茬我最劲",
+          "genre": "找茬",
+          "publisher": "快点文化传播（上海）有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "找茬 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967092?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965190",
+          "rank": 116,
+          "title": "无厘头通关",
+          "genre": "",
+          "publisher": "厦门很稳网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965190?platform=dy_minigame"
+        },
+        {
+          "app_id": "34923016",
+          "rank": 117,
+          "title": "消除就是6",
+          "genre": "休闲",
+          "publisher": "广州指上文化传媒有限公司",
+          "change": "▲3",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 14名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34923016?platform=dy_minigame"
+        },
+        {
+          "app_id": "34942481",
+          "rank": 118,
+          "title": "消的有点菜",
+          "genre": "消除",
+          "publisher": "长沙指色",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 13名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34942481?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964213",
+          "rank": 119,
+          "title": "神奇儿童乐园小镇",
+          "genre": "休闲",
+          "publisher": "厦门喵帕鲁科技有限公司",
+          "change": "▼19",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 15名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964213?platform=dy_minigame"
+        },
+        {
+          "app_id": "34821347",
+          "rank": 120,
+          "title": "密室出逃",
+          "genre": "消除",
+          "publisher": "上海止零",
+          "change": "▼19",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 14名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34821347?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965470",
+          "rank": 121,
+          "title": "永不言弃：镜世界",
+          "genre": "",
+          "publisher": "重庆黑耀智能科技研究院有限公司",
+          "change": "▼19",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965470?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967068",
+          "rank": 122,
+          "title": "开心咕卡",
+          "genre": "收纳整理",
+          "publisher": "珠海树帜信息科技有限公司",
+          "change": "▼35",
+          "change_dir": "down",
+          "tags": [
+            "收纳整理 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967068?platform=dy_minigame"
+        },
+        {
+          "app_id": "34817089",
+          "rank": 124,
+          "title": "富豪麻将",
+          "genre": "麻将",
+          "publisher": "在线途游（北京）科技有限公司",
+          "change": "▲7",
+          "change_dir": "up",
+          "tags": [
+            "麻将 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817089?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967114",
+          "rank": 125,
+          "title": "荒野大飙车",
+          "genre": "竞速",
+          "publisher": "深圳市指天椒科技有限公司",
+          "change": "▼50",
+          "change_dir": "down",
+          "tags": [
+            "竞速 · 2名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967114?platform=dy_minigame"
+        },
+        {
+          "app_id": "34852532",
+          "rank": 127,
+          "title": "解压火锅店",
+          "genre": "消除",
+          "publisher": "成都木木互娱科技有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 16名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34852532?platform=dy_minigame"
+        },
+        {
+          "app_id": "34952483",
+          "rank": 128,
+          "title": "蛋仔乐园跑酷",
+          "genre": "跑酷",
+          "publisher": "厦门流萤之夏网络科技有限公司",
+          "change": "▼4",
+          "change_dir": "down",
+          "tags": [
+            "跑酷 · 1名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34952483?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812521",
+          "rank": 129,
+          "title": "跃动小子",
+          "genre": "开箱",
+          "publisher": "波克",
+          "change": "▼36",
+          "change_dir": "down",
+          "tags": [
+            "开箱 · 2名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812521?platform=dy_minigame"
+        },
+        {
+          "app_id": "34902346",
+          "rank": 130,
+          "title": "汤姆猫跑酷",
+          "genre": "跑酷",
+          "publisher": "广州金科文化",
+          "change": "▼7",
+          "change_dir": "down",
+          "tags": [
+            "跑酷 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34902346?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966506",
+          "rank": 131,
+          "title": "又消麻了",
+          "genre": "消除",
+          "publisher": "海南麦豆信息科技有限公司",
+          "change": "▼37",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 17名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966506?platform=dy_minigame"
+        },
+        {
+          "app_id": "34822490",
+          "rank": 133,
+          "title": "找个啥",
+          "genre": "休闲",
+          "publisher": "长沙指米网络科技有限公司",
+          "change": "▼19",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 16名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34822490?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812525",
+          "rank": 134,
+          "title": "次神光之觉醒",
+          "genre": "放置",
+          "publisher": "途游",
+          "change": "▲2",
+          "change_dir": "up",
+          "tags": [
+            "放置 · 2名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812525?platform=dy_minigame"
+        },
+        {
+          "app_id": "34818202",
+          "rank": 136,
+          "title": "高速大亨",
+          "genre": "经营",
+          "publisher": "武汉智地卓越信息科技有限公司",
+          "change": "▲42",
+          "change_dir": "up",
+          "tags": [
+            "经营 · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34818202?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965811",
+          "rank": 137,
+          "title": "全民爆梗王",
+          "genre": "益智",
+          "publisher": "广州双百信息科技有限公司",
+          "change": "▲7",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 6名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965811?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812608",
+          "rank": 138,
+          "title": "手机反恐特别行动",
+          "genre": "射击",
+          "publisher": "欢乐扬帆",
+          "change": "▲10",
+          "change_dir": "up",
+          "tags": [
+            "射击 · 4名",
+            "末日"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812608?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965835",
+          "rank": 139,
+          "title": "最牛大冒险",
+          "genre": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "▼105",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965835?platform=dy_minigame"
+        },
+        {
+          "app_id": "34821222",
+          "rank": 140,
+          "title": "超级消消",
+          "genre": "消除",
+          "publisher": "广州联曼信息科技有限公司",
+          "change": "▼30",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 18名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34821222?platform=dy_minigame"
+        },
+        {
+          "app_id": "34813762",
+          "rank": 141,
+          "title": "芒果斗地主",
+          "genre": "斗地主",
+          "publisher": "深圳市林子互娱科技有限公司",
+          "change": "▲23",
+          "change_dir": "up",
+          "tags": [
+            "斗地主 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34813762?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965415",
+          "rank": 143,
+          "title": "美职篮奇迹梦之队",
+          "genre": "体育竞技",
+          "publisher": "深圳市柚游信息技术有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "体育竞技 · 1名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965415?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965898",
+          "rank": 144,
+          "title": "十万八千里",
+          "genre": "休闲",
+          "publisher": "上海阳笙信息技术服务有限公司",
+          "change": "▼87",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 17名",
+            "西游"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965898?platform=dy_minigame"
+        },
+        {
+          "app_id": "34819506",
+          "rank": 145,
+          "title": "疯狂的俄罗斯方块",
+          "genre": "消除",
+          "publisher": "长沙探娱",
+          "change": "▼17",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 19名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34819506?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963906",
+          "rank": 146,
+          "title": "逃生指南",
+          "genre": "跑酷",
+          "publisher": "广州童梦岛科技有限公司",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "跑酷 · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963906?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963444",
+          "rank": 147,
+          "title": "斗破苍穹：斗帝之路",
+          "genre": "动作",
+          "publisher": "三七集团",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "动作 · 1名",
+            "仙侠"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963444?platform=dy_minigame"
+        },
+        {
+          "app_id": "34892819",
+          "rank": 148,
+          "title": "你脑洞真棒",
+          "genre": "益智",
+          "publisher": "深圳海草科技有限公司",
+          "change": "▼37",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 7名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892819?platform=dy_minigame"
+        },
+        {
+          "app_id": "34892826",
+          "rank": 150,
+          "title": "英雄大对决",
+          "genre": "塔防",
+          "publisher": "海南嘉晟网络科技有限公司",
+          "change": "▲9",
+          "change_dir": "up",
+          "tags": [
+            "塔防 · 10名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892826?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967069",
+          "rank": 151,
+          "title": "英雄召唤行动",
+          "genre": "超休闲",
+          "publisher": "厦门索润网络科技有限公司",
+          "change": "▼14",
+          "change_dir": "down",
+          "tags": [
+            "超休闲 · 9名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967069?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966125",
+          "rank": 152,
+          "title": "牌没有问题",
+          "genre": "",
+          "publisher": "广州联曼信息科技有限公司",
+          "change": "▲2",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966125?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964950",
+          "rank": 153,
+          "title": "碰撞飞车模拟",
+          "genre": "模拟器",
+          "publisher": "厦门妙游生花信息科技有限公司",
+          "change": "▼2",
+          "change_dir": "down",
+          "tags": [
+            "模拟器 · 2名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964950?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966072",
+          "rank": 154,
+          "title": "真能整活",
+          "genre": "",
+          "publisher": "厦门畅爆游戏科技有限公司",
+          "change": "▼48",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966072?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812532",
+          "rank": 155,
+          "title": "指尖幻影",
+          "genre": "塔防",
+          "publisher": "乘游科技",
+          "change": "▼15",
+          "change_dir": "down",
+          "tags": [
+            "塔防 · 11名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812532?platform=dy_minigame"
+        },
+        {
+          "app_id": "34902852",
+          "rank": 156,
+          "title": "霓虹骑手",
+          "genre": "",
+          "publisher": "天津津版数融传媒有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34902852?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812523",
+          "rank": 157,
+          "title": "开心消消乐",
+          "genre": "消除",
+          "publisher": "北京乐元素",
+          "change": "▼8",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 20名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812523?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812540",
+          "rank": 158,
+          "title": "球球大作战",
+          "genre": "IO",
+          "publisher": "巨人网络（自研）",
+          "change": "▼5",
+          "change_dir": "down",
+          "tags": [
+            "IO · 2名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812540?platform=dy_minigame"
+        },
+        {
+          "app_id": "34820407",
+          "rank": 159,
+          "title": "修勾逃生巨人危机",
+          "genre": "射击",
+          "publisher": "深圳掌上方",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [
+            "射击 · 5名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34820407?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964445",
+          "rank": 160,
+          "title": "操作真牛",
+          "genre": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "▼141",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964445?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966370",
+          "rank": 161,
+          "title": "消除我最猛",
+          "genre": "消除",
+          "publisher": "海南乐果互娱科技有限公司",
+          "change": "▼32",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 21名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966370?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967067",
+          "rank": 162,
+          "title": "闯关无止境",
+          "genre": "超休闲",
+          "publisher": "杭州保时米智能技术有限公司",
+          "change": "▼43",
+          "change_dir": "down",
+          "tags": [
+            "超休闲 · 10名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967067?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964310",
+          "rank": 163,
+          "title": "木雕3D",
+          "genre": "休闲",
+          "publisher": "厦门玩变体网络科技有限公司",
+          "change": "▼42",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 18名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964310?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966299",
+          "rank": 164,
+          "title": "不服就别玩",
+          "genre": "",
+          "publisher": "成都手盟网络科技有限公司",
+          "change": "▼14",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966299?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963117",
+          "rank": 165,
+          "title": "镇邪人",
+          "genre": "休闲",
+          "publisher": "三七集团",
+          "change": "▲12",
+          "change_dir": "up",
+          "tags": [
+            "休闲 · 19名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963117?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812588",
+          "rank": 166,
+          "title": "JJ斗地主",
+          "genre": "斗地主",
+          "publisher": "竞技世界（北京）网络技术有限公司",
+          "change": "▲7",
+          "change_dir": "up",
+          "tags": [
+            "斗地主 · 4名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812588?platform=dy_minigame"
+        },
+        {
+          "app_id": "34817970",
+          "rank": 167,
+          "title": "大丰收",
+          "genre": "消除",
+          "publisher": "北京米兜科技有限公司",
+          "change": "▲7",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 22名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817970?platform=dy_minigame"
+        },
+        {
+          "app_id": "34952481",
+          "rank": 168,
+          "title": "开局带把枪",
+          "genre": "射击",
+          "publisher": "北京空岛",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "射击 · 6名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34952481?platform=dy_minigame"
+        },
+        {
+          "app_id": "34816187",
+          "rank": 169,
+          "title": "脑洞画线我最强",
+          "genre": "休闲",
+          "publisher": "深圳市梦想畅游科技有限公司",
+          "change": "▼3",
+          "change_dir": "down",
+          "tags": [
+            "休闲 · 20名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34816187?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965997",
+          "rank": 170,
+          "title": "我智商满分",
+          "genre": "益智",
+          "publisher": "北京木童科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "益智 · 8名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965997?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965748",
+          "rank": 171,
+          "title": "模拟小世界",
+          "genre": "",
+          "publisher": "海南柠檬创想科技有限公司",
+          "change": "▲21",
+          "change_dir": "up",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965748?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965318",
+          "rank": 172,
+          "title": "动动大脑汁",
+          "genre": "",
+          "publisher": "深圳市欢乐畅玩科技有限公司",
+          "change": "▼20",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965318?platform=dy_minigame"
+        },
+        {
+          "app_id": "34817616",
+          "rank": 173,
+          "title": "全民象棋",
+          "genre": "棋类",
+          "publisher": "南京莫邪网络科技有限公司",
+          "change": "▼38",
+          "change_dir": "down",
+          "tags": [
+            "棋类 · 5名",
+            "体育"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817616?platform=dy_minigame"
+        },
+        {
+          "app_id": "34812555",
+          "rank": 175,
+          "title": "鱼吃鱼",
+          "genre": "IO",
+          "publisher": "广州德道",
+          "change": "▲9",
+          "change_dir": "up",
+          "tags": [
+            "IO · 3名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34812555?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963473",
+          "rank": 176,
+          "title": "脑子挺好的",
+          "genre": "益智",
+          "publisher": "武汉市掌上乐玩科技有限公司",
+          "change": "▲11",
+          "change_dir": "up",
+          "tags": [
+            "益智 · 9名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963473?platform=dy_minigame"
+        },
+        {
+          "app_id": "34815586",
+          "rank": 177,
+          "title": "永远的蔚蓝星球",
+          "genre": "塔防",
+          "publisher": "9377系",
+          "change": "▲9",
+          "change_dir": "up",
+          "tags": [
+            "塔防 · 12名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34815586?platform=dy_minigame"
+        },
+        {
+          "app_id": "34967065",
+          "rank": 178,
+          "title": "开局就疯",
+          "genre": "超休闲",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "▼35",
+          "change_dir": "down",
+          "tags": [
+            "超休闲 · 12名"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34967065?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963067",
+          "rank": 179,
+          "title": "火锅串串消",
+          "genre": "消除",
+          "publisher": "成都木木互娱",
+          "change": "▲6",
+          "change_dir": "up",
+          "tags": [
+            "消除 · 23名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963067?platform=dy_minigame"
+        },
+        {
+          "app_id": "34922488",
+          "rank": 180,
+          "title": "消不过我吧",
+          "genre": "消除",
+          "publisher": "厦门奇象网络技术有限公司",
+          "change": "▼11",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 24名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34922488?platform=dy_minigame"
+        },
+        {
+          "app_id": "34964095",
+          "rank": 181,
+          "title": "简单来两局",
+          "genre": "",
+          "publisher": "广州指上文化传媒有限公司",
+          "change": "▼51",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34964095?platform=dy_minigame"
+        },
+        {
+          "app_id": "34922526",
+          "rank": 182,
+          "title": "脑洞王挑战",
+          "genre": "",
+          "publisher": "深圳市上玩游戏有限公司",
+          "change": "▼12",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34922526?platform=dy_minigame"
+        },
+        {
+          "app_id": "34816959",
+          "rank": 183,
+          "title": "黑洞清扫大作战",
+          "genre": "休闲",
+          "publisher": "深圳市优智信息技术有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "休闲 · 21名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34816959?platform=dy_minigame"
+        },
+        {
+          "app_id": "34892538",
+          "rank": 184,
+          "title": "通关来解压",
+          "genre": "消除",
+          "publisher": "武汉智地卓越信息科技有限公司",
+          "change": "▼52",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 25名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34892538?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966553",
+          "rank": 185,
+          "title": "单挑排球",
+          "genre": "",
+          "publisher": "武汉爱物极物科技有限公司",
+          "change": "▼30",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966553?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963659",
+          "rank": 187,
+          "title": "一点都不简单",
+          "genre": "",
+          "publisher": "",
+          "change": "▼183",
+          "change_dir": "down",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963659?platform=dy_minigame"
+        },
+        {
+          "app_id": "34952973",
+          "rank": 189,
+          "title": "滑动消除",
+          "genre": "消除",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "▼27",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 26名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34952973?platform=dy_minigame"
+        },
+        {
+          "app_id": "34965134",
+          "rank": 191,
+          "title": "神级手速",
+          "genre": "",
+          "publisher": "重庆苍玄科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34965134?platform=dy_minigame"
+        },
+        {
+          "app_id": "34902802",
+          "rank": 192,
+          "title": "这关不简单",
+          "genre": "益智",
+          "publisher": "北京起跃文化有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "益智 · 11名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34902802?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966123",
+          "rank": 193,
+          "title": "消沙子",
+          "genre": "消除",
+          "publisher": "长沙指色网络科技有限公司",
+          "change": "▼18",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 27名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966123?platform=dy_minigame"
+        },
+        {
+          "app_id": "34817704",
+          "rank": 194,
+          "title": "一起推方块",
+          "genre": "消除",
+          "publisher": "长沙探娱",
+          "change": "▼11",
+          "change_dir": "down",
+          "tags": [
+            "消除 · 28名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34817704?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966473",
+          "rank": 195,
+          "title": "智商在燃烧",
+          "genre": "",
+          "publisher": "重庆宸启互娱科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966473?platform=dy_minigame"
+        },
+        {
+          "app_id": "34821362",
+          "rank": 196,
+          "title": "帮我解压吧",
+          "genre": "消除",
+          "publisher": "厦门很棒网络科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "消除 · 29名",
+            "现代"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34821362?platform=dy_minigame"
+        },
+        {
+          "app_id": "34963908",
+          "rank": 197,
+          "title": "悟空与唐僧",
+          "genre": "塔防",
+          "publisher": "北京蜜獾工坊科技有限公司",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "塔防 · 13名",
+            "西游"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34963908?platform=dy_minigame"
+        },
+        {
+          "app_id": "34813081",
+          "rank": 198,
+          "title": "看谁能打过",
+          "genre": "塔防",
+          "publisher": "长沙游品",
+          "change": "",
+          "change_dir": "",
+          "tags": [
+            "塔防 · 14名",
+            "魔幻"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34813081?platform=dy_minigame"
+        },
+        {
+          "app_id": "34966472",
+          "rank": 200,
+          "title": "脑子有点梗",
+          "genre": "益智",
+          "publisher": "厦门奇象网络技术有限公司",
+          "change": "▼111",
+          "change_dir": "down",
+          "tags": [
+            "益智 · 12名",
+            "其他"
+          ],
+          "url": "https://ai.xianjianwendao.com/kb/rank/app/34966472?platform=dy_minigame"
+        }
+      ],
+      "genre_counts": [
+        {
+          "genre": "消除",
+          "count": 30
+        },
+        {
+          "genre": "休闲",
+          "count": 21
+        },
+        {
+          "genre": "塔防",
+          "count": 14
+        },
+        {
+          "genre": "超休闲",
+          "count": 13
+        },
+        {
+          "genre": "益智",
+          "count": 12
+        },
+        {
+          "genre": "二合",
+          "count": 7
+        },
+        {
+          "genre": "策略",
+          "count": 7
+        },
+        {
+          "genre": "射击",
+          "count": 6
+        },
+        {
+          "genre": "棋类",
+          "count": 5
+        },
+        {
+          "genre": "斗地主",
+          "count": 4
+        },
+        {
+          "genre": "解谜",
+          "count": 4
+        },
+        {
+          "genre": "IO",
+          "count": 3
+        },
+        {
+          "genre": "休闲益智",
+          "count": 3
+        },
+        {
+          "genre": "扑克",
+          "count": 3
+        },
+        {
+          "genre": "跑酷",
+          "count": 3
+        },
+        {
+          "genre": "体育竞技",
+          "count": 2
+        },
+        {
+          "genre": "冒险",
+          "count": 2
+        },
+        {
+          "genre": "女性经营",
+          "count": 2
+        },
+        {
+          "genre": "对战",
+          "count": 2
+        },
+        {
+          "genre": "开箱",
+          "count": 2
+        },
+        {
+          "genre": "找茬",
+          "count": 2
+        },
+        {
+          "genre": "放置",
+          "count": 2
+        },
+        {
+          "genre": "模拟器",
+          "count": 2
+        },
+        {
+          "genre": "竞速",
+          "count": 2
+        },
+        {
+          "genre": "经营",
+          "count": 2
+        },
+        {
+          "genre": "音乐",
+          "count": 2
+        },
+        {
+          "genre": "麻将",
+          "count": 2
+        },
+        {
+          "genre": "MMORPG",
+          "count": 1
+        },
+        {
+          "genre": "动作",
+          "count": 1
+        },
+        {
+          "genre": "卡牌",
+          "count": 1
+        },
+        {
+          "genre": "女性",
+          "count": 1
+        },
+        {
+          "genre": "寻物",
+          "count": 1
+        },
+        {
+          "genre": "收纳整理",
+          "count": 1
+        },
+        {
+          "genre": "放置挂机",
+          "count": 1
+        },
+        {
+          "genre": "桌游",
+          "count": 1
+        },
+        {
+          "genre": "模拟经营",
+          "count": 1
+        },
+        {
+          "genre": "自走棋",
+          "count": 1
+        },
+        {
+          "genre": "螺丝",
+          "count": 1
+        }
+      ]
+    }
+  },
+  "errors": []
+}

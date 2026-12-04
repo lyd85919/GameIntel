@@ -2,18 +2,18 @@
   "schema_version": 1,
   "track": "steam-strategy",
   "title": "Steam 卡牌 / 构筑 / 策略",
-  "generated_at": "2026-12-03T14:04:00+00:00",
-  "source_snapshot": "data/research/steam/2026-12-02.json",
-  "snapshot_date": "2026-12-02",
+  "generated_at": "2026-12-04T01:59:01+00:00",
+  "source_snapshot": "data/research/steam/2026-12-04.json",
+  "snapshot_date": "2026-12-04",
   "trend": {
-    "available": false,
-    "new": 0,
+    "available": true,
+    "new": 5,
     "dropped": 0,
     "dropped_keys": [],
-    "previous_date": null
+    "previous_date": "2026-12-02"
   },
   "collection": {
-    "fetched_at": "2026-12-02T12:37:34+00:00",
+    "fetched_at": "2026-12-04T01:59:01+00:00",
     "errors": []
   },
   "failed_samples": [
@@ -110,11 +110,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5304,
+        "total_reviews": 5305,
         "positive_pct": 93,
         "recent_reviews": 11,
-        "recent_positive_pct": 72,
-        "ccu": 23
+        "recent_positive_pct": 81,
+        "ccu": 21
       },
       "store_url": "https://store.steampowered.com/app/601840/",
       "evidence": [
@@ -122,8 +122,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 1,
+        "ccu_delta": -2
       },
       "is_new": false
     },
@@ -132,7 +132,7 @@
       "name": "Slay the Spire",
       "market": "steam",
       "release_date": "Jan 23, 2019",
-      "price": "$24.99",
+      "price": "$6.24",
       "developers": [
         "Mega Crit"
       ],
@@ -159,11 +159,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77689,
+        "total_reviews": 77705,
         "positive_pct": 97,
-        "recent_reviews": 911,
-        "recent_positive_pct": 95,
-        "ccu": 6829
+        "recent_reviews": 871,
+        "recent_positive_pct": 94,
+        "ccu": 4141
       },
       "store_url": "https://store.steampowered.com/app/646570/",
       "evidence": [
@@ -171,8 +171,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 16,
+        "ccu_delta": -2688
       },
       "is_new": false
     },
@@ -210,9 +210,9 @@
       "feedback": {
         "total_reviews": 6331,
         "positive_pct": 89,
-        "recent_reviews": 30,
-        "recent_positive_pct": 86,
-        "ccu": 39
+        "recent_reviews": 31,
+        "recent_positive_pct": 87,
+        "ccu": 46
       },
       "store_url": "https://store.steampowered.com/app/861540/",
       "evidence": [
@@ -220,8 +220,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 0,
+        "ccu_delta": 7
       },
       "is_new": false
     },
@@ -262,7 +262,7 @@
         "positive_pct": 92,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 20
+        "ccu": 18
       },
       "store_url": "https://store.steampowered.com/app/998740/",
       "evidence": [
@@ -270,8 +270,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 0,
+        "ccu_delta": -2
       },
       "is_new": false
     },
@@ -308,11 +308,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77394,
+        "total_reviews": 77402,
         "positive_pct": 96,
-        "recent_reviews": 906,
-        "recent_positive_pct": 95,
-        "ccu": 928
+        "recent_reviews": 853,
+        "recent_positive_pct": 96,
+        "ccu": 869
       },
       "store_url": "https://store.steampowered.com/app/1092790/",
       "evidence": [
@@ -320,8 +320,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 8,
+        "ccu_delta": -59
       },
       "is_new": false
     },
@@ -356,11 +356,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 12286,
+        "total_reviews": 12285,
         "positive_pct": 96,
-        "recent_reviews": 28,
+        "recent_reviews": 27,
         "recent_positive_pct": 100,
-        "ccu": 105
+        "ccu": 74
       },
       "store_url": "https://store.steampowered.com/app/1102190/",
       "evidence": [
@@ -368,8 +368,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": -1,
+        "ccu_delta": -31
       },
       "is_new": false
     },
@@ -408,9 +408,9 @@
       "feedback": {
         "total_reviews": 5363,
         "positive_pct": 94,
-        "recent_reviews": 28,
-        "recent_positive_pct": 85,
-        "ccu": 100
+        "recent_reviews": 25,
+        "recent_positive_pct": 88,
+        "ccu": 88
       },
       "store_url": "https://store.steampowered.com/app/1404850/",
       "evidence": [
@@ -418,8 +418,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 0,
+        "ccu_delta": -12
       },
       "is_new": false
     },
@@ -458,9 +458,9 @@
       "feedback": {
         "total_reviews": 5380,
         "positive_pct": 91,
-        "recent_reviews": 28,
+        "recent_reviews": 26,
         "recent_positive_pct": 100,
-        "ccu": 49
+        "ccu": 60
       },
       "store_url": "https://store.steampowered.com/app/1811990/",
       "evidence": [
@@ -468,8 +468,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 0,
+        "ccu_delta": 11
       },
       "is_new": false
     },
@@ -499,7 +499,14 @@
         "Inventory Management",
         "Turn-Based",
         "Roguelike Deckbuilder",
-        "Deckbuilding"
+        "Deckbuilding",
+        "2D",
+        "Roguelike",
+        "Fantasy",
+        "Strategy",
+        "Building",
+        "Choices Matter",
+        "Turn-Based Strategy"
       ],
       "classification": {
         "group": "direct",
@@ -510,11 +517,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 4134,
+        "total_reviews": 4135,
         "positive_pct": 87,
         "recent_reviews": 18,
         "recent_positive_pct": 66,
-        "ccu": 110
+        "ccu": 129
       },
       "store_url": "https://store.steampowered.com/app/1970580/",
       "evidence": [
@@ -522,8 +529,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 1,
+        "ccu_delta": 19
       },
       "is_new": false
     },
@@ -560,11 +567,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 106221,
+        "total_reviews": 106242,
         "positive_pct": 98,
-        "recent_reviews": 1341,
+        "recent_reviews": 1292,
         "recent_positive_pct": 96,
-        "ccu": 5965
+        "ccu": 6450
       },
       "store_url": "https://store.steampowered.com/app/2379780/",
       "evidence": [
@@ -572,8 +579,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 21,
+        "ccu_delta": 485
       },
       "is_new": false
     },
@@ -610,11 +617,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 95,
-        "positive_pct": 96,
+        "total_reviews": 118,
+        "positive_pct": 97,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 105
+        "ccu": 79
       },
       "store_url": "https://store.steampowered.com/app/3991790/",
       "evidence": [
@@ -622,17 +629,67 @@
       ],
       "confidence": "public_snapshot",
       "change": {
+        "reviews_delta": 23,
+        "ccu_delta": -26
+      },
+      "is_new": false
+    },
+    {
+      "id": "steam:4075630",
+      "name": "Bloomies",
+      "market": "steam",
+      "release_date": "Dec 2, 2026",
+      "price": "$5.59",
+      "developers": [
+        "Silvanuz"
+      ],
+      "publishers": [
+        "Silvanuz"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation"
+      ],
+      "tags": [
+        "Desktop Companion",
+        "Auto Battler",
+        "Idler",
+        "Creature Collector",
+        "Incremental"
+      ],
+      "classification": {
+        "group": "other",
+        "deckbuilder": false,
+        "roguelike": false,
+        "tactics": false,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 12
+      },
+      "store_url": "https://store.steampowered.com/app/4075630/",
+      "evidence": [
+        "https://store.steampowered.com/app/4075630/"
+      ],
+      "confidence": "public_snapshot",
+      "change": {
         "reviews_delta": null,
         "ccu_delta": null
       },
-      "is_new": false
+      "is_new": true
     },
     {
       "id": "steam:4084400",
       "name": "Astral Throne II: Age of the Phoenix",
       "market": "steam",
       "release_date": "Nov 26, 2026",
-      "price": "$17.99",
+      "price": "$19.99",
       "developers": [
         "Zero Sun Games"
       ],
@@ -659,11 +716,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 35,
-        "positive_pct": 80,
+        "total_reviews": 39,
+        "positive_pct": 82,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 13
+        "ccu": 14
       },
       "store_url": "https://store.steampowered.com/app/4084400/",
       "evidence": [
@@ -671,8 +728,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 4,
+        "ccu_delta": 1
       },
       "is_new": false
     },
@@ -729,9 +786,174 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": 0
       },
       "is_new": false
+    },
+    {
+      "id": "steam:4254920",
+      "name": "Possessed Kingdom",
+      "market": "steam",
+      "release_date": "Dec 3, 2026",
+      "price": "$10.39",
+      "developers": [
+        "Pipa Studios"
+      ],
+      "publishers": [
+        "Pipa Studios"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Auto Battler",
+        "Turn-Based Strategy",
+        "Base Building",
+        "Strategy",
+        "Card Battler",
+        "Roguelike",
+        "Deckbuilding",
+        "Tactical",
+        "Economy",
+        "Dark Fantasy",
+        "Medieval"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 1
+      },
+      "store_url": "https://store.steampowered.com/app/4254920/",
+      "evidence": [
+        "https://store.steampowered.com/app/4254920/"
+      ],
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": true
+    },
+    {
+      "id": "steam:4546890",
+      "name": "Noblefold: Kingdoms of Chance",
+      "market": "steam",
+      "release_date": "Dec 3, 2026",
+      "price": "$2.99",
+      "developers": [
+        "Noblefold Studios"
+      ],
+      "publishers": [
+        "Noblefold Studios"
+      ],
+      "genres": [
+        "Indie",
+        "Strategy"
+      ],
+      "tags": [
+        "Roguelike Deckbuilder",
+        "Card Game",
+        "Gambling",
+        "Deckbuilding",
+        "Management",
+        "Medieval",
+        "Strategy",
+        "Card Battler",
+        "Roguelike",
+        "Resource Management",
+        "Choices Matter",
+        "Economy"
+      ],
+      "classification": {
+        "group": "direct",
+        "deckbuilder": true,
+        "roguelike": true,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 1
+      },
+      "store_url": "https://store.steampowered.com/app/4546890/",
+      "evidence": [
+        "https://store.steampowered.com/app/4546890/"
+      ],
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": true
+    },
+    {
+      "id": "steam:4614970",
+      "name": "Plink Lab",
+      "market": "steam",
+      "release_date": "Dec 3, 2026",
+      "price": "$3.24",
+      "developers": [
+        "Type Ten"
+      ],
+      "publishers": [
+        "Type Ten",
+        "Drillhounds",
+        "Gamersky Games"
+      ],
+      "genres": [
+        "Casual",
+        "Indie",
+        "Simulation",
+        "Strategy"
+      ],
+      "tags": [
+        "Incremental",
+        "Idler",
+        "Economy",
+        "Physics",
+        "Capitalism"
+      ],
+      "classification": {
+        "group": "adjacent",
+        "deckbuilder": false,
+        "roguelike": false,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": 48,
+        "positive_pct": 77,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 173
+      },
+      "store_url": "https://store.steampowered.com/app/4614970/",
+      "evidence": [
+        "https://store.steampowered.com/app/4614970/"
+      ],
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": true
     },
     {
       "id": "steam:4679490",
@@ -774,11 +996,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 32,
-        "positive_pct": 93,
+        "total_reviews": 34,
+        "positive_pct": 94,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 40
+        "ccu": 15
       },
       "store_url": "https://store.steampowered.com/app/4679490/",
       "evidence": [
@@ -786,8 +1008,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 2,
+        "ccu_delta": -25
       },
       "is_new": false
     },
@@ -844,7 +1066,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": 0
       },
       "is_new": false
     },
@@ -903,9 +1125,65 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": 0
       },
       "is_new": false
+    },
+    {
+      "id": "steam:5262660",
+      "name": "Micro Generals",
+      "market": "steam",
+      "release_date": "Dec 2, 2026",
+      "price": "$3.99",
+      "developers": [
+        "David Vicente Font"
+      ],
+      "publishers": [
+        "VFE"
+      ],
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "tags": [
+        "Action",
+        "Strategy",
+        "Auto Battler",
+        "Tower Defense",
+        "2D Platformer",
+        "Side Scroller",
+        "Wargame",
+        "2D",
+        "Cartoony",
+        "Military",
+        "Old School",
+        "Tactical"
+      ],
+      "classification": {
+        "group": "adjacent",
+        "deckbuilder": false,
+        "roguelike": false,
+        "tactics": true,
+        "coop": false,
+        "pvp": false
+      },
+      "feedback": {
+        "total_reviews": null,
+        "positive_pct": null,
+        "recent_reviews": null,
+        "recent_positive_pct": null,
+        "ccu": 0
+      },
+      "store_url": "https://store.steampowered.com/app/5262660/",
+      "evidence": [
+        "https://store.steampowered.com/app/5262660/"
+      ],
+      "confidence": "public_snapshot",
+      "change": {
+        "reviews_delta": null,
+        "ccu_delta": null
+      },
+      "is_new": true
     },
     {
       "id": "steam:5321090",
@@ -955,7 +1233,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": 0
       },
       "is_new": false
     },
@@ -981,14 +1259,7 @@
         "Strategy",
         "Board Game",
         "Turn-Based Strategy",
-        "Turn-Based Tactics",
-        "3D",
-        "Chess",
-        "Colorful",
-        "Stylized",
-        "Top-Down",
-        "Family Friendly",
-        "Comedy"
+        "Turn-Based Tactics"
       ],
       "classification": {
         "group": "adjacent",
@@ -1012,12 +1283,61 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": 0
       },
       "is_new": false
     }
   ],
   "content": [
+    {
+      "id": "possessed-kingdom-launch-20261203",
+      "title": "Possessed Kingdom融合卡牌经济与战术路线",
+      "summary": "十二月三日发行的独立策略游戏以回合制卡牌管理经济、防御和军队。玩家可以规划部队进攻路线，决定继续投资还是发起攻击，并通过刷新寻找适合自身构筑的卡牌及对手，胜利后可夺取卡牌。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4254920/Possessed_Kingdom/",
+      "date": "2026-12-04",
+      "type": "新品发行",
+      "tags": [
+        "卡牌构筑",
+        "轻战术",
+        "经济"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
+    {
+      "id": "paw-fort-ios-launch-20261202",
+      "title": "Paw Fort融合二合塔防与波次构筑",
+      "summary": "十二月二日发现的这款动物塔防手游允许拖动相同单位合成升级，相邻英雄可以形成增益，每波还可选择技能卡。装备支持三件合成，战役每关包含二十波敌人，并提供无尽模式。",
+      "source": "App Store",
+      "url": "https://apps.apple.com/au/app/paw-fort-merge-defense/id6836167607",
+      "date": "2026-12-04",
+      "type": "新品发行",
+      "tags": [
+        "二合",
+        "塔防",
+        "技能构筑",
+        "海外新品雷达"
+      ],
+      "market": "casual_mobile",
+      "origin": "daily"
+    },
+    {
+      "id": "noblefold-launch-20261203",
+      "title": "Noblefold将二十一点规则与王国经营结合",
+      "summary": "十二月三日发行的独立策略游戏以二十一点为基础，玩家可升级附加牌型收益，并利用王冠卡改变抽牌过程，但会增加被发现的风险。王国资产也参与局内经济，形成卡牌决策与领地经营的关联。",
+      "source": "Steam",
+      "url": "https://store.steampowered.com/app/4546890/Noblefold_Kingdoms_of_Chance/",
+      "date": "2026-12-04",
+      "type": "新品发行",
+      "tags": [
+        "卡牌构筑",
+        "经营",
+        "风险决策"
+      ],
+      "market": "steam",
+      "origin": "daily"
+    },
     {
       "id": "micro-generals-launch-20261202",
       "title": "Micro Generals采用单线推进的横版即时战术",

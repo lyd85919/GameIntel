@@ -1,7 +1,7 @@
 # Steam 休闲 / 三消 / 二合 / 模拟经营 — 本地分析包
 
-- 生成：2026-12-03T14:04:00+00:00
-- 快照日期：2026-12-03
+- 生成：2026-12-04T01:59:41+00:00
+- 快照日期：2026-12-04
 - 品类：4 个
 
 ## 怎么用
@@ -26,92 +26,91 @@ git pull
 
 | 品类 | 口径 | 样本 | 品类总量 | 评价中位数 | 好评率中位数 | 在线中位数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 三消 / Match 3 | Valve Top Sellers | 14 | 1,752 | 1,337 | 93% | 75 |
-| Cozy / 放松 | Valve Top Sellers | 15 | 7,828 | 2,122 | 95% | 1,131 |
-| 模拟经营 / Management | Valve Top Sellers | 11 | 15,047 | 10,817 | 96% | 5,168 |
-| 二合 / Merge（人工种子） | 人工种子 | 8 | — | 85 | 83% | 5 |
+| 三消 / Match 3 | Valve Top Sellers | 14 | 1,754 | 1,130 | 93% | 69 |
+| Cozy / 放松 | Valve Top Sellers | 15 | 7,865 | 1,929 | 93% | 1,064 |
+| 模拟经营 / Management | Valve Top Sellers | 10 | 15,078 | 9,131 | 94% | 4,862 |
+| 二合 / Merge（人工种子） | 人工种子 | 8 | — | 85 | 83% | 4 |
 
 ## 三消 / Match 3
 
-Valve 标签 Top Sellers 前 14 名；该标签全量 1,752 款。
-首期快照，暂无对比；下次采集后开始计算变化。
+Valve 标签 Top Sellers 前 14 名；该标签全量 1,754 款。
+对比 2026-12-03：新进 1，掉榜 2。
 已排除 1 款标签噪声，原始快照未删除：Heartspell: Horizon Academy（标签：Dating Sim、Visual Novel）
 
 | 名次 | 游戏 | 发行 | 价格 | 评价 | 好评率 | 在线 | 较上期 | 标签 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Gems of War - Puzzle RPG | Nov 20, 2014 | 免费 | 4,889 | 75% | 583 | — | Free to Play, Match 3, Puzzle, Card Game |
-| 2 | Puzzle Quest: Immortal Edition | Sep 18, 2025 | $11.99 | 537 | 77% | 19 | — | Casual, Action, Puzzle, Match 3 |
-| 3 | sobosuba | Aug 14, 2026 | $3.99 | 905 | 98% | 230 | — | Falling Blocks, Physics, Match 3, Puzzle |
-| 5 | MARVEL Puzzle Quest | Dec 5, 2013 | 免费 | 2,742 | 62% | 292 | — | Puzzle, Match 3, Free to Play, Superhero |
-| 6 | Titanium Court | Apr 23, 2026 | $14.99 | 1,337 | 94% | 44 | — | Surreal, Funny, Match 3, Tower Defense |
-| 7 | Zuma Deluxe | Aug 30, 2006 | $0.99 | 2,844 | 95% | 586 | — | Match 3, Puzzle, Arcade, 2D |
-| 8 | Bejeweled® 3 | Dec 7, 2010 | $0.99 | 4,036 | 95% | 421 | — | Puzzle, Casual, Match 3, Singleplayer |
-| 9 | Puzzle Quest 3 | May 30, 2023 | 免费 | 920 | 53% | 45 | — | RPG, Match 3, Strategy, Puzzle |
-| 10 | Lumines Arise | Nov 11, 2025 | $27.99 | 877 | 93% | 13 | — | Puzzle, Falling Blocks, Emotional, Singleplayer |
-| 11 | Chuzzle Deluxe | Aug 30, 2006 | $0.99 | 1,512 | 93% | 73 | — | Casual, Puzzle, Match 3, Cute |
-| 12 | Pastry Pile Up | Nov 30, 2026 | $6.79 | 13 | 100% | 6 | — | Decorating, Match 3, Shop Keeper, Puzzle |
-| 13 | Jixo 7: Furry Friends Collector's Edition | Dec 2, 2026 | $7.99 | — | — | 4 | — | Casual, Point & Click, Puzzle, Hidden Object |
-| 14 | Zuma's Revenge! | Sep 15, 2009 | $0.99 | 1,561 | 94% | 194 | — | Casual, Action, Singleplayer, Puzzle |
-| 15 | Sherlock: Hidden Object & Match-3 Mystery | Jul 28, 2025 | 免费 | 360 | 66% | 78 | — | Casual, Puzzle, Hidden Object, Match 3 |
+| 1 | Gems of War - Puzzle RPG | Nov 20, 2014 | 免费 | 4,889 | 75% | 597 | 0 · +0 | Free to Play, Match 3, Puzzle, Card Game |
+| 2 | sobosuba | Aug 14, 2026 | $3.99 | 906 | 98% | 282 | ▲1 · +1 | Falling Blocks, Physics, Match 3, Puzzle |
+| 3 | Dogpile | Dec 10, 2025 | $5.99 | 824 | 96% | 28 | — | Roguelike Deckbuilder, Physics, Card Game, Hand-drawn |
+| 4 | MARVEL Puzzle Quest | Dec 5, 2013 | 免费 | 2,742 | 62% | 240 | ▲1 · +0 | Puzzle, Match 3, Free to Play, Superhero |
+| 6 | Sherlock: Hidden Object & Match-3 Mystery | Jul 28, 2025 | 免费 | 362 | 66% | 79 | ▲9 · +2 | Casual, Puzzle, Hidden Object, Match 3 |
+| 7 | Lumines Arise | Nov 11, 2025 | $39.99 | 877 | 93% | 13 | ▲3 · +0 | Puzzle, Falling Blocks, Emotional, Singleplayer |
+| 8 | Bejeweled® 3 | Dec 7, 2010 | $4.99 | 4,041 | 95% | 423 | 0 · +5 | Puzzle, Casual, Match 3, Singleplayer |
+| 9 | Titanium Court | Apr 23, 2026 | $14.99 | 1,340 | 94% | 43 | ▼3 · +3 | Surreal, Funny, Match 3, Tower Defense |
+| 10 | Zuma Deluxe | Aug 30, 2006 | $4.99 | 2,847 | 95% | 599 | ▼3 · +3 | Match 3, Puzzle, Arcade, 2D |
+| 11 | Puzzle Quest 3 | May 30, 2023 | 免费 | 920 | 53% | 40 | ▼2 · +0 | RPG, Match 3, Strategy, Puzzle |
+| 12 | Pastry Pile Up | Nov 30, 2026 | $6.79 | 15 | 100% | 5 | 0 · +2 | Decorating, Match 3, Shop Keeper, Puzzle |
+| 13 | Puzzle Quest: Immortal Edition | Sep 18, 2025 | $14.99 | 538 | 77% | 16 | ▼11 · +1 | Casual, Action, Puzzle, Match 3 |
+| 14 | Chuzzle Deluxe | Aug 30, 2006 | $4.99 | 1,514 | 93% | 60 | ▼3 · +2 | Casual, Puzzle, Match 3, Cute |
+| 15 | Zuma's Revenge! | Sep 15, 2009 | $4.99 | 1,563 | 94% | 179 | ▼1 · +2 | Casual, Action, Singleplayer, Puzzle |
 
 ## Cozy / 放松
 
-Valve 标签 Top Sellers 前 15 名；该标签全量 7,828 款。
-首期快照，暂无对比；下次采集后开始计算变化。
+Valve 标签 Top Sellers 前 15 名；该标签全量 7,865 款。
+对比 2026-12-03：新进 2，掉榜 2。
 
 | 名次 | 游戏 | 发行 | 价格 | 评价 | 好评率 | 在线 | 较上期 | 标签 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Dressmaker | Sep 21, 2026 | $11.99 | 22,335 | 99% | 11,861 | — | Crafting, Design & Illustration, Cozy, Job Simulator |
-| 2 | SHRED A BILLION | Nov 24, 2026 | $5.59 | 2,288 | 96% | 1,866 | — | Casual, Incremental, Idler, Co-op |
-| 3 | Book Nook | Dec 1, 2026 | $7.99 | 122 | 92% | 285 | — | Casual, Puzzle, 3D, Colorful |
-| 4 | Hello Kitty Island Adventure | Jan 30, 2025 | $19.99 | 6,555 | 93% | 1,217 | — | Cozy, Open World, Cute, Adventure |
-| 5 | Reshine | Nov 26, 2026 | $7.99 | 1,600 | 95% | — | — | Cleaning, Relaxing, Casual, Atmospheric |
-| 6 | Apple Crumble | Dec 2, 2026 | $8.99 | 46 | 69% | 106 | — | Adventure, Story Rich, Mystery, Walking Simulator |
-| 7 | Orion Blue | Nov 29, 2026 | $15.29 | 125 | 80% | 556 | — | Cozy, Life Sim, Pixel Graphics, Fishing |
-| 8 | Ski-E-O! Ski Resort Tycoon | Nov 12, 2026 | $19.99 | 940 | 97% | 924 | — | Early Access, Management, Simulation, Building |
-| 9 | Brick by Brick: Tidy Up the Small Town! | Oct 15, 2026 | $4.95 | 1,903 | 90% | 2,090 | — | Casual, Simulation, Incremental, Online Co-Op |
-| 10 | Roll for Order: Sort Every Set! | Dec 1, 2026 | $5.39 | 23 | 100% | 340 | — | Organizing, Relaxing, Cozy, Casual |
-| 11 | Can 'Em All | Oct 30, 2026 | $6.99 | 3,130 | 97% | 1,111 | — | Simulation, Incremental, Action, Strategy |
-| 12 | Heartopia | Jan 16, 2026 | 免费 | 8,922 | 62% | 5,159 | — | Free to Play, Life Sim, Multiplayer, Cute |
-| 13 | Palia | Mar 25, 2024 | 免费 | 28,017 | 88% | 3,289 | — | Free to Play, Multiplayer, Life Sim, Cozy |
-| 14 | Dice Hoarder | Nov 13, 2026 | $5.99 | 2,122 | 97% | 1,152 | — | Casual, Organizing, Relaxing, Collectathon |
-| 15 | ReStory: Chill Electronics Repairs | Aug 6, 2026 | $19.99 | 8,619 | 95% | 858 | — | Job Simulator, Cozy, Management, Singleplayer |
+| 1 | Quadrillion Carrots | Dec 3, 2026 | $5.09 | 62 | 90% | 5,615 | — | Incremental, Collectathon, First-Person, Cleaning |
+| 2 | Dressmaker | Sep 21, 2026 | $11.99 | 22,470 | 99% | 12,580 | ▼1 · +135 | Crafting, Design & Illustration, Cozy, Job Simulator |
+| 3 | Hello Kitty Island Adventure | Jan 30, 2025 | $19.99 | 6,562 | 93% | 1,505 | ▲1 · +7 | Cozy, Open World, Cute, Adventure |
+| 4 | SHRED A BILLION | Nov 24, 2026 | $5.59 | 2,421 | 96% | 1,883 | ▼2 · +133 | Casual, Incremental, Idler, Co-op |
+| 5 | Heartopia | Jan 16, 2026 | 免费 | 8,927 | 62% | 5,257 | ▲7 · +5 | Free to Play, Life Sim, Multiplayer, Cute |
+| 6 | Reshine | Nov 26, 2026 | $9.99 | 1,734 | 95% | 1,064 | ▼1 · +134 | Cleaning, Relaxing, Casual, Atmospheric |
+| 7 | Brick by Brick: Tidy Up the Small Town! | Oct 15, 2026 | $4.95 | 1,929 | 90% | 2,130 | ▲2 · +26 | Casual, Simulation, Incremental, Online Co-Op |
+| 8 | Book Nook | Dec 1, 2026 | $7.99 | 192 | 91% | 214 | ▼5 · +70 | Casual, Puzzle, 3D, Colorful |
+| 9 | ReStory: Chill Electronics Repairs | Aug 6, 2026 | $19.99 | 8,630 | 96% | 785 | ▲6 · +11 | Job Simulator, Cozy, Management, Singleplayer |
+| 10 | Outbound | May 11, 2026 | $17.49 | 1,109 | 77% | 165 | — | Cozy, Exploration, Online Co-Op, Base Building |
+| 11 | Ski-E-O! Ski Resort Tycoon | Nov 12, 2026 | $19.99 | 961 | 97% | 915 | ▼3 · +21 | Early Access, Management, Simulation, Building |
+| 12 | Can 'Em All | Oct 30, 2026 | $6.99 | 3,150 | 97% | 979 | ▼1 · +20 | Simulation, Incremental, Action, Strategy |
+| 13 | Dice Hoarder | Nov 13, 2026 | $5.99 | 2,154 | 97% | 1,153 | ▲1 · +32 | Casual, Organizing, Relaxing, Collectathon |
+| 14 | Apple Crumble | Dec 2, 2026 | $8.99 | 132 | 75% | 64 | ▼8 · +86 | Adventure, Story Rich, Mystery, Walking Simulator |
+| 15 | Orion Blue | Nov 29, 2026 | $15.29 | 148 | 77% | 463 | ▼8 · +23 | Cozy, Life Sim, Pixel Graphics, Fishing |
 
 ## 模拟经营 / Management
 
-Valve 标签 Top Sellers 前 11 名；该标签全量 15,047 款。
-首期快照，暂无对比；下次采集后开始计算变化。
-已排除 4 款标签噪声，原始快照未删除：Umamusume: Pretty Derby（标签：Sports）；NBA 2K27（标签：Sports）；Stellaris（标签：Grand Strategy）；Crusader Kings III（标签：Grand Strategy）
+Valve 标签 Top Sellers 前 10 名；该标签全量 15,078 款。
+对比 2026-12-03：新进 3，掉榜 8。
+已排除 5 款标签噪声，原始快照未删除：Umamusume: Pretty Derby（标签：Sports）；NBA 2K27（标签：Sports）；Stellaris（标签：Grand Strategy）；Crusader Kings III（标签：Grand Strategy）；Victoria 3（标签：Grand Strategy）
 
 | 名次 | 游戏 | 发行 | 价格 | 评价 | 好评率 | 在线 | 较上期 | 标签 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Barotrauma | Mar 13, 2023 | $17.49 | 29,289 | 95% | 7,168 | — | Co-op, Multiplayer, Survival, Submarine |
-| 3 | Cities: Skylines II | Oct 24, 2023 | $49.99 | 35,463 | 58% | 5,168 | — | City Builder, Simulation, Building, Sandbox |
-| 5 | Dressmaker | Sep 21, 2026 | $11.99 | 22,342 | 99% | 11,861 | — | Crafting, Design & Illustration, Cozy, Job Simulator |
-| 7 | Zombies Aren't Real | Nov 13, 2026 | $9.99 | 3,309 | 95% | 3,611 | — | Strategy, Tower Defense, Outbreak Sim, Zombies |
-| 8 | RimWorld | Oct 17, 2018 | $27.99 | 121,056 | 97% | 18,773 | — | Colony Sim, Base Building, Survival, Strategy |
-| 10 | Planet Zoo 2 | Oct 13, 2026 | $49.99 | 4,550 | 67% | 3,246 | — | Simulation, Strategy, Sandbox, Casual |
-| 11 | The Last Caretaker | Nov 6, 2025 | $27.99 | 9,665 | 86% | 2,789 | — | Early Access, Survival, Crafting, Base Building |
-| 12 | Hotel Architect | May 14, 2026 | $20.99 | 991 | 96% | 958 | — | Simulation, Management, Building, City Builder |
-| 13 | Probably Stolen - Cyberpunk Shopkeeper Sim | Oct 28, 2026 | $19.99 | 10,273 | 97% | 15,363 | — | Shop Keeper, Simulation, Trading, Cyberpunk |
-| 14 | Schedule I | Mar 24, 2025 | $19.99 | 206,067 | 97% | 6,384 | — | Simulation, Crime, Co-op, Management |
-| 15 | Waterpark Simulator | Jul 31, 2026 | $9.87 | 10,817 | 96% | 1,631 | — | Simulation, Multiplayer, Management, Co-op |
+| 1 | Barotrauma | Mar 13, 2023 | $17.49 | 29,333 | 95% | 6,783 | 0 · +44 | Co-op, Multiplayer, Survival, Submarine |
+| 3 | Cities: Skylines II | Oct 24, 2023 | $49.99 | 35,478 | 58% | 6,470 | 0 · +15 | City Builder, Simulation, Building, Sandbox |
+| 5 | Fantasy Blacksmith Simulator | Dec 3, 2026 | $11.04 | 53 | 79% | 816 | — | Simulation, Management, Life Sim, Immersive Sim |
+| 6 | Dressmaker | Sep 21, 2026 | $11.99 | 22,470 | 99% | 12,580 | ▼1 · +128 | Crafting, Design & Illustration, Cozy, Job Simulator |
+| 7 | Planet Zoo 2 | Oct 13, 2026 | $39.99 | 4,562 | 67% | 3,099 | ▲3 · +12 | Simulation, Strategy, Sandbox, Casual |
+| 8 | RimWorld | Oct 17, 2018 | $27.99 | 121,079 | 97% | 20,118 | 0 · +23 | Colony Sim, Base Building, Survival, Strategy |
+| 10 | Jurassic World Evolution 3 | Oct 21, 2025 | $29.99 | 7,935 | 93% | 1,108 | — | Simulation, Dinosaurs, Strategy, Sandbox |
+| 11 | Zombies Aren't Real | Nov 13, 2026 | $9.99 | 3,359 | 95% | 3,254 | ▼4 · +50 | Strategy, Tower Defense, Outbreak Sim, Zombies |
+| 14 | Probably Stolen - Cyberpunk Shopkeeper Sim | Oct 28, 2026 | $19.99 | 10,328 | 97% | 18,659 | ▼1 · +55 | Shop Keeper, Simulation, Trading, Cyberpunk |
+| 15 | HOOD | Nov 27, 2026 | $7.99 | 619 | 88% | 846 | — | Early Access, Simulation, Crime, Co-op |
 
 ## 二合 / Merge（人工种子）
 
 人工种子 8 款；Steam 没有稳定的二合标签，不能代表全市场。
-首期快照，暂无对比；下次采集后开始计算变化。
+对比 2026-12-03：新进 0，掉榜 0。
 
 | 名次 | 游戏 | 发行 | 价格 | 评价 | 好评率 | 在线 | 较上期 | 标签 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Merge & Blade | Feb 27, 2023 | $9.99 | 122 | 76% | 1 | — | Strategy, Puzzle, Match 3, 2D |
-| 2 | Suika Game | Jul 26, 2026 | $2.99 | 168 | 90% | 19 | — | Casual, Party Game, Puzzle, Falling Blocks |
-| 3 | Merge Maestro | Jun 19, 2025 | $3.99 | 388 | 93% | 3 | — | Roguelike Deckbuilder, Strategy, Roguelike, Arcade |
-| 4 | ‎My Suika – Kyo’s Fruit Merge | Nov 29, 2023 | $0.99 | 1,749 | 92% | 7 | — | Casual, Simulation, Strategy, Puzzle |
-| 5 | Merge Donut | Aug 7, 2024 | 免费 | 48 | 47% | 109 | — | Simulation, Incremental, Hidden Object, 2D |
-| 6 | Merge Castle: Mansion Puzzles | Dec 9, 2025 | 免费 | 15 | 66% | 8 | — | Casual, Adventure, Puzzle, Exploration |
-| 7 | Fortress Merge | Sep 4, 2026 | 免费 | 37 | 48% | 1 | — | Roguelite, Tower Defense, Auto Battler, Strategy |
-| 8 | Merge Together : Multiplayer Suika Game | Nov 8, 2024 | $0.99 | 27 | 92% | 0 | — | Racing, PvE, Incremental, Puzzle |
+| 1 | Merge & Blade | Feb 27, 2023 | $9.99 | 122 | 76% | 0 | 0 · +0 | Strategy, Puzzle, Match 3, 2D |
+| 2 | Suika Game | Jul 26, 2026 | $2.99 | 168 | 90% | 35 | 0 · +0 | Casual, Party Game, Puzzle, Falling Blocks |
+| 3 | Merge Maestro | Jun 19, 2025 | $3.99 | 388 | 93% | 1 | 0 · +0 | Roguelike Deckbuilder, Strategy, Roguelike, Arcade |
+| 4 | ‎My Suika – Kyo’s Fruit Merge | Nov 29, 2023 | $0.99 | 1,748 | 92% | 8 | 0 · -1 | Casual, Simulation, Strategy, Puzzle |
+| 5 | Merge Donut | Aug 7, 2024 | 免费 | 48 | 47% | 124 | 0 · +0 | Simulation, Incremental, Hidden Object, 2D |
+| 6 | Merge Castle: Mansion Puzzles | Dec 9, 2025 | 免费 | 15 | 66% | 9 | 0 · +0 | Casual, Adventure, Puzzle, Exploration |
+| 7 | Fortress Merge | Sep 4, 2026 | 免费 | 37 | 48% | 0 | 0 · +0 | Roguelite, Tower Defense, Auto Battler, Strategy |
+| 8 | Merge Together : Multiplayer Suika Game | Nov 8, 2024 | $0.99 | 27 | 92% | 0 | 0 · +0 | Racing, PvE, Incremental, Puzzle |
 
 ## 失败 / 停用样本（人工录入，待复核）
 
