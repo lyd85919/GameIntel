@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# 生成每日一份报告：git pull → 数据部分 → 本地 OpenCode 写分析 → 桌面通知
+# 生成每日一份报告：git pull → 数据部分 →（可选）本地 OpenCode 写分析
+# 默认不调用 AI，不会新开对话；需要分析时加 --ai
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")/.."
 LOG="reports/daily-run.log"
@@ -12,7 +13,7 @@ day="$(date +%F)"
 report="reports/daily-$day.md"
 prompt="reports/daily-$day.prompt.md"
 
-if [[ "${1:-}" != "--no-ai" ]]; then
+if [[ "${1:-}" == "--ai" ]]; then
   raw="$(mktemp)"
   analysis="$(mktemp)"
   if timeout 900 opencode run "$(cat "$prompt")" --auto --archived --format json >"$raw" 2>>"$LOG"; then
@@ -21,6 +22,14 @@ if [[ "${1:-}" != "--no-ai" ]]; then
       python3 -m gameintel.daily --attach "$analysis" >>"$LOG" 2>&1 || echo "attach failed" >>"$LOG"
     else
       echo "empty analysis, report keeps the marker" >>"$LOG"
+    fi
+    sid="$(python3 -c "import json,sys
+for line in open(sys.argv[1], encoding='utf-8'):
+    try: e=json.loads(line)
+    except Exception: continue
+    if e.get('sessionID'): print(e['sessionID']); break" "$raw" 2>/dev/null || true)"
+    if [[ -n "$sid" ]]; then
+      opencode session delete "$sid" >/dev/null 2>&1 || true
     fi
   else
     echo "opencode run failed" >>"$LOG"

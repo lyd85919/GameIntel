@@ -40,11 +40,11 @@ make casual       # Steam 休闲/三消/二合/模拟经营
 ## 每日一份报告
 
 ```sh
-bin/daily-report          # git pull → 数据 → 本地 OpenCode 写分析
-bin/daily-report --no-ai  # 只生成数据部分
+bin/daily-report          # git pull → 数据部分，不调用 AI
+bin/daily-report --ai     # 额外调用本地 OpenCode 写分析（会新建一个对话）
 ```
 
-产出 `reports/daily-YYYY-MM-DD.md`：今日新增情报、三条赛道的榜位/评价变化、小程序厂商集中度、失败样本、数据缺口，最后一段是 AI 分析。数字来自研究包，AI 只写解释。
+产出 `reports/daily-YYYY-MM-DD.md`：今日新增情报、三条赛道的榜位/评价变化、小程序厂商集中度、失败样本、数据缺口。默认只有数据部分；加 `--ai` 才会追加 AI 分析。数字来自研究包，AI 只写解释。
 
 安装每天 09:00 的定时任务：
 
