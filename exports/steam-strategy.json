@@ -2,18 +2,18 @@
   "schema_version": 1,
   "track": "steam-strategy",
   "title": "Steam 卡牌 / 构筑 / 策略",
-  "generated_at": "2026-12-04T01:59:01+00:00",
-  "source_snapshot": "data/research/steam/2026-12-04.json",
-  "snapshot_date": "2026-12-04",
+  "generated_at": "2026-12-14T15:37:36+00:00",
+  "source_snapshot": "data/research/steam/2026-12-14.json",
+  "snapshot_date": "2026-12-14",
   "trend": {
     "available": true,
-    "new": 5,
+    "new": 0,
     "dropped": 0,
     "dropped_keys": [],
-    "previous_date": "2026-12-02"
+    "previous_date": "2026-12-04"
   },
   "collection": {
-    "fetched_at": "2026-12-04T01:59:01+00:00",
+    "fetched_at": "2026-12-14T15:37:36+00:00",
     "errors": []
   },
   "failed_samples": [
@@ -110,11 +110,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5305,
+        "total_reviews": 5307,
         "positive_pct": 93,
-        "recent_reviews": 11,
-        "recent_positive_pct": 81,
-        "ccu": 21
+        "recent_reviews": 13,
+        "recent_positive_pct": 76,
+        "ccu": 69
       },
       "store_url": "https://store.steampowered.com/app/601840/",
       "evidence": [
@@ -122,8 +122,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 1,
-        "ccu_delta": -2
+        "reviews_delta": 2,
+        "ccu_delta": 48
       },
       "is_new": false
     },
@@ -159,11 +159,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77705,
+        "total_reviews": 77780,
         "positive_pct": 97,
-        "recent_reviews": 871,
-        "recent_positive_pct": 94,
-        "ccu": 4141
+        "recent_reviews": 894,
+        "recent_positive_pct": 95,
+        "ccu": 8073
       },
       "store_url": "https://store.steampowered.com/app/646570/",
       "evidence": [
@@ -171,8 +171,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 16,
-        "ccu_delta": -2688
+        "reviews_delta": 75,
+        "ccu_delta": 3932
       },
       "is_new": false
     },
@@ -208,9 +208,9 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 6331,
+        "total_reviews": 6334,
         "positive_pct": 89,
-        "recent_reviews": 31,
+        "recent_reviews": 32,
         "recent_positive_pct": 87,
         "ccu": 46
       },
@@ -220,8 +220,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": 7
+        "reviews_delta": 3,
+        "ccu_delta": 0
       },
       "is_new": false
     },
@@ -262,7 +262,7 @@
         "positive_pct": 92,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 18
+        "ccu": 24
       },
       "store_url": "https://store.steampowered.com/app/998740/",
       "evidence": [
@@ -271,7 +271,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": -2
+        "ccu_delta": 6
       },
       "is_new": false
     },
@@ -280,7 +280,7 @@
       "name": "Inscryption",
       "market": "steam",
       "release_date": "Oct 19, 2021",
-      "price": "$19.99",
+      "price": "$4.99",
       "developers": [
         "Daniel Mullins Games"
       ],
@@ -308,11 +308,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77402,
+        "total_reviews": 77542,
         "positive_pct": 96,
-        "recent_reviews": 853,
-        "recent_positive_pct": 96,
-        "ccu": 869
+        "recent_reviews": 895,
+        "recent_positive_pct": 95,
+        "ccu": 4469
       },
       "store_url": "https://store.steampowered.com/app/1092790/",
       "evidence": [
@@ -320,8 +320,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 8,
-        "ccu_delta": -59
+        "reviews_delta": 140,
+        "ccu_delta": 3600
       },
       "is_new": false
     },
@@ -356,11 +356,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 12285,
+        "total_reviews": 12287,
         "positive_pct": 96,
-        "recent_reviews": 27,
-        "recent_positive_pct": 100,
-        "ccu": 74
+        "recent_reviews": 26,
+        "recent_positive_pct": 92,
+        "ccu": 121
       },
       "store_url": "https://store.steampowered.com/app/1102190/",
       "evidence": [
@@ -368,8 +368,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": -1,
-        "ccu_delta": -31
+        "reviews_delta": 2,
+        "ccu_delta": 47
       },
       "is_new": false
     },
@@ -378,7 +378,7 @@
       "name": "Luck be a Landlord",
       "market": "steam",
       "release_date": "Jan 6, 2023",
-      "price": "$7.39",
+      "price": "$9.99",
       "developers": [
         "TrampolineTales"
       ],
@@ -406,11 +406,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5363,
+        "total_reviews": 5366,
         "positive_pct": 94,
-        "recent_reviews": 25,
-        "recent_positive_pct": 88,
-        "ccu": 88
+        "recent_reviews": 32,
+        "recent_positive_pct": 90,
+        "ccu": 114
       },
       "store_url": "https://store.steampowered.com/app/1404850/",
       "evidence": [
@@ -418,8 +418,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": -12
+        "reviews_delta": 3,
+        "ccu_delta": 26
       },
       "is_new": false
     },
@@ -456,11 +456,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5380,
+        "total_reviews": 5385,
         "positive_pct": 91,
-        "recent_reviews": 26,
-        "recent_positive_pct": 100,
-        "ccu": 60
+        "recent_reviews": 23,
+        "recent_positive_pct": 95,
+        "ccu": 49
       },
       "store_url": "https://store.steampowered.com/app/1811990/",
       "evidence": [
@@ -468,8 +468,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": 11
+        "reviews_delta": 5,
+        "ccu_delta": -11
       },
       "is_new": false
     },
@@ -478,7 +478,7 @@
       "name": "Backpack Hero",
       "market": "steam",
       "release_date": "Nov 14, 2023",
-      "price": "$9.99",
+      "price": "$19.99",
       "developers": [
         "Jaspel"
       ],
@@ -499,14 +499,7 @@
         "Inventory Management",
         "Turn-Based",
         "Roguelike Deckbuilder",
-        "Deckbuilding",
-        "2D",
-        "Roguelike",
-        "Fantasy",
-        "Strategy",
-        "Building",
-        "Choices Matter",
-        "Turn-Based Strategy"
+        "Deckbuilding"
       ],
       "classification": {
         "group": "direct",
@@ -517,11 +510,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 4135,
+        "total_reviews": 4139,
         "positive_pct": 87,
-        "recent_reviews": 18,
-        "recent_positive_pct": 66,
-        "ccu": 129
+        "recent_reviews": 20,
+        "recent_positive_pct": 60,
+        "ccu": 95
       },
       "store_url": "https://store.steampowered.com/app/1970580/",
       "evidence": [
@@ -529,8 +522,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 1,
-        "ccu_delta": 19
+        "reviews_delta": 4,
+        "ccu_delta": -34
       },
       "is_new": false
     },
@@ -567,11 +560,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 106242,
+        "total_reviews": 106450,
         "positive_pct": 98,
-        "recent_reviews": 1292,
-        "recent_positive_pct": 96,
-        "ccu": 6450
+        "recent_reviews": 1252,
+        "recent_positive_pct": 97,
+        "ccu": 6545
       },
       "store_url": "https://store.steampowered.com/app/2379780/",
       "evidence": [
@@ -579,8 +572,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 21,
-        "ccu_delta": 485
+        "reviews_delta": 208,
+        "ccu_delta": 95
       },
       "is_new": false
     },
@@ -589,7 +582,7 @@
       "name": "Attack of the Astrals",
       "market": "steam",
       "release_date": "Nov 26, 2026",
-      "price": "$9.59",
+      "price": "$11.99",
       "developers": [
         "Hewer's Workshop"
       ],
@@ -617,11 +610,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 118,
-        "positive_pct": 97,
+        "total_reviews": 185,
+        "positive_pct": 98,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 79
+        "ccu": 33
       },
       "store_url": "https://store.steampowered.com/app/3991790/",
       "evidence": [
@@ -629,8 +622,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 23,
-        "ccu_delta": -26
+        "reviews_delta": 67,
+        "ccu_delta": -46
       },
       "is_new": false
     },
@@ -639,7 +632,7 @@
       "name": "Bloomies",
       "market": "steam",
       "release_date": "Dec 2, 2026",
-      "price": "$5.59",
+      "price": "$6.99",
       "developers": [
         "Silvanuz"
       ],
@@ -667,11 +660,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": null,
-        "positive_pct": null,
+        "total_reviews": 17,
+        "positive_pct": 100,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 12
+        "ccu": 4
       },
       "store_url": "https://store.steampowered.com/app/4075630/",
       "evidence": [
@@ -680,9 +673,9 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": -8
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "steam:4084400",
@@ -716,11 +709,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 39,
+        "total_reviews": 46,
         "positive_pct": 82,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 14
+        "ccu": 2
       },
       "store_url": "https://store.steampowered.com/app/4084400/",
       "evidence": [
@@ -728,8 +721,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 4,
-        "ccu_delta": 1
+        "reviews_delta": 7,
+        "ccu_delta": -12
       },
       "is_new": false
     },
@@ -738,7 +731,7 @@
       "name": "Tileland",
       "market": "steam",
       "release_date": "Nov 30, 2026",
-      "price": "$3.59",
+      "price": "$3.99",
       "developers": [
         "Redhard Games"
       ],
@@ -795,7 +788,7 @@
       "name": "Possessed Kingdom",
       "market": "steam",
       "release_date": "Dec 3, 2026",
-      "price": "$10.39",
+      "price": "$12.99",
       "developers": [
         "Pipa Studios"
       ],
@@ -833,7 +826,7 @@
         "positive_pct": null,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 1
+        "ccu": 0
       },
       "store_url": "https://store.steampowered.com/app/4254920/",
       "evidence": [
@@ -842,9 +835,9 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": -1
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "steam:4546890",
@@ -898,9 +891,9 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": 0
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "steam:4614970",
@@ -938,11 +931,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 48,
-        "positive_pct": 77,
+        "total_reviews": 170,
+        "positive_pct": 75,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 173
+        "ccu": 56
       },
       "store_url": "https://store.steampowered.com/app/4614970/",
       "evidence": [
@@ -950,17 +943,17 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": null,
-        "ccu_delta": null
+        "reviews_delta": 122,
+        "ccu_delta": -117
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "steam:4679490",
       "name": "Mirrorbane",
       "market": "steam",
       "release_date": "Nov 26, 2026",
-      "price": "$16.99",
+      "price": "$19.99",
       "developers": [
         "Dekovir Ltd"
       ],
@@ -978,14 +971,7 @@
         "Party-Based RPG",
         "Roguelike Deckbuilder",
         "Card Battler",
-        "Roguelite",
-        "Deckbuilding",
-        "RPG",
-        "Turn-Based Combat",
-        "Strategy",
-        "Dark Fantasy",
-        "Card Game",
-        "Roguelike"
+        "Roguelite"
       ],
       "classification": {
         "group": "direct",
@@ -996,11 +982,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 34,
-        "positive_pct": 94,
+        "total_reviews": 46,
+        "positive_pct": 84,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 15
+        "ccu": 13
       },
       "store_url": "https://store.steampowered.com/app/4679490/",
       "evidence": [
@@ -1008,8 +994,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 2,
-        "ccu_delta": -25
+        "reviews_delta": 12,
+        "ccu_delta": -2
       },
       "is_new": false
     },
@@ -1018,7 +1004,7 @@
       "name": "Heroic Gambit",
       "market": "steam",
       "release_date": "Dec 1, 2026",
-      "price": "$8.49",
+      "price": "$9.99",
       "developers": [
         "Grinning Eagles"
       ],
@@ -1134,7 +1120,7 @@
       "name": "Micro Generals",
       "market": "steam",
       "release_date": "Dec 2, 2026",
-      "price": "$3.99",
+      "price": "$4.99",
       "developers": [
         "David Vicente Font"
       ],
@@ -1181,9 +1167,9 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": null,
-        "ccu_delta": null
+        "ccu_delta": 0
       },
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "steam:5321090",
