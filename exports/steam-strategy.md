@@ -1,7 +1,7 @@
 # Steam 卡牌 / 构筑 / 策略 — 本地分析包
 
-- 生成：2026-12-16T12:21:34+00:00
-- 快照：`data/research/steam/2026-12-16.json`（2026-12-16）
+- 生成：2026-12-17T07:15:58+00:00
+- 快照：`data/research/steam/2026-12-17.json`（2026-12-17）
 - 游戏：23 款；相关内容：27 条
 
 ## 怎么用
@@ -21,7 +21,7 @@ git pull
 - 样本由人工种子 + 本地情报中的 Steam 链接组成，不代表全市场。
 - 价格按 Steam 美区美元显示。
 
-对比 2026-12-15：新进 0，掉榜 0。
+对比 2026-12-16：新进 0，掉榜 0。
 
 ## 失败 / 停用样本（人工录入，待复核）
 
@@ -37,21 +37,21 @@ git pull
 
 | 游戏 | 发行 | 价格 | 评价 | 好评率 | 当前在线 | 评价增量 | 标签 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Balatro | Feb 20, 2024 | $14.99 | 106,491 | 98% | 5,610 | +12 | Card Game, Roguelike, Roguelike Deckbuilder, Deckbuilding, Singleplayer |
-| Slay the Spire | Jan 23, 2019 | $6.24 | 77,795 | 97% | 8,325 | +7 | Roguelike Deckbuilder, Card Game, Card Battler, Roguelike, Deckbuilding |
-| Inscryption | Oct 19, 2021 | $4.99 | 77,566 | 96% | 3,955 | +6 | Card Battler, Card Game, Story Rich, Deckbuilding, Horror |
-| Monster Train | May 21, 2020 | $24.99 | 12,287 | 96% | 129 | +0 | Card Battler, Roguelite, Card Game, Deckbuilding, Turn-Based Tactics |
-| Dicey Dungeons | Aug 13, 2019 | $14.99 | 6,336 | 89% | 40 | +1 | Roguelike Deckbuilder, Card Battler, Deckbuilding, Roguelite, Roguelike |
-| Wildfrost | Apr 12, 2023 | $19.99 | 5,385 | 91% | 38 | +0 | Card Battler, Roguelike Deckbuilder, Difficult, Card Game, Turn-Based Tactics |
-| Luck be a Landlord | Jan 6, 2023 | $9.99 | 5,366 | 94% | 110 | +0 | Roguelike Deckbuilder, Deckbuilding, Roguelite, Strategy, Procedural Generation |
-| Griftlands | Jun 1, 2021 | $19.99 | 5,308 | 93% | 49 | +1 | Card Battler, Roguelite, Deckbuilding, Choices Matter, RPG |
-| Backpack Hero | Nov 14, 2023 | $19.99 | 4,139 | 87% | 90 | +0 | Replay Value, Inventory Management, Turn-Based, Roguelike Deckbuilder, Deckbuilding |
-| Ring of Pain | Oct 15, 2020 | $19.99 | 1,513 | 92% | 30 | +2 | Dungeon Crawler, Card Game, Roguelite, Turn-Based, Roguelike |
-| Attack of the Astrals | Nov 26, 2026 | $11.99 | 187 | 98% | 20 | +2 | Strategy, Turn-Based Tactics, Turn-Based Combat, Turn-Based Strategy, Roguelike |
-| Plink Lab | Dec 3, 2026 | $3.24 | 173 | 75% | 38 | +2 | Incremental, Idler, Economy, Physics, Capitalism |
-| Mirrorbane | Nov 26, 2026 | $19.99 | 47 | 85% | 14 | +0 | Early Access, Party-Based RPG, Roguelike Deckbuilder, Card Battler, Roguelite |
-| Astral Throne II: Age of the Phoenix | Nov 26, 2026 | $19.99 | 46 | 82% | 7 | +0 | Tactical RPG, Turn-Based Tactics, Roguelite, Party-Based RPG, RPG |
-| Bloomies | Dec 2, 2026 | $6.99 | 17 | 100% | 3 | +0 | Desktop Companion, Auto Battler, Idler, Creature Collector, Incremental |
+| Balatro | Feb 20, 2024 | $14.99 | 106,511 | 98% | 4,918 | +20 | Card Game, Roguelike, Roguelike Deckbuilder, Deckbuilding, Singleplayer |
+| Slay the Spire | Jan 24, 2019 | $6.24 | 77,805 | 97% | 6,070 | +10 | Roguelike Deckbuilder, Card Game, Card Battler, Roguelike, Deckbuilding |
+| Inscryption | Oct 19, 2021 | $4.99 | 77,574 | 96% | 2,573 | +8 | Card Battler, Card Game, Story Rich, Deckbuilding, Horror |
+| Monster Train | May 21, 2020 | $24.99 | 12,288 | 96% | 75 | +1 | Card Battler, Roguelite, Card Game, Deckbuilding, Turn-Based Tactics |
+| Dicey Dungeons | Aug 13, 2019 | $14.99 | 6,336 | 89% | 40 | +0 | Roguelike Deckbuilder, Card Battler, Deckbuilding, Roguelite, Roguelike |
+| Wildfrost | Apr 12, 2023 | $19.99 | 5,384 | 91% | 40 | -1 | Card Battler, Roguelike Deckbuilder, Difficult, Card Game, Turn-Based Tactics |
+| Luck be a Landlord | Jan 6, 2023 | $9.99 | 5,366 | 94% | 99 | +0 | Roguelike Deckbuilder, Deckbuilding, Roguelite, Strategy, Procedural Generation |
+| Griftlands | Jun 1, 2021 | $19.99 | 5,309 | 93% | 34 | +1 | Card Battler, Roguelite, Deckbuilding, Choices Matter, RPG |
+| Backpack Hero | Nov 14, 2023 | $19.99 | 4,139 | 87% | 73 | +0 | Replay Value, Inventory Management, Turn-Based, Roguelike Deckbuilder, Deckbuilding |
+| Ring of Pain | Oct 15, 2020 | $19.99 | 1,513 | 92% | 16 | +0 | Dungeon Crawler, Card Game, Roguelite, Turn-Based, Roguelike |
+| Attack of the Astrals | Nov 26, 2026 | $11.99 | 189 | 98% | 21 | +2 | Strategy, Turn-Based Tactics, Turn-Based Combat, Turn-Based Strategy, Roguelike |
+| Plink Lab | Dec 3, 2026 | $3.24 | 174 | 75% | 27 | +1 | Incremental, Idler, Economy, Physics, Capitalism |
+| Mirrorbane | Nov 26, 2026 | $19.99 | 48 | 85% | 10 | +1 | Early Access, Party-Based RPG, Roguelike Deckbuilder, Card Battler, Roguelite |
+| Astral Throne II: Age of the Phoenix | Nov 26, 2026 | $19.99 | 46 | 82% | 2 | +0 | Tactical RPG, Turn-Based Tactics, Roguelite, Party-Based RPG, RPG |
+| Bloomies | Dec 2, 2026 | $6.99 | 17 | 100% | 1 | +0 | Desktop Companion, Auto Battler, Idler, Creature Collector, Incremental |
 | Tileland | Nov 30, 2026 | $3.99 | — | — | 0 | — | Action, Adventure, Strategy, Card Game, Turn-Based Strategy |
 | Possessed Kingdom | Dec 3, 2026 | $12.99 | — | — | 0 | — | Roguelike Deckbuilder, Auto Battler, Turn-Based Strategy, Base Building, Strategy |
 | Noblefold: Kingdoms of Chance | Dec 3, 2026 | $2.99 | — | — | 0 | — | Roguelike Deckbuilder, Card Game, Gambling, Deckbuilding, Management |
