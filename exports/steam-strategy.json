@@ -2,18 +2,18 @@
   "schema_version": 1,
   "track": "steam-strategy",
   "title": "Steam 卡牌 / 构筑 / 策略",
-  "generated_at": "2026-12-17T07:15:58+00:00",
-  "source_snapshot": "data/research/steam/2026-12-17.json",
-  "snapshot_date": "2026-12-17",
+  "generated_at": "2026-12-18T06:32:43+00:00",
+  "source_snapshot": "data/research/steam/2026-12-18.json",
+  "snapshot_date": "2026-12-18",
   "trend": {
     "available": true,
     "new": 0,
     "dropped": 0,
     "dropped_keys": [],
-    "previous_date": "2026-12-16"
+    "previous_date": "2026-12-17"
   },
   "collection": {
-    "fetched_at": "2026-12-17T07:15:58+00:00",
+    "fetched_at": "2026-12-18T06:32:43+00:00",
     "errors": []
   },
   "failed_samples": [
@@ -84,7 +84,7 @@
       "name": "Griftlands",
       "market": "steam",
       "release_date": "Jun 1, 2021",
-      "price": "$19.99",
+      "price": "$5.99",
       "developers": [
         "Klei Entertainment"
       ],
@@ -110,11 +110,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5309,
+        "total_reviews": 5308,
         "positive_pct": 93,
-        "recent_reviews": 16,
-        "recent_positive_pct": 81,
-        "ccu": 34
+        "recent_reviews": 15,
+        "recent_positive_pct": 80,
+        "ccu": 44
       },
       "store_url": "https://store.steampowered.com/app/601840/",
       "evidence": [
@@ -122,8 +122,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 1,
-        "ccu_delta": -15
+        "reviews_delta": -1,
+        "ccu_delta": 10
       },
       "is_new": false
     },
@@ -131,7 +131,7 @@
       "id": "steam:646570",
       "name": "Slay the Spire",
       "market": "steam",
-      "release_date": "Jan 24, 2019",
+      "release_date": "Jan 23, 2019",
       "price": "$6.24",
       "developers": [
         "Mega Crit"
@@ -159,11 +159,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77805,
+        "total_reviews": 77813,
         "positive_pct": 97,
-        "recent_reviews": 882,
+        "recent_reviews": 899,
         "recent_positive_pct": 95,
-        "ccu": 6070
+        "ccu": 6099
       },
       "store_url": "https://store.steampowered.com/app/646570/",
       "evidence": [
@@ -171,8 +171,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 10,
-        "ccu_delta": -2255
+        "reviews_delta": 8,
+        "ccu_delta": 29
       },
       "is_new": false
     },
@@ -181,7 +181,7 @@
       "name": "Dicey Dungeons",
       "market": "steam",
       "release_date": "Aug 13, 2019",
-      "price": "$14.99",
+      "price": "$3.74",
       "developers": [
         "Terry Cavanagh"
       ],
@@ -210,9 +210,9 @@
       "feedback": {
         "total_reviews": 6336,
         "positive_pct": 89,
-        "recent_reviews": 31,
-        "recent_positive_pct": 90,
-        "ccu": 40
+        "recent_reviews": 29,
+        "recent_positive_pct": 89,
+        "ccu": 51
       },
       "store_url": "https://store.steampowered.com/app/861540/",
       "evidence": [
@@ -221,7 +221,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": 0
+        "ccu_delta": 11
       },
       "is_new": false
     },
@@ -230,7 +230,7 @@
       "name": "Ring of Pain",
       "market": "steam",
       "release_date": "Oct 15, 2020",
-      "price": "$19.99",
+      "price": "$5.99",
       "developers": [
         "Simon Boxer",
         "Twice Different"
@@ -262,7 +262,7 @@
         "positive_pct": 92,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 16
+        "ccu": 18
       },
       "store_url": "https://store.steampowered.com/app/998740/",
       "evidence": [
@@ -271,7 +271,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": -14
+        "ccu_delta": 2
       },
       "is_new": false
     },
@@ -308,11 +308,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77574,
+        "total_reviews": 77590,
         "positive_pct": 96,
-        "recent_reviews": 1007,
+        "recent_reviews": 1048,
         "recent_positive_pct": 94,
-        "ccu": 2573
+        "ccu": 2969
       },
       "store_url": "https://store.steampowered.com/app/1092790/",
       "evidence": [
@@ -320,8 +320,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 8,
-        "ccu_delta": -1382
+        "reviews_delta": 16,
+        "ccu_delta": 396
       },
       "is_new": false
     },
@@ -330,7 +330,7 @@
       "name": "Monster Train",
       "market": "steam",
       "release_date": "May 21, 2020",
-      "price": "$24.99",
+      "price": "$4.99",
       "developers": [
         "Shiny Shoe"
       ],
@@ -356,11 +356,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 12288,
+        "total_reviews": 12287,
         "positive_pct": 96,
-        "recent_reviews": 22,
+        "recent_reviews": 21,
         "recent_positive_pct": 90,
-        "ccu": 75
+        "ccu": 79
       },
       "store_url": "https://store.steampowered.com/app/1102190/",
       "evidence": [
@@ -368,8 +368,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 1,
-        "ccu_delta": -54
+        "reviews_delta": -1,
+        "ccu_delta": 4
       },
       "is_new": false
     },
@@ -378,7 +378,7 @@
       "name": "Luck be a Landlord",
       "market": "steam",
       "release_date": "Jan 6, 2023",
-      "price": "$9.99",
+      "price": "$3.99",
       "developers": [
         "TrampolineTales"
       ],
@@ -406,11 +406,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5366,
+        "total_reviews": 5367,
         "positive_pct": 94,
-        "recent_reviews": 32,
-        "recent_positive_pct": 90,
-        "ccu": 99
+        "recent_reviews": 33,
+        "recent_positive_pct": 87,
+        "ccu": 112
       },
       "store_url": "https://store.steampowered.com/app/1404850/",
       "evidence": [
@@ -418,8 +418,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": -11
+        "reviews_delta": 1,
+        "ccu_delta": 13
       },
       "is_new": false
     },
@@ -428,7 +428,7 @@
       "name": "Wildfrost",
       "market": "steam",
       "release_date": "Apr 12, 2023",
-      "price": "$19.99",
+      "price": "$11.99",
       "developers": [
         "Deadpan Games",
         "Gaziter"
@@ -458,9 +458,9 @@
       "feedback": {
         "total_reviews": 5384,
         "positive_pct": 91,
-        "recent_reviews": 22,
+        "recent_reviews": 20,
         "recent_positive_pct": 95,
-        "ccu": 40
+        "ccu": 43
       },
       "store_url": "https://store.steampowered.com/app/1811990/",
       "evidence": [
@@ -468,8 +468,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": -1,
-        "ccu_delta": 2
+        "reviews_delta": 0,
+        "ccu_delta": 3
       },
       "is_new": false
     },
@@ -478,7 +478,7 @@
       "name": "Backpack Hero",
       "market": "steam",
       "release_date": "Nov 14, 2023",
-      "price": "$19.99",
+      "price": "$9.99",
       "developers": [
         "Jaspel"
       ],
@@ -499,14 +499,7 @@
         "Inventory Management",
         "Turn-Based",
         "Roguelike Deckbuilder",
-        "Deckbuilding",
-        "2D",
-        "Roguelike",
-        "Fantasy",
-        "Strategy",
-        "Building",
-        "Choices Matter",
-        "Turn-Based Strategy"
+        "Deckbuilding"
       ],
       "classification": {
         "group": "direct",
@@ -517,11 +510,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 4139,
+        "total_reviews": 4140,
         "positive_pct": 87,
-        "recent_reviews": 19,
-        "recent_positive_pct": 63,
-        "ccu": 73
+        "recent_reviews": 18,
+        "recent_positive_pct": 61,
+        "ccu": 96
       },
       "store_url": "https://store.steampowered.com/app/1970580/",
       "evidence": [
@@ -529,8 +522,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": -17
+        "reviews_delta": 1,
+        "ccu_delta": 23
       },
       "is_new": false
     },
@@ -539,7 +532,7 @@
       "name": "Balatro",
       "market": "steam",
       "release_date": "Feb 20, 2024",
-      "price": "$14.99",
+      "price": "$11.99",
       "developers": [
         "LocalThunk"
       ],
@@ -567,11 +560,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 106511,
+        "total_reviews": 106543,
         "positive_pct": 98,
-        "recent_reviews": 1229,
-        "recent_positive_pct": 97,
-        "ccu": 4918
+        "recent_reviews": 1235,
+        "recent_positive_pct": 96,
+        "ccu": 5681
       },
       "store_url": "https://store.steampowered.com/app/2379780/",
       "evidence": [
@@ -579,8 +572,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 20,
-        "ccu_delta": -692
+        "reviews_delta": 32,
+        "ccu_delta": 763
       },
       "is_new": false
     },
@@ -617,11 +610,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 189,
+        "total_reviews": 191,
         "positive_pct": 98,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 21
+        "ccu": 16
       },
       "store_url": "https://store.steampowered.com/app/3991790/",
       "evidence": [
@@ -630,7 +623,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 2,
-        "ccu_delta": 1
+        "ccu_delta": -5
       },
       "is_new": false
     },
@@ -671,7 +664,7 @@
         "positive_pct": 100,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 1
+        "ccu": 0
       },
       "store_url": "https://store.steampowered.com/app/4075630/",
       "evidence": [
@@ -680,7 +673,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": -2
+        "ccu_delta": -1
       },
       "is_new": false
     },
@@ -720,7 +713,7 @@
         "positive_pct": 82,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 2
+        "ccu": 6
       },
       "store_url": "https://store.steampowered.com/app/4084400/",
       "evidence": [
@@ -729,7 +722,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": -5
+        "ccu_delta": 4
       },
       "is_new": false
     },
@@ -907,7 +900,7 @@
       "name": "Plink Lab",
       "market": "steam",
       "release_date": "Dec 3, 2026",
-      "price": "$3.24",
+      "price": "$4.99",
       "developers": [
         "Type Ten"
       ],
@@ -942,7 +935,7 @@
         "positive_pct": 75,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 27
+        "ccu": 20
       },
       "store_url": "https://store.steampowered.com/app/4614970/",
       "evidence": [
@@ -950,8 +943,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 1,
-        "ccu_delta": -11
+        "reviews_delta": 0,
+        "ccu_delta": -7
       },
       "is_new": false
     },
@@ -989,11 +982,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 48,
+        "total_reviews": 49,
         "positive_pct": 85,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 10
+        "ccu": 13
       },
       "store_url": "https://store.steampowered.com/app/4679490/",
       "evidence": [
@@ -1002,7 +995,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 1,
-        "ccu_delta": -4
+        "ccu_delta": 3
       },
       "is_new": false
     },
