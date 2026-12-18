@@ -6072,6 +6072,24 @@
       "source_id": "itch",
       "canonical_url": "https://imnotpikachu.itch.io/pong-rush",
       "collected_at": "2026-12-18T05:40:02Z"
+    },
+    {
+      "id": "a8c28800f30b6368d0f2d4c7cd989393cca1cb9a0c55ebe176be483ebe87f672",
+      "source_id": "mobilegamer",
+      "canonical_url": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
+      "collected_at": "2026-12-18T13:03:58Z"
+    },
+    {
+      "id": "42c583e6c66a2ca3b76a49c9b5079344cfb6ecd4803f4c5ffac93e20483e634f",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/pgc-london-2027-essential-inspiration-for-game-makers/",
+      "collected_at": "2026-12-18T13:03:59Z"
+    },
+    {
+      "id": "4dd9a90690fb96ba323251f4c599755c43d20f4b29479d8882427556eda92033",
+      "source_id": "pocketgamer",
+      "canonical_url": "https://www.pocketgamer.biz/all-the-expert-speakers-now-on-the-pg-connects-london-website/",
+      "collected_at": "2026-12-18T13:03:59Z"
     }
   ]
 }
