@@ -2,11 +2,11 @@
   "schema_version": 1,
   "track": "steam-casual",
   "title": "Steam 休闲 / 三消 / 二合 / 模拟经营",
-  "generated_at": "2026-12-18T06:33:08+00:00",
-  "snapshot_date": "2026-12-18",
+  "generated_at": "2026-12-19T06:11:22+00:00",
+  "snapshot_date": "2026-12-19",
   "market": "steam",
   "collection": {
-    "fetched_at": "2026-12-18T06:32:47+00:00",
+    "fetched_at": "2026-12-19T06:10:50+00:00",
     "errors": []
   },
   "failed_samples": [
@@ -54,19 +54,58 @@
       "label": "三消 / Match 3",
       "source": "valve_tag_top_sellers",
       "tag_id": 1665,
-      "total_count": 1778,
-      "game_count": 14,
+      "total_count": 1783,
+      "game_count": 15,
       "medians": {
-        "total_reviews": 914,
+        "total_reviews": 878,
         "positive_pct": 93,
-        "ccu": 60
+        "ccu": 72
       },
       "games": [
+        {
+          "id": "steam:2364580",
+          "app_id": 2364580,
+          "name": "Titanium Court",
+          "rank": 1,
+          "release_date": "Apr 23, 2026",
+          "price": "$9.89",
+          "developers": [
+            "AP Thomson"
+          ],
+          "publishers": [
+            "Fellow Traveller"
+          ],
+          "tags": [
+            "Surreal",
+            "Funny",
+            "Match 3",
+            "Tower Defense",
+            "Strategy"
+          ],
+          "store_url": "https://store.steampowered.com/app/2364580/",
+          "feedback": {
+            "rank": 1,
+            "total_reviews": 1362,
+            "positive_pct": 94,
+            "recent_reviews": 146,
+            "recent_positive_pct": 93,
+            "ccu": 40
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/2364580/"
+          ],
+          "change": {
+            "rank_delta": 1,
+            "reviews_delta": 5,
+            "ccu_delta": 26
+          },
+          "is_new": false
+        },
         {
           "id": "steam:4157840",
           "app_id": 4157840,
           "name": "Chuzzle 2",
-          "rank": 1,
+          "rank": 2,
           "release_date": "Dec 12, 2026",
           "price": "$9.74",
           "developers": [
@@ -91,59 +130,20 @@
           ],
           "store_url": "https://store.steampowered.com/app/4157840/",
           "feedback": {
-            "rank": 1,
-            "total_reviews": 115,
+            "rank": 2,
+            "total_reviews": 125,
             "positive_pct": 100,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 67
+            "ccu": 72
           },
           "evidence": [
             "https://store.steampowered.com/app/4157840/"
           ],
           "change": {
-            "rank_delta": 0,
-            "reviews_delta": 9,
-            "ccu_delta": 13
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:2364580",
-          "app_id": 2364580,
-          "name": "Titanium Court",
-          "rank": 2,
-          "release_date": "Apr 23, 2026",
-          "price": "$9.89",
-          "developers": [
-            "AP Thomson"
-          ],
-          "publishers": [
-            "Fellow Traveller"
-          ],
-          "tags": [
-            "Surreal",
-            "Funny",
-            "Match 3",
-            "Tower Defense",
-            "Strategy"
-          ],
-          "store_url": "https://store.steampowered.com/app/2364580/",
-          "feedback": {
-            "rank": 2,
-            "total_reviews": 1357,
-            "positive_pct": 94,
-            "recent_reviews": 142,
-            "recent_positive_pct": 92,
-            "ccu": 14
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/2364580/"
-          ],
-          "change": {
-            "rank_delta": 5,
-            "reviews_delta": 2,
-            "ccu_delta": -7
+            "rank_delta": -1,
+            "reviews_delta": 10,
+            "ccu_delta": 5
           },
           "is_new": false
         },
@@ -175,17 +175,17 @@
             "positive_pct": 93,
             "recent_reviews": 13,
             "recent_positive_pct": 92,
-            "ccu": 10
+            "ccu": 11
           },
           "evidence": [
             "https://store.steampowered.com/app/2370000/"
           ],
           "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
+            "rank_delta": 0,
+            "reviews_delta": 0,
+            "ccu_delta": 1
           },
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "steam:1946560",
@@ -217,19 +217,65 @@
           "store_url": "https://store.steampowered.com/app/1946560/",
           "feedback": {
             "rank": 4,
-            "total_reviews": 951,
+            "total_reviews": 954,
             "positive_pct": 98,
-            "recent_reviews": 447,
+            "recent_reviews": 443,
             "recent_positive_pct": 98,
-            "ccu": 243
+            "ccu": 239
           },
           "evidence": [
             "https://store.steampowered.com/app/1946560/"
           ],
           "change": {
-            "rank_delta": -2,
-            "reviews_delta": 1,
-            "ccu_delta": 40
+            "rank_delta": 0,
+            "reviews_delta": 3,
+            "ccu_delta": -4
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:329110",
+          "app_id": 329110,
+          "name": "Gems of War - Puzzle RPG",
+          "rank": 5,
+          "release_date": "Nov 20, 2014",
+          "price": "免费",
+          "developers": [
+            "Infinity Plus 2"
+          ],
+          "publishers": [
+            "505 Games"
+          ],
+          "tags": [
+            "Free to Play",
+            "Match 3",
+            "Puzzle",
+            "Card Game",
+            "PvE",
+            "Strategy RPG",
+            "PvP",
+            "Turn-Based Strategy",
+            "RPG",
+            "Strategy",
+            "2D",
+            "Turn-Based Combat"
+          ],
+          "store_url": "https://store.steampowered.com/app/329110/",
+          "feedback": {
+            "rank": 5,
+            "total_reviews": 4897,
+            "positive_pct": 75,
+            "recent_reviews": 51,
+            "recent_positive_pct": 84,
+            "ccu": 610
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/329110/"
+          ],
+          "change": {
+            "rank_delta": 2,
+            "reviews_delta": 0,
+            "ccu_delta": 65
           },
           "is_new": false
         },
@@ -237,7 +283,7 @@
           "id": "steam:2543180",
           "app_id": 2543180,
           "name": "POPUCOM",
-          "rank": 5,
+          "rank": 6,
           "release_date": "Jun 1, 2025",
           "price": "$12.99",
           "developers": [
@@ -256,20 +302,101 @@
           ],
           "store_url": "https://store.steampowered.com/app/2543180/",
           "feedback": {
-            "rank": 5,
+            "rank": 6,
             "total_reviews": 363,
             "positive_pct": 93,
-            "recent_reviews": 28,
-            "recent_positive_pct": 82,
-            "ccu": 22
+            "recent_reviews": 27,
+            "recent_positive_pct": 81,
+            "ccu": 74
           },
           "evidence": [
             "https://store.steampowered.com/app/2543180/"
           ],
           "change": {
-            "rank_delta": 4,
-            "reviews_delta": 1,
-            "ccu_delta": -11
+            "rank_delta": -1,
+            "reviews_delta": 0,
+            "ccu_delta": 52
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:3330",
+          "app_id": 3330,
+          "name": "Zuma Deluxe",
+          "rank": 7,
+          "release_date": "Aug 30, 2006",
+          "price": "$0.99",
+          "developers": [
+            "PopCap Games, Inc."
+          ],
+          "publishers": [
+            "PopCap Games, Inc.",
+            "Electronic Arts"
+          ],
+          "tags": [
+            "Match 3",
+            "Puzzle",
+            "Arcade",
+            "2D",
+            "Strategy"
+          ],
+          "store_url": "https://store.steampowered.com/app/3330/",
+          "feedback": {
+            "rank": 7,
+            "total_reviews": 2868,
+            "positive_pct": 95,
+            "recent_reviews": 126,
+            "recent_positive_pct": 92,
+            "ccu": 616
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/3330/"
+          ],
+          "change": {
+            "rank_delta": 2,
+            "reviews_delta": 2,
+            "ccu_delta": 34
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:3839300",
+          "app_id": 3839300,
+          "name": "Dogpile",
+          "rank": 8,
+          "release_date": "Dec 10, 2025",
+          "price": "$5.99",
+          "developers": [
+            "Studio Folly",
+            "Toot Games",
+            "Foot"
+          ],
+          "publishers": [
+            "WINGS"
+          ],
+          "tags": [
+            "Roguelike Deckbuilder",
+            "Physics",
+            "Card Game",
+            "Hand-drawn",
+            "Casual"
+          ],
+          "store_url": "https://store.steampowered.com/app/3839300/",
+          "feedback": {
+            "rank": 8,
+            "total_reviews": 834,
+            "positive_pct": 96,
+            "recent_reviews": 84,
+            "recent_positive_pct": 98,
+            "ccu": 25
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/3839300/"
+          ],
+          "change": {
+            "rank_delta": 5,
+            "reviews_delta": 0,
+            "ccu_delta": 1
           },
           "is_new": false
         },
@@ -277,7 +404,7 @@
           "id": "steam:234330",
           "app_id": 234330,
           "name": "MARVEL Puzzle Quest",
-          "rank": 6,
+          "rank": 9,
           "release_date": "Dec 5, 2013",
           "price": "免费",
           "developers": [
@@ -303,66 +430,148 @@
           ],
           "store_url": "https://store.steampowered.com/app/234330/",
           "feedback": {
-            "rank": 6,
+            "rank": 9,
             "total_reviews": 2742,
             "positive_pct": 62,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 213
+            "ccu": 240
           },
           "evidence": [
             "https://store.steampowered.com/app/234330/"
           ],
           "change": {
-            "rank_delta": 0,
+            "rank_delta": -3,
             "reviews_delta": 0,
-            "ccu_delta": -41
+            "ccu_delta": 27
           },
           "is_new": false
         },
         {
-          "id": "steam:329110",
-          "app_id": 329110,
-          "name": "Gems of War - Puzzle RPG",
-          "rank": 7,
-          "release_date": "Nov 20, 2014",
-          "price": "免费",
+          "id": "steam:2213300",
+          "app_id": 2213300,
+          "name": "Might & Magic: Clash of Heroes - Definitive Edition",
+          "rank": 10,
+          "release_date": "Jul 20, 2023",
+          "price": "$8.99",
           "developers": [
-            "Infinity Plus 2"
+            "Dotemu",
+            "Capybara Games"
           ],
           "publishers": [
-            "505 Games"
+            "Dotemu",
+            "Gamirror Games"
           ],
           "tags": [
-            "Free to Play",
-            "Match 3",
-            "Puzzle",
-            "Card Game",
-            "PvE",
-            "Strategy RPG",
-            "PvP",
-            "Turn-Based Strategy",
-            "RPG",
             "Strategy",
-            "2D",
-            "Turn-Based Combat"
+            "RPG",
+            "Puzzle",
+            "Turn-Based Strategy",
+            "Match 3",
+            "Singleplayer",
+            "Multiplayer",
+            "Casual",
+            "Fantasy",
+            "Tactical",
+            "Adventure",
+            "2D"
           ],
-          "store_url": "https://store.steampowered.com/app/329110/",
+          "store_url": "https://store.steampowered.com/app/2213300/",
           "feedback": {
-            "rank": 7,
-            "total_reviews": 4897,
-            "positive_pct": 75,
-            "recent_reviews": 50,
-            "recent_positive_pct": 84,
-            "ccu": 545
+            "rank": 10,
+            "total_reviews": 455,
+            "positive_pct": 80,
+            "recent_reviews": null,
+            "recent_positive_pct": null,
+            "ccu": 16
           },
           "evidence": [
-            "https://store.steampowered.com/app/329110/"
+            "https://store.steampowered.com/app/2213300/"
           ],
           "change": {
-            "rank_delta": -4,
+            "rank_delta": 5,
+            "reviews_delta": 0,
+            "ccu_delta": 6
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:78000",
+          "app_id": 78000,
+          "name": "Bejeweled® 3",
+          "rank": 11,
+          "release_date": "Dec 7, 2010",
+          "price": "$0.99",
+          "developers": [
+            "PopCap Games, Inc."
+          ],
+          "publishers": [
+            "PopCap Games, Inc.",
+            "Electronic Arts"
+          ],
+          "tags": [
+            "Puzzle",
+            "Casual",
+            "Match 3",
+            "Singleplayer",
+            "Strategy"
+          ],
+          "store_url": "https://store.steampowered.com/app/78000/",
+          "feedback": {
+            "rank": 11,
+            "total_reviews": 4066,
+            "positive_pct": 95,
+            "recent_reviews": 83,
+            "recent_positive_pct": 92,
+            "ccu": 334
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/78000/"
+          ],
+          "change": {
+            "rank_delta": -1,
+            "reviews_delta": 0,
+            "ccu_delta": 46
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:3310",
+          "app_id": 3310,
+          "name": "Chuzzle Deluxe",
+          "rank": 12,
+          "release_date": "Aug 30, 2006",
+          "price": "$0.99",
+          "developers": [
+            "PopCap Games, Inc."
+          ],
+          "publishers": [
+            "PopCap Games, Inc.",
+            "Electronic Arts"
+          ],
+          "tags": [
+            "Casual",
+            "Puzzle",
+            "Match 3",
+            "Cute",
+            "Singleplayer"
+          ],
+          "store_url": "https://store.steampowered.com/app/3310/",
+          "feedback": {
+            "rank": 12,
+            "total_reviews": 1526,
+            "positive_pct": 93,
+            "recent_reviews": 26,
+            "recent_positive_pct": 84,
+            "ccu": 47
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/3310/"
+          ],
+          "change": {
+            "rank_delta": -1,
             "reviews_delta": 1,
-            "ccu_delta": 25
+            "ccu_delta": -6
           },
           "is_new": false
         },
@@ -370,7 +579,7 @@
           "id": "steam:3760230",
           "app_id": 3760230,
           "name": "Sherlock: Hidden Object & Match-3 Mystery",
-          "rank": 8,
+          "rank": 13,
           "release_date": "Jul 28, 2025",
           "price": "免费",
           "developers": [
@@ -395,181 +604,20 @@
           ],
           "store_url": "https://store.steampowered.com/app/3760230/",
           "feedback": {
-            "rank": 8,
+            "rank": 13,
             "total_reviews": 364,
             "positive_pct": 66,
             "recent_reviews": 20,
             "recent_positive_pct": 65,
-            "ccu": 98
+            "ccu": 94
           },
           "evidence": [
             "https://store.steampowered.com/app/3760230/"
           ],
           "change": {
-            "rank_delta": -3,
+            "rank_delta": -5,
             "reviews_delta": 0,
-            "ccu_delta": -2
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:3330",
-          "app_id": 3330,
-          "name": "Zuma Deluxe",
-          "rank": 9,
-          "release_date": "Aug 30, 2006",
-          "price": "$0.99",
-          "developers": [
-            "PopCap Games, Inc."
-          ],
-          "publishers": [
-            "PopCap Games, Inc.",
-            "Electronic Arts"
-          ],
-          "tags": [
-            "Match 3",
-            "Puzzle",
-            "Arcade",
-            "2D",
-            "Strategy"
-          ],
-          "store_url": "https://store.steampowered.com/app/3330/",
-          "feedback": {
-            "rank": 9,
-            "total_reviews": 2866,
-            "positive_pct": 95,
-            "recent_reviews": 124,
-            "recent_positive_pct": 92,
-            "ccu": 582
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/3330/"
-          ],
-          "change": {
-            "rank_delta": 1,
-            "reviews_delta": 3,
-            "ccu_delta": -10
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:78000",
-          "app_id": 78000,
-          "name": "Bejeweled® 3",
-          "rank": 10,
-          "release_date": "Dec 7, 2010",
-          "price": "$0.99",
-          "developers": [
-            "PopCap Games, Inc."
-          ],
-          "publishers": [
-            "PopCap Games, Inc.",
-            "Electronic Arts"
-          ],
-          "tags": [
-            "Puzzle",
-            "Casual",
-            "Match 3",
-            "Singleplayer",
-            "Strategy"
-          ],
-          "store_url": "https://store.steampowered.com/app/78000/",
-          "feedback": {
-            "rank": 10,
-            "total_reviews": 4066,
-            "positive_pct": 95,
-            "recent_reviews": 84,
-            "recent_positive_pct": 92,
-            "ccu": 288
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/78000/"
-          ],
-          "change": {
-            "rank_delta": 3,
-            "reviews_delta": 2,
-            "ccu_delta": -3
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:3310",
-          "app_id": 3310,
-          "name": "Chuzzle Deluxe",
-          "rank": 11,
-          "release_date": "Aug 30, 2006",
-          "price": "$0.99",
-          "developers": [
-            "PopCap Games, Inc."
-          ],
-          "publishers": [
-            "PopCap Games, Inc.",
-            "Electronic Arts"
-          ],
-          "tags": [
-            "Casual",
-            "Puzzle",
-            "Match 3",
-            "Cute",
-            "Singleplayer"
-          ],
-          "store_url": "https://store.steampowered.com/app/3310/",
-          "feedback": {
-            "rank": 11,
-            "total_reviews": 1525,
-            "positive_pct": 93,
-            "recent_reviews": 26,
-            "recent_positive_pct": 84,
-            "ccu": 53
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/3310/"
-          ],
-          "change": {
-            "rank_delta": -3,
-            "reviews_delta": 1,
-            "ccu_delta": 6
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:3839300",
-          "app_id": 3839300,
-          "name": "Dogpile",
-          "rank": 13,
-          "release_date": "Dec 10, 2025",
-          "price": "$5.99",
-          "developers": [
-            "Studio Folly",
-            "Toot Games",
-            "Foot"
-          ],
-          "publishers": [
-            "WINGS"
-          ],
-          "tags": [
-            "Roguelike Deckbuilder",
-            "Physics",
-            "Card Game",
-            "Hand-drawn",
-            "Casual"
-          ],
-          "store_url": "https://store.steampowered.com/app/3839300/",
-          "feedback": {
-            "rank": 13,
-            "total_reviews": 834,
-            "positive_pct": 96,
-            "recent_reviews": 84,
-            "recent_positive_pct": 98,
-            "ccu": 24
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/3839300/"
-          ],
-          "change": {
-            "rank_delta": -9,
-            "reviews_delta": 0,
-            "ccu_delta": 8
+            "ccu_delta": -4
           },
           "is_new": false
         },
@@ -607,10 +655,56 @@
             "positive_pct": 77,
             "recent_reviews": 12,
             "recent_positive_pct": 58,
-            "ccu": 10
+            "ccu": 13
           },
           "evidence": [
             "https://store.steampowered.com/app/3236710/"
+          ],
+          "change": {
+            "rank_delta": 0,
+            "reviews_delta": 0,
+            "ccu_delta": 3
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:3962650",
+          "app_id": 3962650,
+          "name": "Pixel Pegz",
+          "rank": 15,
+          "release_date": "Nov 9, 2026",
+          "price": "$3.74",
+          "developers": [
+            "avocadomilk"
+          ],
+          "publishers": [
+            "avocadomilk"
+          ],
+          "tags": [
+            "Puzzle",
+            "Cozy",
+            "Casual",
+            "Desktop Companion",
+            "Minigames",
+            "Relaxing",
+            "Logic",
+            "Colorful",
+            "Cute",
+            "Arcade",
+            "Controller",
+            "Physics"
+          ],
+          "store_url": "https://store.steampowered.com/app/3962650/",
+          "feedback": {
+            "rank": 15,
+            "total_reviews": 13,
+            "positive_pct": 100,
+            "recent_reviews": null,
+            "recent_positive_pct": null,
+            "ccu": 2
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/3962650/"
           ],
           "change": {
             "rank_delta": null,
@@ -618,134 +712,38 @@
             "ccu_delta": null
           },
           "is_new": true
-        },
-        {
-          "id": "steam:2213300",
-          "app_id": 2213300,
-          "name": "Might & Magic: Clash of Heroes - Definitive Edition",
-          "rank": 15,
-          "release_date": "Jul 20, 2023",
-          "price": "$8.99",
-          "developers": [
-            "Dotemu",
-            "Capybara Games"
-          ],
-          "publishers": [
-            "Dotemu",
-            "Gamirror Games"
-          ],
-          "tags": [
-            "Strategy",
-            "RPG",
-            "Puzzle",
-            "Turn-Based Strategy",
-            "Match 3",
-            "Singleplayer",
-            "Multiplayer",
-            "Casual",
-            "Fantasy",
-            "Tactical",
-            "Adventure",
-            "2D"
-          ],
-          "store_url": "https://store.steampowered.com/app/2213300/",
-          "feedback": {
-            "rank": 15,
-            "total_reviews": 455,
-            "positive_pct": 80,
-            "recent_reviews": null,
-            "recent_positive_pct": null,
-            "ccu": 10
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/2213300/"
-          ],
-          "change": {
-            "rank_delta": -3,
-            "reviews_delta": 0,
-            "ccu_delta": -4
-          },
-          "is_new": false
         }
       ],
       "trend": {
         "available": true,
-        "new": 2,
-        "dropped": 3,
+        "new": 1,
+        "dropped": 1,
         "dropped_keys": [
-          1964220,
-          4790710,
-          4207670
+          1592170
         ],
-        "previous_date": "2026-12-17"
+        "previous_date": "2026-12-18"
       },
-      "excluded": [
-        {
-          "app_id": 1592170,
-          "name": "Spirit Swap: Lofi Beats to Match-3 To",
-          "reason": "标签：Visual Novel",
-          "url": "https://store.steampowered.com/app/1592170/"
-        }
-      ],
-      "excluded_count": 1
+      "excluded": [],
+      "excluded_count": 0
     },
     {
       "key": "cozy",
       "label": "Cozy / 放松",
       "source": "valve_tag_top_sellers",
       "tag_id": 97376,
-      "total_count": 8811,
+      "total_count": 8915,
       "game_count": 15,
       "medians": {
-        "total_reviews": 2676,
-        "positive_pct": 93,
-        "ccu": 677
+        "total_reviews": 3660,
+        "positive_pct": 90,
+        "ccu": 898
       },
       "games": [
-        {
-          "id": "steam:3797790",
-          "app_id": 3797790,
-          "name": "Abyssal Lapidary",
-          "rank": 1,
-          "release_date": "Dec 9, 2026",
-          "price": "$15.83",
-          "developers": [
-            "Light Worm"
-          ],
-          "publishers": [
-            "XD"
-          ],
-          "tags": [
-            "Job Simulator",
-            "Lovecraftian",
-            "Crafting",
-            "Shop Keeper",
-            "RPG"
-          ],
-          "store_url": "https://store.steampowered.com/app/3797790/",
-          "feedback": {
-            "rank": 1,
-            "total_reviews": 1162,
-            "positive_pct": 86,
-            "recent_reviews": null,
-            "recent_positive_pct": null,
-            "ccu": 6670
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/3797790/"
-          ],
-          "change": {
-            "rank_delta": 0,
-            "reviews_delta": 91,
-            "ccu_delta": 104
-          },
-          "is_new": false
-        },
         {
           "id": "steam:4019220",
           "app_id": 4019220,
           "name": "Dressmaker",
-          "rank": 2,
+          "rank": 1,
           "release_date": "Sep 21, 2026",
           "price": "$11.99",
           "developers": [
@@ -763,20 +761,59 @@
           ],
           "store_url": "https://store.steampowered.com/app/4019220/",
           "feedback": {
-            "rank": 2,
-            "total_reviews": 24193,
+            "rank": 1,
+            "total_reviews": 24271,
             "positive_pct": 99,
-            "recent_reviews": 11777,
+            "recent_reviews": 11771,
             "recent_positive_pct": 99,
-            "ccu": 8553
+            "ccu": 10509
           },
           "evidence": [
             "https://store.steampowered.com/app/4019220/"
           ],
           "change": {
             "rank_delta": 1,
-            "reviews_delta": 63,
-            "ccu_delta": 1549
+            "reviews_delta": 78,
+            "ccu_delta": 1956
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:3797790",
+          "app_id": 3797790,
+          "name": "Abyssal Lapidary",
+          "rank": 2,
+          "release_date": "Dec 9, 2026",
+          "price": "$15.83",
+          "developers": [
+            "Light Worm"
+          ],
+          "publishers": [
+            "XD"
+          ],
+          "tags": [
+            "Job Simulator",
+            "Lovecraftian",
+            "Crafting",
+            "Shop Keeper",
+            "RPG"
+          ],
+          "store_url": "https://store.steampowered.com/app/3797790/",
+          "feedback": {
+            "rank": 2,
+            "total_reviews": 1270,
+            "positive_pct": 86,
+            "recent_reviews": null,
+            "recent_positive_pct": null,
+            "ccu": 8396
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/3797790/"
+          ],
+          "change": {
+            "rank_delta": -1,
+            "reviews_delta": 108,
+            "ccu_delta": 1726
           },
           "is_new": false
         },
@@ -797,25 +834,25 @@
             "Job Simulator",
             "Cozy",
             "Management",
-            "Singleplayer",
-            "Economy"
+            "Economy",
+            "Singleplayer"
           ],
           "store_url": "https://store.steampowered.com/app/3812600/",
           "feedback": {
             "rank": 3,
-            "total_reviews": 8770,
+            "total_reviews": 8781,
             "positive_pct": 96,
-            "recent_reviews": 5911,
+            "recent_reviews": 5908,
             "recent_positive_pct": 99,
-            "ccu": 841
+            "ccu": 1231
           },
           "evidence": [
             "https://store.steampowered.com/app/3812600/"
           ],
           "change": {
-            "rank_delta": 5,
-            "reviews_delta": 7,
-            "ccu_delta": 306
+            "rank_delta": 0,
+            "reviews_delta": 11,
+            "ccu_delta": 390
           },
           "is_new": false
         },
@@ -842,66 +879,27 @@
           "store_url": "https://store.steampowered.com/app/3216520/",
           "feedback": {
             "rank": 4,
-            "total_reviews": 422,
-            "positive_pct": 94,
+            "total_reviews": 502,
+            "positive_pct": 95,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 605
+            "ccu": 681
           },
           "evidence": [
             "https://store.steampowered.com/app/3216520/"
           ],
           "change": {
-            "rank_delta": -2,
-            "reviews_delta": 108,
-            "ccu_delta": -37
+            "rank_delta": 0,
+            "reviews_delta": 80,
+            "ccu_delta": 76
           },
           "is_new": false
-        },
-        {
-          "id": "steam:2495100",
-          "app_id": 2495100,
-          "name": "Hello Kitty Island Adventure",
-          "rank": 5,
-          "release_date": "Jan 30, 2025",
-          "price": "$19.99",
-          "developers": [
-            "Sunblink"
-          ],
-          "publishers": [
-            "Sunblink"
-          ],
-          "tags": [
-            "Cozy",
-            "Open World",
-            "Cute",
-            "Adventure",
-            "Simulation"
-          ],
-          "store_url": "https://store.steampowered.com/app/2495100/",
-          "feedback": {
-            "rank": 5,
-            "total_reviews": 6615,
-            "positive_pct": 93,
-            "recent_reviews": 433,
-            "recent_positive_pct": 96,
-            "ccu": 606
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/2495100/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": true
         },
         {
           "id": "steam:4139890",
           "app_id": 4139890,
           "name": "TROLLHEIM: GNOMES",
-          "rank": 6,
+          "rank": 5,
           "release_date": "Dec 7, 2026",
           "price": "$19.99",
           "developers": [
@@ -921,54 +919,100 @@
           ],
           "store_url": "https://store.steampowered.com/app/4139890/",
           "feedback": {
-            "rank": 6,
-            "total_reviews": 609,
-            "positive_pct": 87,
+            "rank": 5,
+            "total_reviews": 638,
+            "positive_pct": 88,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 731
+            "ccu": 898
           },
           "evidence": [
             "https://store.steampowered.com/app/4139890/"
           ],
           "change": {
-            "rank_delta": -2,
-            "reviews_delta": 36,
-            "ccu_delta": 153
+            "rank_delta": 1,
+            "reviews_delta": 29,
+            "ccu_delta": 167
           },
           "is_new": false
         },
         {
-          "id": "steam:2320980",
-          "app_id": 2320980,
-          "name": "Loftia",
-          "rank": 7,
-          "release_date": "Nov 3, 2026",
-          "price": "$23.99",
+          "id": "steam:2495100",
+          "app_id": 2495100,
+          "name": "Hello Kitty Island Adventure",
+          "rank": 6,
+          "release_date": "Jan 30, 2025",
+          "price": "$19.99",
           "developers": [
-            "Qloud Games"
+            "Sunblink"
           ],
           "publishers": [
-            "Qloud Games"
+            "Sunblink"
+          ],
+          "tags": [
+            "Cozy",
+            "Open World",
+            "Cute",
+            "Adventure",
+            "Simulation"
+          ],
+          "store_url": "https://store.steampowered.com/app/2495100/",
+          "feedback": {
+            "rank": 6,
+            "total_reviews": 6618,
+            "positive_pct": 93,
+            "recent_reviews": 435,
+            "recent_positive_pct": 96,
+            "ccu": 754
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/2495100/"
+          ],
+          "change": {
+            "rank_delta": -1,
+            "reviews_delta": 3,
+            "ccu_delta": 148
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:2325290",
+          "app_id": 2325290,
+          "name": "Sky: Children of the Light",
+          "rank": 7,
+          "release_date": "Apr 10, 2024",
+          "price": "免费",
+          "developers": [
+            "thatgamecompany"
+          ],
+          "publishers": [
+            "thatgamecompany"
           ],
           "tags": [
             "Early Access",
-            "Life Sim",
-            "Massively Multiplayer",
+            "Multiplayer",
+            "Open World",
             "Cozy",
-            "Farming Sim"
+            "Exploration",
+            "Adventure",
+            "Cute",
+            "Atmospheric",
+            "Online Co-Op",
+            "Massively Multiplayer",
+            "Wholesome",
+            "Emotional"
           ],
-          "store_url": "https://store.steampowered.com/app/2320980/",
+          "store_url": "https://store.steampowered.com/app/2325290/",
           "feedback": {
             "rank": 7,
-            "total_reviews": 1971,
-            "positive_pct": 87,
-            "recent_reviews": 816,
-            "recent_positive_pct": 91,
-            "ccu": 1158
+            "total_reviews": 12611,
+            "positive_pct": 86,
+            "recent_reviews": 796,
+            "recent_positive_pct": 90,
+            "ccu": 3061
           },
           "evidence": [
-            "https://store.steampowered.com/app/2320980/"
+            "https://store.steampowered.com/app/2325290/"
           ],
           "change": {
             "rank_delta": null,
@@ -1000,60 +1044,60 @@
           "store_url": "https://store.steampowered.com/app/1118520/",
           "feedback": {
             "rank": 8,
-            "total_reviews": 15603,
+            "total_reviews": 15610,
             "positive_pct": 90,
-            "recent_reviews": 1224,
+            "recent_reviews": 1226,
             "recent_positive_pct": 94,
-            "ccu": 447
+            "ccu": 543
           },
           "evidence": [
             "https://store.steampowered.com/app/1118520/"
           ],
           "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
+            "rank_delta": 0,
+            "reviews_delta": 7,
+            "ccu_delta": 96
           },
-          "is_new": true
+          "is_new": false
         },
         {
-          "id": "steam:1290000",
-          "app_id": 1290000,
-          "name": "PowerWash Simulator",
+          "id": "steam:3581230",
+          "app_id": 3581230,
+          "name": "Cozy Game Restoration",
           "rank": 9,
-          "release_date": "Jul 14, 2022",
-          "price": "$9.99",
+          "release_date": "Nov 4, 2026",
+          "price": "$11.99",
           "developers": [
-            "FuturLab"
+            "Parasol Corp"
           ],
           "publishers": [
-            "FuturLab"
+            "Parasol Corp"
           ],
           "tags": [
-            "Casual",
             "Cleaning",
-            "Relaxing",
-            "Simulation",
-            "Multiplayer"
+            "Inventory Management",
+            "Cozy",
+            "Casual",
+            "Life Sim"
           ],
-          "store_url": "https://store.steampowered.com/app/1290000/",
+          "store_url": "https://store.steampowered.com/app/3581230/",
           "feedback": {
             "rank": 9,
-            "total_reviews": 38701,
-            "positive_pct": 97,
-            "recent_reviews": 129,
-            "recent_positive_pct": 96,
-            "ccu": 620
+            "total_reviews": 637,
+            "positive_pct": 80,
+            "recent_reviews": 262,
+            "recent_positive_pct": 88,
+            "ccu": 236
           },
           "evidence": [
-            "https://store.steampowered.com/app/1290000/"
+            "https://store.steampowered.com/app/3581230/"
           ],
           "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
+            "rank_delta": 3,
+            "reviews_delta": 0,
+            "ccu_delta": 77
           },
-          "is_new": true
+          "is_new": false
         },
         {
           "id": "steam:3687090",
@@ -1078,93 +1122,138 @@
           "store_url": "https://store.steampowered.com/app/3687090/",
           "feedback": {
             "rank": 10,
-            "total_reviews": 2510,
+            "total_reviews": 2528,
             "positive_pct": 97,
-            "recent_reviews": 2330,
-            "recent_positive_pct": 97,
-            "ccu": 895
+            "recent_reviews": 2210,
+            "recent_positive_pct": 98,
+            "ccu": 1126
           },
           "evidence": [
             "https://store.steampowered.com/app/3687090/"
           ],
           "change": {
-            "rank_delta": 4,
-            "reviews_delta": 16,
-            "ccu_delta": 289
+            "rank_delta": 0,
+            "reviews_delta": 18,
+            "ccu_delta": 231
           },
           "is_new": false
         },
         {
-          "id": "steam:4160210",
-          "app_id": 4160210,
-          "name": "The Artisan of Glimmith",
+          "id": "steam:1290000",
+          "app_id": 1290000,
+          "name": "PowerWash Simulator",
           "rank": 11,
-          "release_date": "Mar 17, 2026",
-          "price": "$9.09",
+          "release_date": "Jul 14, 2022",
+          "price": "$9.99",
           "developers": [
-            "Lunarch Studios"
+            "FuturLab"
           ],
           "publishers": [
-            "Lunarch Studios",
-            "983 Interactive"
+            "FuturLab"
           ],
           "tags": [
-            "Puzzle",
-            "Logic",
-            "Cozy",
             "Casual",
-            "Strategy"
+            "Cleaning",
+            "Relaxing",
+            "Simulation",
+            "Multiplayer"
           ],
-          "store_url": "https://store.steampowered.com/app/4160210/",
+          "store_url": "https://store.steampowered.com/app/1290000/",
           "feedback": {
             "rank": 11,
-            "total_reviews": 2002,
-            "positive_pct": 98,
-            "recent_reviews": 801,
-            "recent_positive_pct": 99,
-            "ccu": 677
+            "total_reviews": 38704,
+            "positive_pct": 97,
+            "recent_reviews": 127,
+            "recent_positive_pct": 96,
+            "ccu": 853
           },
           "evidence": [
-            "https://store.steampowered.com/app/4160210/"
+            "https://store.steampowered.com/app/1290000/"
           ],
           "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
+            "rank_delta": -2,
+            "reviews_delta": 3,
+            "ccu_delta": 233
           },
-          "is_new": true
+          "is_new": false
         },
         {
-          "id": "steam:3581230",
-          "app_id": 3581230,
-          "name": "Cozy Game Restoration",
+          "id": "steam:2320980",
+          "app_id": 2320980,
+          "name": "Loftia",
           "rank": 12,
-          "release_date": "Nov 4, 2026",
-          "price": "$11.99",
+          "release_date": "Nov 3, 2026",
+          "price": "$23.99",
           "developers": [
-            "Parasol Corp"
+            "Qloud Games"
           ],
           "publishers": [
-            "Parasol Corp"
+            "Qloud Games"
           ],
           "tags": [
-            "Cleaning",
-            "Inventory Management",
+            "Early Access",
+            "Life Sim",
+            "Massively Multiplayer",
             "Cozy",
-            "Casual",
-            "Life Sim"
+            "Farming Sim"
           ],
-          "store_url": "https://store.steampowered.com/app/3581230/",
+          "store_url": "https://store.steampowered.com/app/2320980/",
           "feedback": {
             "rank": 12,
-            "total_reviews": 637,
-            "positive_pct": 80,
-            "recent_reviews": 268,
-            "recent_positive_pct": 88,
-            "ccu": 159
+            "total_reviews": 1981,
+            "positive_pct": 87,
+            "recent_reviews": 807,
+            "recent_positive_pct": 91,
+            "ccu": 1207
           },
           "evidence": [
-            "https://store.steampowered.com/app/3581230/"
+            "https://store.steampowered.com/app/2320980/"
+          ],
+          "change": {
+            "rank_delta": -5,
+            "reviews_delta": 10,
+            "ccu_delta": 49
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:2707930",
+          "app_id": 2707930,
+          "name": "Palia",
+          "rank": 13,
+          "release_date": "Mar 25, 2024",
+          "price": "免费",
+          "developers": [
+            "Singularity 6 Corporation"
+          ],
+          "publishers": [
+            "Singularity 6 Corporation"
+          ],
+          "tags": [
+            "Free to Play",
+            "Multiplayer",
+            "Life Sim",
+            "Cozy",
+            "Farming Sim",
+            "Exploration",
+            "Building",
+            "Crafting",
+            "Relaxing",
+            "Online Co-Op",
+            "Casual",
+            "Cute"
+          ],
+          "store_url": "https://store.steampowered.com/app/2707930/",
+          "feedback": {
+            "rank": 13,
+            "total_reviews": 28169,
+            "positive_pct": 88,
+            "recent_reviews": 648,
+            "recent_positive_pct": 86,
+            "ccu": 2950
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/2707930/"
           ],
           "change": {
             "rank_delta": null,
@@ -1177,7 +1266,7 @@
           "id": "steam:1737870",
           "app_id": 1737870,
           "name": "REKA",
-          "rank": 13,
+          "rank": 14,
           "release_date": "Oct 26, 2026",
           "price": "$12.99",
           "developers": [
@@ -1196,62 +1285,22 @@
           ],
           "store_url": "https://store.steampowered.com/app/1737870/",
           "feedback": {
-            "rank": 13,
-            "total_reviews": 2676,
+            "rank": 14,
+            "total_reviews": 2682,
             "positive_pct": 86,
-            "recent_reviews": 663,
-            "recent_positive_pct": 97,
-            "ccu": 281
+            "recent_reviews": 662,
+            "recent_positive_pct": 96,
+            "ccu": 354
           },
           "evidence": [
             "https://store.steampowered.com/app/1737870/"
           ],
           "change": {
-            "rank_delta": 2,
-            "reviews_delta": 2,
-            "ccu_delta": 64
+            "rank_delta": -1,
+            "reviews_delta": 6,
+            "ccu_delta": 73
           },
           "is_new": false
-        },
-        {
-          "id": "steam:1677110",
-          "app_id": 1677110,
-          "name": "Lightyear Frontier",
-          "rank": 14,
-          "release_date": "Nov 4, 2026",
-          "price": "$23.99",
-          "developers": [
-            "FRAME BREAK"
-          ],
-          "publishers": [
-            "FRAME BREAK",
-            "Coffee Stain Publishing"
-          ],
-          "tags": [
-            "Farming Sim",
-            "Open World Survival Craft",
-            "Automation",
-            "Base Building",
-            "Crafting"
-          ],
-          "store_url": "https://store.steampowered.com/app/1677110/",
-          "feedback": {
-            "rank": 14,
-            "total_reviews": 3266,
-            "positive_pct": 83,
-            "recent_reviews": 1052,
-            "recent_positive_pct": 93,
-            "ccu": 340
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/1677110/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": true
         },
         {
           "id": "steam:5472080",
@@ -1271,42 +1320,37 @@
             "Casual",
             "Idler",
             "Co-op",
-            "First-Person"
+            "Simulation"
           ],
           "store_url": "https://store.steampowered.com/app/5472080/",
           "feedback": {
             "rank": 15,
-            "total_reviews": 3620,
-            "positive_pct": 95,
+            "total_reviews": 3660,
+            "positive_pct": 96,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 699
+            "ccu": 822
           },
           "evidence": [
             "https://store.steampowered.com/app/5472080/"
           ],
           "change": {
-            "rank_delta": -10,
-            "reviews_delta": 52,
-            "ccu_delta": 8
+            "rank_delta": 0,
+            "reviews_delta": 40,
+            "ccu_delta": 123
           },
           "is_new": false
         }
       ],
       "trend": {
         "available": true,
-        "new": 7,
-        "dropped": 7,
+        "new": 2,
+        "dropped": 2,
         "dropped_keys": [
-          5152560,
-          2707930,
-          3498670,
-          4893850,
-          5133900,
-          5228920,
-          4493130
+          4160210,
+          1677110
         ],
-        "previous_date": "2026-12-17"
+        "previous_date": "2026-12-18"
       },
       "excluded": [],
       "excluded_count": 0
@@ -1316,19 +1360,65 @@
       "label": "模拟经营 / Management",
       "source": "valve_tag_top_sellers",
       "tag_id": 12472,
-      "total_count": 15858,
+      "total_count": 15933,
       "game_count": 11,
       "medians": {
-        "total_reviews": 11546,
+        "total_reviews": 22243,
         "positive_pct": 96,
-        "ccu": 4580
+        "ccu": 7727
       },
       "games": [
+        {
+          "id": "steam:1476970",
+          "app_id": 1476970,
+          "name": "IdleOn - The Incremental MMO",
+          "rank": 1,
+          "release_date": "Nov 6, 2025",
+          "price": "免费",
+          "developers": [
+            "Lavaflame2"
+          ],
+          "publishers": [
+            "Lavaflame2"
+          ],
+          "tags": [
+            "Idler",
+            "Free to Play",
+            "Incremental",
+            "MMORPG",
+            "Multiplayer",
+            "Pixel Graphics",
+            "RPG",
+            "Management",
+            "Crafting",
+            "Resource Management",
+            "Sandbox",
+            "Indie"
+          ],
+          "store_url": "https://store.steampowered.com/app/1476970/",
+          "feedback": {
+            "rank": 1,
+            "total_reviews": 22243,
+            "positive_pct": 75,
+            "recent_reviews": 356,
+            "recent_positive_pct": 79,
+            "ccu": 9198
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/1476970/"
+          ],
+          "change": {
+            "rank_delta": null,
+            "reviews_delta": null,
+            "ccu_delta": null
+          },
+          "is_new": true
+        },
         {
           "id": "steam:4019220",
           "app_id": 4019220,
           "name": "Dressmaker",
-          "rank": 1,
+          "rank": 2,
           "release_date": "Sep 21, 2026",
           "price": "$11.99",
           "developers": [
@@ -1346,20 +1436,20 @@
           ],
           "store_url": "https://store.steampowered.com/app/4019220/",
           "feedback": {
-            "rank": 1,
-            "total_reviews": 24189,
+            "rank": 2,
+            "total_reviews": 24271,
             "positive_pct": 99,
-            "recent_reviews": 11777,
+            "recent_reviews": 11771,
             "recent_positive_pct": 99,
-            "ccu": 8553
+            "ccu": 10509
           },
           "evidence": [
             "https://store.steampowered.com/app/4019220/"
           ],
           "change": {
-            "rank_delta": 4,
-            "reviews_delta": 61,
-            "ccu_delta": 1783
+            "rank_delta": -1,
+            "reviews_delta": 82,
+            "ccu_delta": 1956
           },
           "is_new": false
         },
@@ -1367,7 +1457,7 @@
           "id": "steam:270880",
           "app_id": 270880,
           "name": "American Truck Simulator",
-          "rank": 2,
+          "rank": 4,
           "release_date": "Feb 2, 2016",
           "price": "$4.99",
           "developers": [
@@ -1380,25 +1470,25 @@
             "Automobile Sim",
             "Driving",
             "Open World",
-            "Transportation",
-            "Simulation"
+            "Simulation",
+            "Transportation"
           ],
           "store_url": "https://store.steampowered.com/app/270880/",
           "feedback": {
-            "rank": 2,
-            "total_reviews": 96743,
+            "rank": 4,
+            "total_reviews": 96765,
             "positive_pct": 97,
-            "recent_reviews": 976,
+            "recent_reviews": 983,
             "recent_positive_pct": 96,
-            "ccu": 4580
+            "ccu": 6170
           },
           "evidence": [
             "https://store.steampowered.com/app/270880/"
           ],
           "change": {
-            "rank_delta": 0,
-            "reviews_delta": 10,
-            "ccu_delta": 574
+            "rank_delta": -2,
+            "reviews_delta": 22,
+            "ccu_delta": 1590
           },
           "is_new": false
         },
@@ -1406,7 +1496,7 @@
           "id": "steam:3164500",
           "app_id": 3164500,
           "name": "Schedule I",
-          "rank": 4,
+          "rank": 5,
           "release_date": "Mar 24, 2025",
           "price": "$11.99",
           "developers": [
@@ -1431,20 +1521,20 @@
           ],
           "store_url": "https://store.steampowered.com/app/3164500/",
           "feedback": {
-            "rank": 4,
-            "total_reviews": 206627,
+            "rank": 5,
+            "total_reviews": 206678,
             "positive_pct": 97,
-            "recent_reviews": 2616,
+            "recent_reviews": 2643,
             "recent_positive_pct": 97,
-            "ccu": 5943
+            "ccu": 7727
           },
           "evidence": [
             "https://store.steampowered.com/app/3164500/"
           ],
           "change": {
-            "rank_delta": 3,
-            "reviews_delta": 42,
-            "ccu_delta": 1228
+            "rank_delta": -1,
+            "reviews_delta": 51,
+            "ccu_delta": 1784
           },
           "is_new": false
         },
@@ -1452,7 +1542,7 @@
           "id": "steam:294100",
           "app_id": 294100,
           "name": "RimWorld",
-          "rank": 5,
+          "rank": 6,
           "release_date": "Oct 17, 2018",
           "price": "$27.99",
           "developers": [
@@ -1470,59 +1560,20 @@
           ],
           "store_url": "https://store.steampowered.com/app/294100/",
           "feedback": {
-            "rank": 5,
-            "total_reviews": 121413,
+            "rank": 6,
+            "total_reviews": 121431,
             "positive_pct": 97,
-            "recent_reviews": 1902,
+            "recent_reviews": 1898,
             "recent_positive_pct": 96,
-            "ccu": 19365
+            "ccu": 24736
           },
           "evidence": [
             "https://store.steampowered.com/app/294100/"
           ],
           "change": {
-            "rank_delta": 5,
-            "reviews_delta": 14,
-            "ccu_delta": 717
-          },
-          "is_new": false
-        },
-        {
-          "id": "steam:2958130",
-          "app_id": 2958130,
-          "name": "Jurassic World Evolution 3",
-          "rank": 7,
-          "release_date": "Oct 21, 2025",
-          "price": "$29.99",
-          "developers": [
-            "Frontier Developments"
-          ],
-          "publishers": [
-            "Frontier Developments"
-          ],
-          "tags": [
-            "Simulation",
-            "Dinosaurs",
-            "Strategy",
-            "Sandbox",
-            "City Builder"
-          ],
-          "store_url": "https://store.steampowered.com/app/2958130/",
-          "feedback": {
-            "rank": 7,
-            "total_reviews": 8126,
-            "positive_pct": 93,
-            "recent_reviews": 510,
-            "recent_positive_pct": 91,
-            "ccu": 1190
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/2958130/"
-          ],
-          "change": {
-            "rank_delta": -4,
-            "reviews_delta": 16,
-            "ccu_delta": 97
+            "rank_delta": -1,
+            "reviews_delta": 18,
+            "ccu_delta": 5371
           },
           "is_new": false
         },
@@ -1530,7 +1581,7 @@
           "id": "steam:4348910",
           "app_id": 4348910,
           "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-          "rank": 8,
+          "rank": 7,
           "release_date": "Oct 28, 2026",
           "price": "$17.99",
           "developers": [
@@ -1548,30 +1599,69 @@
           ],
           "store_url": "https://store.steampowered.com/app/4348910/",
           "feedback": {
-            "rank": 8,
-            "total_reviews": 10261,
+            "rank": 7,
+            "total_reviews": 10302,
             "positive_pct": 98,
-            "recent_reviews": 20986,
+            "recent_reviews": 20762,
             "recent_positive_pct": 98,
-            "ccu": 26673
+            "ccu": 34909
           },
           "evidence": [
             "https://store.steampowered.com/app/4348910/"
           ],
           "change": {
-            "rank_delta": -2,
-            "reviews_delta": 31,
-            "ccu_delta": -1178
+            "rank_delta": 1,
+            "reviews_delta": 41,
+            "ccu_delta": 8236
           },
           "is_new": false
         },
         {
-          "id": "steam:3219030",
-          "app_id": 3219030,
-          "name": "Planet Zoo 2",
+          "id": "steam:784080",
+          "app_id": 784080,
+          "name": "MechWarrior 5: Mercenaries",
           "rank": 10,
-          "release_date": "Oct 13, 2026",
-          "price": "$39.99",
+          "release_date": "May 26, 2021",
+          "price": "$7.49",
+          "developers": [
+            "Piranha Games Inc."
+          ],
+          "publishers": [
+            "Piranha Games Inc."
+          ],
+          "tags": [
+            "Mechs",
+            "Simulation",
+            "FPS",
+            "Action",
+            "Co-op"
+          ],
+          "store_url": "https://store.steampowered.com/app/784080/",
+          "feedback": {
+            "rank": 10,
+            "total_reviews": 11552,
+            "positive_pct": 85,
+            "recent_reviews": 297,
+            "recent_positive_pct": 88,
+            "ccu": 1310
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/784080/"
+          ],
+          "change": {
+            "rank_delta": 3,
+            "reviews_delta": 6,
+            "ccu_delta": 416
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:2958130",
+          "app_id": 2958130,
+          "name": "Jurassic World Evolution 3",
+          "rank": 11,
+          "release_date": "Oct 21, 2025",
+          "price": "$29.99",
           "developers": [
             "Frontier Developments"
           ],
@@ -1580,34 +1670,66 @@
           ],
           "tags": [
             "Simulation",
+            "Dinosaurs",
             "Strategy",
             "Sandbox",
-            "Zoo",
-            "Casual",
-            "Animals",
-            "City Builder",
-            "Building",
-            "Management",
-            "Cute",
-            "Realistic",
-            "Economy"
+            "City Builder"
           ],
-          "store_url": "https://store.steampowered.com/app/3219030/",
+          "store_url": "https://store.steampowered.com/app/2958130/",
           "feedback": {
-            "rank": 10,
-            "total_reviews": 4751,
-            "positive_pct": 68,
-            "recent_reviews": 1401,
-            "recent_positive_pct": 88,
-            "ccu": 1848
+            "rank": 11,
+            "total_reviews": 8134,
+            "positive_pct": 93,
+            "recent_reviews": 517,
+            "recent_positive_pct": 92,
+            "ccu": 1491
           },
           "evidence": [
-            "https://store.steampowered.com/app/3219030/"
+            "https://store.steampowered.com/app/2958130/"
           ],
           "change": {
-            "rank_delta": -2,
-            "reviews_delta": 9,
-            "ccu_delta": 107
+            "rank_delta": -4,
+            "reviews_delta": 8,
+            "ccu_delta": 301
+          },
+          "is_new": false
+        },
+        {
+          "id": "steam:3812600",
+          "app_id": 3812600,
+          "name": "ReStory: Chill Electronics Repairs",
+          "rank": 12,
+          "release_date": "Aug 6, 2026",
+          "price": "$14.99",
+          "developers": [
+            "Mandragora"
+          ],
+          "publishers": [
+            "tinyBuild"
+          ],
+          "tags": [
+            "Job Simulator",
+            "Cozy",
+            "Management",
+            "Economy",
+            "Singleplayer"
+          ],
+          "store_url": "https://store.steampowered.com/app/3812600/",
+          "feedback": {
+            "rank": 12,
+            "total_reviews": 8781,
+            "positive_pct": 96,
+            "recent_reviews": 5908,
+            "recent_positive_pct": 99,
+            "ccu": 1231
+          },
+          "evidence": [
+            "https://store.steampowered.com/app/3812600/"
+          ],
+          "change": {
+            "rank_delta": 2,
+            "reviews_delta": 11,
+            "ccu_delta": 390
           },
           "is_new": false
         },
@@ -1615,7 +1737,7 @@
           "id": "steam:949230",
           "app_id": 949230,
           "name": "Cities: Skylines II",
-          "rank": 11,
+          "rank": 13,
           "release_date": "Oct 24, 2023",
           "price": "$34.99",
           "developers": [
@@ -1634,155 +1756,82 @@
           ],
           "store_url": "https://store.steampowered.com/app/949230/",
           "feedback": {
-            "rank": 11,
-            "total_reviews": 35597,
+            "rank": 13,
+            "total_reviews": 35623,
             "positive_pct": 58,
-            "recent_reviews": 887,
-            "recent_positive_pct": 80,
-            "ccu": 6071
+            "recent_reviews": 890,
+            "recent_positive_pct": 79,
+            "ccu": 9028
           },
           "evidence": [
             "https://store.steampowered.com/app/949230/"
           ],
           "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
+            "rank_delta": -2,
+            "reviews_delta": 26,
+            "ccu_delta": 2957
           },
-          "is_new": true
+          "is_new": false
         },
         {
-          "id": "steam:784080",
-          "app_id": 784080,
-          "name": "MechWarrior 5: Mercenaries",
-          "rank": 13,
-          "release_date": "May 26, 2021",
-          "price": "$7.49",
+          "id": "steam:3219030",
+          "app_id": 3219030,
+          "name": "Planet Zoo 2",
+          "rank": 15,
+          "release_date": "Oct 13, 2026",
+          "price": "$39.99",
           "developers": [
-            "Piranha Games Inc."
+            "Frontier Developments"
           ],
           "publishers": [
-            "Piranha Games Inc."
+            "Frontier Developments"
           ],
           "tags": [
-            "Mechs",
             "Simulation",
-            "FPS",
-            "Action",
-            "Co-op"
-          ],
-          "store_url": "https://store.steampowered.com/app/784080/",
-          "feedback": {
-            "rank": 13,
-            "total_reviews": 11546,
-            "positive_pct": 85,
-            "recent_reviews": 299,
-            "recent_positive_pct": 88,
-            "ccu": 894
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/784080/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": true
-        },
-        {
-          "id": "steam:3812600",
-          "app_id": 3812600,
-          "name": "ReStory: Chill Electronics Repairs",
-          "rank": 14,
-          "release_date": "Aug 6, 2026",
-          "price": "$14.99",
-          "developers": [
-            "Mandragora"
-          ],
-          "publishers": [
-            "tinyBuild"
-          ],
-          "tags": [
-            "Job Simulator",
-            "Cozy",
+            "Strategy",
+            "Sandbox",
+            "Casual",
+            "Zoo",
+            "Animals",
+            "City Builder",
+            "Building",
             "Management",
-            "Singleplayer",
+            "Cute",
+            "Realistic",
             "Economy"
           ],
-          "store_url": "https://store.steampowered.com/app/3812600/",
-          "feedback": {
-            "rank": 14,
-            "total_reviews": 8770,
-            "positive_pct": 96,
-            "recent_reviews": 5911,
-            "recent_positive_pct": 99,
-            "ccu": 841
-          },
-          "evidence": [
-            "https://store.steampowered.com/app/3812600/"
-          ],
-          "change": {
-            "rank_delta": null,
-            "reviews_delta": null,
-            "ccu_delta": null
-          },
-          "is_new": true
-        },
-        {
-          "id": "steam:5185890",
-          "app_id": 5185890,
-          "name": "Zombies Aren't Real",
-          "rank": 15,
-          "release_date": "Nov 13, 2026",
-          "price": "$7.99",
-          "developers": [
-            "Jogamedev"
-          ],
-          "publishers": [
-            "Jogamedev"
-          ],
-          "tags": [
-            "Strategy",
-            "Tower Defense",
-            "Outbreak Sim",
-            "Zombies",
-            "Top-Down"
-          ],
-          "store_url": "https://store.steampowered.com/app/5185890/",
+          "store_url": "https://store.steampowered.com/app/3219030/",
           "feedback": {
             "rank": 15,
-            "total_reviews": 3732,
-            "positive_pct": 95,
-            "recent_reviews": 3183,
-            "recent_positive_pct": 95,
-            "ccu": 1313
+            "total_reviews": 4761,
+            "positive_pct": 68,
+            "recent_reviews": 1401,
+            "recent_positive_pct": 88,
+            "ccu": 2413
           },
           "evidence": [
-            "https://store.steampowered.com/app/5185890/"
+            "https://store.steampowered.com/app/3219030/"
           ],
           "change": {
-            "rank_delta": -3,
-            "reviews_delta": 11,
-            "ccu_delta": 334
+            "rank_delta": -5,
+            "reviews_delta": 10,
+            "ccu_delta": 565
           },
           "is_new": false
         }
       ],
       "trend": {
         "available": true,
-        "new": 3,
-        "dropped": 7,
+        "new": 1,
+        "dropped": 5,
         "dropped_keys": [
           4356430,
-          3224770,
-          2828020,
-          427520,
-          1601580,
-          602960,
-          1158310
+          281990,
+          1336490,
+          1158310,
+          5185890
         ],
-        "previous_date": "2026-12-17"
+        "previous_date": "2026-12-18"
       },
       "excluded": [
         {
@@ -1896,9 +1945,9 @@
             "rank": 2,
             "total_reviews": 176,
             "positive_pct": 90,
-            "recent_reviews": 79,
+            "recent_reviews": 78,
             "recent_positive_pct": 92,
-            "ccu": 24
+            "ccu": 32
           },
           "evidence": [
             "https://store.steampowered.com/app/4572790/"
@@ -1906,7 +1955,7 @@
           "change": {
             "rank_delta": 0,
             "reviews_delta": 0,
-            "ccu_delta": 2
+            "ccu_delta": 8
           },
           "is_new": false
         },
@@ -1937,7 +1986,7 @@
             "positive_pct": 93,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 2
+            "ccu": 1
           },
           "evidence": [
             "https://store.steampowered.com/app/3519530/"
@@ -1945,7 +1994,7 @@
           "change": {
             "rank_delta": 0,
             "reviews_delta": 0,
-            "ccu_delta": 1
+            "ccu_delta": -1
           },
           "is_new": false
         },
@@ -1976,7 +2025,7 @@
             "positive_pct": 92,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 7
+            "ccu": 9
           },
           "evidence": [
             "https://store.steampowered.com/app/2671970/"
@@ -1984,7 +2033,7 @@
           "change": {
             "rank_delta": 0,
             "reviews_delta": 0,
-            "ccu_delta": 1
+            "ccu_delta": 2
           },
           "is_new": false
         },
@@ -2025,8 +2074,8 @@
           ],
           "change": {
             "rank_delta": 0,
-            "reviews_delta": 1,
-            "ccu_delta": -1
+            "reviews_delta": 0,
+            "ccu_delta": 0
           },
           "is_new": false
         },
@@ -2064,7 +2113,7 @@
             "positive_pct": 62,
             "recent_reviews": null,
             "recent_positive_pct": null,
-            "ccu": 4
+            "ccu": 9
           },
           "evidence": [
             "https://store.steampowered.com/app/4126660/"
@@ -2072,7 +2121,7 @@
           "change": {
             "rank_delta": 0,
             "reviews_delta": 0,
-            "ccu_delta": 2
+            "ccu_delta": 5
           },
           "is_new": false
         },
@@ -2118,8 +2167,8 @@
           ],
           "change": {
             "rank_delta": 0,
-            "reviews_delta": 1,
-            "ccu_delta": -3
+            "reviews_delta": 0,
+            "ccu_delta": 0
           },
           "is_new": false
         },
@@ -2168,7 +2217,7 @@
         "new": 0,
         "dropped": 0,
         "dropped_keys": [],
-        "previous_date": "2026-12-17"
+        "previous_date": "2026-12-18"
       },
       "excluded": [],
       "excluded_count": 0
