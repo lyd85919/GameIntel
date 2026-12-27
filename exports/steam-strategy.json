@@ -2,18 +2,18 @@
   "schema_version": 1,
   "track": "steam-strategy",
   "title": "Steam 卡牌 / 构筑 / 策略",
-  "generated_at": "2026-12-26T07:15:17+00:00",
-  "source_snapshot": "data/research/steam/2026-12-26.json",
-  "snapshot_date": "2026-12-26",
+  "generated_at": "2026-12-27T07:10:05+00:00",
+  "source_snapshot": "data/research/steam/2026-12-27.json",
+  "snapshot_date": "2026-12-27",
   "trend": {
     "available": true,
     "new": 0,
     "dropped": 0,
     "dropped_keys": [],
-    "previous_date": "2026-12-25"
+    "previous_date": "2026-12-26"
   },
   "collection": {
-    "fetched_at": "2026-12-26T07:15:17+00:00",
+    "fetched_at": "2026-12-27T07:10:05+00:00",
     "errors": []
   },
   "failed_samples": [
@@ -110,11 +110,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5309,
+        "total_reviews": 5310,
         "positive_pct": 93,
-        "recent_reviews": 13,
-        "recent_positive_pct": 84,
-        "ccu": 47
+        "recent_reviews": 14,
+        "recent_positive_pct": 85,
+        "ccu": 60
       },
       "store_url": "https://store.steampowered.com/app/601840/",
       "evidence": [
@@ -122,8 +122,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": -1
+        "reviews_delta": 1,
+        "ccu_delta": 13
       },
       "is_new": false
     },
@@ -159,11 +159,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77905,
+        "total_reviews": 77922,
         "positive_pct": 97,
-        "recent_reviews": 951,
+        "recent_reviews": 972,
         "recent_positive_pct": 95,
-        "ccu": 8107
+        "ccu": 8258
       },
       "store_url": "https://store.steampowered.com/app/646570/",
       "evidence": [
@@ -171,8 +171,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 6,
-        "ccu_delta": 1315
+        "reviews_delta": 17,
+        "ccu_delta": 151
       },
       "is_new": false
     },
@@ -212,7 +212,7 @@
         "positive_pct": 89,
         "recent_reviews": 29,
         "recent_positive_pct": 86,
-        "ccu": 59
+        "ccu": 61
       },
       "store_url": "https://store.steampowered.com/app/861540/",
       "evidence": [
@@ -220,8 +220,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 2,
-        "ccu_delta": 5
+        "reviews_delta": 0,
+        "ccu_delta": 2
       },
       "is_new": false
     },
@@ -258,11 +258,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 1514,
+        "total_reviews": 1513,
         "positive_pct": 92,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 21
+        "ccu": 24
       },
       "store_url": "https://store.steampowered.com/app/998740/",
       "evidence": [
@@ -270,8 +270,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": 4
+        "reviews_delta": -1,
+        "ccu_delta": 3
       },
       "is_new": false
     },
@@ -295,8 +295,8 @@
       "tags": [
         "Card Battler",
         "Card Game",
-        "Deckbuilding",
         "Story Rich",
+        "Deckbuilding",
         "Horror"
       ],
       "classification": {
@@ -308,11 +308,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 77754,
+        "total_reviews": 77779,
         "positive_pct": 96,
-        "recent_reviews": 1466,
+        "recent_reviews": 1524,
         "recent_positive_pct": 95,
-        "ccu": 3039
+        "ccu": 3034
       },
       "store_url": "https://store.steampowered.com/app/1092790/",
       "evidence": [
@@ -320,8 +320,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 17,
-        "ccu_delta": 778
+        "reviews_delta": 25,
+        "ccu_delta": -5
       },
       "is_new": false
     },
@@ -358,9 +358,9 @@
       "feedback": {
         "total_reviews": 12289,
         "positive_pct": 96,
-        "recent_reviews": 22,
+        "recent_reviews": 21,
         "recent_positive_pct": 90,
-        "ccu": 148
+        "ccu": 168
       },
       "store_url": "https://store.steampowered.com/app/1102190/",
       "evidence": [
@@ -369,7 +369,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": -4
+        "ccu_delta": 20
       },
       "is_new": false
     },
@@ -406,11 +406,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5370,
+        "total_reviews": 5371,
         "positive_pct": 94,
-        "recent_reviews": 36,
-        "recent_positive_pct": 86,
-        "ccu": 134
+        "recent_reviews": 39,
+        "recent_positive_pct": 84,
+        "ccu": 149
       },
       "store_url": "https://store.steampowered.com/app/1404850/",
       "evidence": [
@@ -419,7 +419,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 1,
-        "ccu_delta": 13
+        "ccu_delta": 15
       },
       "is_new": false
     },
@@ -456,11 +456,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 5383,
+        "total_reviews": 5384,
         "positive_pct": 91,
-        "recent_reviews": 20,
-        "recent_positive_pct": 90,
-        "ccu": 67
+        "recent_reviews": 19,
+        "recent_positive_pct": 89,
+        "ccu": 62
       },
       "store_url": "https://store.steampowered.com/app/1811990/",
       "evidence": [
@@ -468,8 +468,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 0,
-        "ccu_delta": 16
+        "reviews_delta": 1,
+        "ccu_delta": -5
       },
       "is_new": false
     },
@@ -510,11 +510,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 4148,
+        "total_reviews": 4149,
         "positive_pct": 87,
         "recent_reviews": 21,
-        "recent_positive_pct": 71,
-        "ccu": 116
+        "recent_positive_pct": 66,
+        "ccu": 124
       },
       "store_url": "https://store.steampowered.com/app/1970580/",
       "evidence": [
@@ -523,7 +523,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 1,
-        "ccu_delta": 14
+        "ccu_delta": 8
       },
       "is_new": false
     },
@@ -560,11 +560,11 @@
         "pvp": false
       },
       "feedback": {
-        "total_reviews": 106749,
+        "total_reviews": 106777,
         "positive_pct": 98,
-        "recent_reviews": 1303,
+        "recent_reviews": 1325,
         "recent_positive_pct": 96,
-        "ccu": 6628
+        "ccu": 7001
       },
       "store_url": "https://store.steampowered.com/app/2379780/",
       "evidence": [
@@ -572,8 +572,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 15,
-        "ccu_delta": 611
+        "reviews_delta": 28,
+        "ccu_delta": 373
       },
       "is_new": false
     },
@@ -612,9 +612,9 @@
       "feedback": {
         "total_reviews": 202,
         "positive_pct": 98,
-        "recent_reviews": null,
-        "recent_positive_pct": null,
-        "ccu": 10
+        "recent_reviews": 193,
+        "recent_positive_pct": 98,
+        "ccu": 18
       },
       "store_url": "https://store.steampowered.com/app/3991790/",
       "evidence": [
@@ -623,7 +623,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": -1
+        "ccu_delta": 8
       },
       "is_new": false
     },
@@ -664,7 +664,7 @@
         "positive_pct": 100,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 1
+        "ccu": 0
       },
       "store_url": "https://store.steampowered.com/app/4075630/",
       "evidence": [
@@ -711,8 +711,8 @@
       "feedback": {
         "total_reviews": 47,
         "positive_pct": 82,
-        "recent_reviews": null,
-        "recent_positive_pct": null,
+        "recent_reviews": 42,
+        "recent_positive_pct": 83,
         "ccu": 5
       },
       "store_url": "https://store.steampowered.com/app/4084400/",
@@ -721,8 +721,8 @@
       ],
       "confidence": "public_snapshot",
       "change": {
-        "reviews_delta": 1,
-        "ccu_delta": -4
+        "reviews_delta": 0,
+        "ccu_delta": 0
       },
       "is_new": false
     },
@@ -935,7 +935,7 @@
         "positive_pct": 76,
         "recent_reviews": null,
         "recent_positive_pct": null,
-        "ccu": 14
+        "ccu": 12
       },
       "store_url": "https://store.steampowered.com/app/4614970/",
       "evidence": [
@@ -944,7 +944,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": 6
+        "ccu_delta": -2
       },
       "is_new": false
     },
@@ -984,8 +984,8 @@
       "feedback": {
         "total_reviews": 52,
         "positive_pct": 82,
-        "recent_reviews": null,
-        "recent_positive_pct": null,
+        "recent_reviews": 40,
+        "recent_positive_pct": 82,
         "ccu": 12
       },
       "store_url": "https://store.steampowered.com/app/4679490/",
@@ -995,7 +995,7 @@
       "confidence": "public_snapshot",
       "change": {
         "reviews_delta": 0,
-        "ccu_delta": 3
+        "ccu_delta": 0
       },
       "is_new": false
     },
